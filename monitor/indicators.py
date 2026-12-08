@@ -294,10 +294,30 @@ def build():
 
     ted, ted_ret = ted_counts()
     jt, jt_ret = jobtech_series()
-    props["P4"] = {"series": [], "context": {"ted_notices_it_software_sweden": ted, "jobtech": jt},
-                   "data_status": "awaiting call-off data from central purchasing bodies (requested)",
-                   "sources": [_source_note("framework_calloffs"), _source_note("ted", ted_ret),
-                               _source_note("jobtech_historical", jt_ret)]}
+    # P4: open-data screening proxies (decisive tests need the requested call-off data)
+    from . import p4 as P4
+    tsnap = _latest("ted")
+    aw = P4.incumbent_flags(P4.awards(tsnap["data"])) if tsnap else []
+    p4rows = P4.series(aw)
+    jsnap = _latest("jobtech_public_it")
+    comp = P4.competence(jsnap["data"]) if jsnap else {}
+    props["P4"] = {
+        "series": [{"period": r["period"], "value": r["lockin_share_pct"]} for r in p4rows if r["lockin_share_pct"] is not None],
+        "unit": "% of awards",
+        "proxies": p4rows,
+        "proxy_labels": {
+            "lockin_share_pct": "Direct awards justified by technical reasons or exclusive rights, % of IT and software awards",
+            "single_bid_share_pct": "Lots with a single bid, %",
+            "median_bids": "Median number of bids per lot",
+            "incumbent_rewin_pct": "Awards won again by the previous winner (same buyer and CPV group), %"},
+        "public_it_ads": P4.public_it_ads(jsnap["data"]) if jsnap else [],
+        "divergence": P4.divergence(aw, comp) if comp else {"note": "public IT job ads not yet retrieved"},
+        "test_type": "screening (open data)",
+        "context": {"ted_notices_it_software_sweden": ted, "jobtech": jt},
+        "data_status": "live" if p4rows else "awaiting data",
+        "data_note": "Screening on open data. The decisive test needs call-off data from central purchasing bodies (requested).",
+        "sources": [_source_note("ted", ted_ret), _source_note("jobtech_public_it", jsnap and jsnap["retrieved"]),
+                    _source_note("framework_calloffs")]}
     props["P5"] = {"series": [], "data_status": "awaiting call-off data from central purchasing bodies (requested)",
                    "sources": [_source_note("framework_calloffs"), _source_note("ted", ted_ret)]}
 

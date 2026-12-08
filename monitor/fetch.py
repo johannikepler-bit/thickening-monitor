@@ -21,7 +21,7 @@ def _tickers():
 JOBS = {
     "daily": [c.openrouter_models, c.openrouter_rankings, c.entsoe],
     "weekly": [c.epoch_models, lambda: c.sec_edgar(_tickers()), c.ted],
-    "monthly": [c.jobtech_historical, c.eurostat_ai],
+    "monthly": [c.jobtech_historical, c.jobtech_public_it, c.eurostat_ai],
     "backfill": [c.openrouter_backfill],
 }
 

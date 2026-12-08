@@ -56,8 +56,8 @@ body { margin: 0; }
       <p class="small" id="eu-src"></p>
     </section>
     <section class="section">
-      <div><div class="eyebrow">Context for P4</div><h2>IT procurement and IT hiring in Sweden</h2></div>
-      <p class="intro">Notices for IT services and software from Swedish buyers in TED, and monthly Data/IT job ads. Call-offs from framework agreements are not advertised and are missing here.</p>
+      <div><div class="eyebrow">P4 screening on open data</div><h2>Lock-in signals in Swedish IT procurement</h2></div>
+      <p class="intro">Contract award notices for IT services and software from Swedish buyers in TED (eForms, from 2024), and IT job ads from public employers. Call-offs from framework agreements are not advertised and are missing here, so these are screening proxies, not the decisive test.</p>
       <div id="p4ctx" class="ctx"></div>
     </section>
   </div>
@@ -102,7 +102,7 @@ body { margin: 0; }
   grid.innerHTML = P.map(p => {
     const k = kind(p), last = p.latest || (p.series2 && p.series2[p.series2.length - 1]);
     return `<article class="card">
-      <div class="head"><span class="pid">${p.id}</span><span class="pill ${k}">${k === "live" ? "Live data" : k === "partial" ? "Partly live" : "Awaiting data"}</span></div>
+      <div class="head"><span class="pid">${p.id}</span><span class="pill ${k}">${k === "live" ? (p.test_type ? "Live, screening" : "Live data") : k === "partial" ? "Partly live" : "Awaiting data"}</span></div>
       <h3>${p.name}</h3>
       <div class="reading"><span>${p.indicator}</span></div>
       <div class="reading"><span class="val">${last ? fmt(last.value) + " " + (p.series.length ? (p.unit || "").replace("trillion tokens per week", "T tokens/wk") : "") : "—"}</span><span class="thr">${last ? last.period : ""}</span></div>
@@ -139,12 +139,21 @@ body { margin: 0; }
     document.getElementById("eu-chart").innerHTML = g;
     document.getElementById("eu-src").textContent = S.context.eurostat_ai_use.source.attribution.replace("{date}", (S.context.eurostat_ai_use.source.retrieved || "").slice(0, 10));
   }
-  const c4 = S.propositions.P4.context || {};
-  const ted = c4.ted_notices_it_software_sweden || [];
-  const jt = (c4.jobtech || {}).it_ads || [];
-  document.getElementById("p4ctx").innerHTML =
-    `<table><thead><tr><th>Year</th><th>TED notices</th><th>of which framework</th></tr></thead><tbody>${ted.map(r => `<tr><td class="mono">${r.period}</td><td class="mono">${r.notices}</td><td class="mono">${r.framework}</td></tr>`).join("")}</tbody></table>` +
-    (jt.length ? `<p class="small">Data/IT job ads, latest complete month ${jt[jt.length - 2].period}: ${jt[jt.length - 2].value}</p>` : "");
+  const P4 = S.propositions.P4, rows = P4.proxies || [], L = P4.proxy_labels || {};
+  const keys = ["lockin_share_pct", "single_bid_share_pct", "median_bids", "incumbent_rewin_pct"];
+  let html = `<div class="table-scroll"><table><thead><tr><th>Proxy</th>${rows.map(r => `<th>${r.period}</th>`).join("")}</tr></thead><tbody>` +
+    keys.map(k => `<tr><td>${L[k] || k}</td>${rows.map(r => `<td class="mono">${r[k] == null ? "–" : r[k]}</td>`).join("")}</tr>`).join("") +
+    `<tr><td>Award notices</td>${rows.map(r => `<td class="mono">${r.awards}</td>`).join("")}</tr></tbody></table></div>`;
+  const dv = P4.divergence || {};
+  if (dv.high_competence) {
+    html += `<p class="small" style="margin-top:12px"><strong>Divergence test (screening).</strong> ${dv.n_buyers} public buyers with at least three awards, split at the ${dv.split}.</p>
+      <table><thead><tr><th></th><th>Buyers</th><th>Lock-in direct awards %</th><th>Single-bid lots %</th><th>Incumbent re-wins %</th></tr></thead><tbody>
+      <tr><td>More in-house IT hiring</td><td class="mono">${dv.high_competence.n}</td><td class="mono">${dv.high_competence.lockin_pct}</td><td class="mono">${dv.high_competence.single_bid_pct}</td><td class="mono">${dv.high_competence.incumbent_rewin_pct}</td></tr>
+      <tr><td>Less in-house IT hiring</td><td class="mono">${dv.low_competence.n}</td><td class="mono">${dv.low_competence.lockin_pct}</td><td class="mono">${dv.low_competence.single_bid_pct}</td><td class="mono">${dv.low_competence.incumbent_rewin_pct}</td></tr></tbody></table>`;
+  } else if (dv.note) { html += `<p class="small">${dv.note}</p>`; }
+  const ads = P4.public_it_ads || [];
+  if (ads.length > 1) html += `<p class="small">Data/IT job ads from public employers, ${ads[ads.length - 2].period}: ${ads[ads.length - 2].value}</p>`;
+  document.getElementById("p4ctx").innerHTML = html;
 })();
 </script>
 </body>

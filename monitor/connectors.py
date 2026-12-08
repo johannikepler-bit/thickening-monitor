@@ -182,9 +182,13 @@ def sec_edgar(tickers):
 
 # ---------------------------------------------------------------- TED
 TED_QUERY = "buyer-country=SWE AND classification-cpv IN (72000000 48000000) AND publication-date>={since}"
-TED_FIELDS = ["publication-number", "publication-date", "notice-type", "buyer-name", "organisation-identifier-buyer",
-              "classification-cpv", "framework-agreement-lot", "winner-name", "organisation-identifier-tenderer",
-              "total-value", "result-value-lot", "contract-duration-period-lot", "procedure-type"]
+TED_FIELDS = ["publication-number", "publication-date", "notice-type", "procedure-type", "buyer-name",
+              "organisation-identifier-buyer", "classification-cpv",
+              "framework-agreement-lot", "winner-name", "winner-identifier", "total-value", "result-value-lot",
+              "BT-759-LotResult",          # number of tenders received, per lot result
+              "BT-136-Procedure",          # justification for direct award without prior publication
+              "BT-200-Contract",           # reason for contract modification
+              "renewal-maximum-lot", "duration-period-value-lot", "duration-period-unit-lot"]
 
 
 def ted(since: str = "20230101"):
@@ -264,3 +268,31 @@ def entsoe(days: int = 7):
         prices = [float(p.find("n:price.amount", ns).text) for p in root.iterfind(".//n:Point", ns)]
         out[zone] = {"mean": sum(prices) / len(prices) if prices else None, "n": len(prices)}
     return _write("entsoe", out, meta={"start": start.isoformat(), "end": end.isoformat()})
+
+
+def jobtech_public_it(start_year: int = 2023):
+    """Monthly Data/IT job ads from public employers, counted per organization number.
+
+    Swedish public bodies have organization numbers that start with 2 (state agencies 202100,
+    municipalities 212000, regions 232100). The counts proxy in-house IT competence (P4)."""
+    out = []
+    today = dt.date.today()
+    y, m = start_year, 1
+    while (y, m) <= (today.year, today.month):
+        a = dt.date(y, m, 1)
+        b = dt.date(y + (m == 12), (m % 12) + 1, 1)
+        counts, offset = {}, 0
+        while True:
+            p = {"occupation-field": JOBTECH_FIELD_IT, "employer": "2", "published-after": f"{a}T00:00:00",
+                 "published-before": f"{b}T00:00:00", "limit": 100, "offset": offset}
+            j = _get("https://historical.api.jobtechdev.se/search", params=p).json()
+            for h in j.get("hits", []):
+                org = (h.get("employer") or {}).get("organization_number")
+                if org:
+                    counts[org] = counts.get(org, 0) + max(1, h.get("number_of_vacancies") or 1)
+            offset += 100
+            if offset >= j["total"]["value"] or not j.get("hits") or offset >= 2000:
+                break
+        out.append({"month": a.isoformat()[:7], "ads_by_org": counts, "total_ads": j["total"]["value"]})
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    return _write("jobtech_public_it", out)

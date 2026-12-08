@@ -96,3 +96,12 @@ framework_calloffs:
   cadence: quarterly once received
   propositions: [P4, P5]
   status: requested
+
+jobtech_public_it:
+  name: JobTech Dev historical job ads, Data/IT ads from public employers by organization number
+  url: https://historical.api.jobtechdev.se/search
+  access: open, no key
+  license: open data (Arbetsförmedlingen)
+  attribution: "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
+  cadence: monthly
+  propositions: [P4]
