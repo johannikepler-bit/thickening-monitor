@@ -15,6 +15,8 @@ body { margin: 0; }
 .pill.partial, .pill.awaiting { background: var(--wait-wash); color: var(--wait); }
 .pill.reg { background: var(--sim-wash); color: var(--sim); }
 .ctx { font-size: 0.86rem; color: var(--ink-soft); }
+.card { min-width: 0; overflow: hidden; }
+.reading .val { white-space: normal; overflow-wrap: anywhere; }
 .small { font-size: 0.78rem; color: var(--ink-soft); }
 </style>
 </head>
@@ -62,7 +64,7 @@ body { margin: 0; }
 
   <footer>
     <span>Code, raw snapshots, and the protocol are open. Each value carries the attribution its source requires.</span>
-    <span>Uppgifter: Upphandlingsmyndigheten | Bearbetning: Thickening Monitor (once connected).</span>
+    <span id="attrib"></span>
   </footer>
 </div>
 <script>
@@ -84,7 +86,7 @@ body { margin: 0; }
     if (!series.length && !(series2 || []).length) return `<p class="small">No live series yet.</p>`;
     const draw = (s, col, dash) => {
       const vals = s.map(d => d.value); let lo = Math.min(...vals), hi = Math.max(...vals);
-      const sp = (hi - lo) || 1; lo -= sp * .12; hi += sp * .12;
+      const sp = (hi - lo) || 1; const allPos = lo >= 0; lo -= sp * .12; hi += sp * .12; if (allPos && lo < 0) lo = 0;
       const x = i => pad.l + i * (w - pad.l - pad.r) / Math.max(1, s.length - 1);
       const y = v => pad.t + (hi - v) * (h - pad.t - pad.b) / (hi - lo);
       let g = "";
@@ -103,13 +105,24 @@ body { margin: 0; }
       <div class="head"><span class="pid">${p.id}</span><span class="pill ${k}">${k === "live" ? "Live data" : k === "partial" ? "Partly live" : "Awaiting data"}</span></div>
       <h3>${p.name}</h3>
       <div class="reading"><span>${p.indicator}</span></div>
-      <div class="reading"><span class="val">${last ? fmt(last.value) + " " + (p.series.length ? (p.unit || "") : "") : "—"}</span><span class="thr">${last ? last.period : ""}</span></div>
+      <div class="reading"><span class="val">${last ? fmt(last.value) + " " + (p.series.length ? (p.unit || "").replace("trillion tokens per week", "T tokens/wk") : "") : "—"}</span><span class="thr">${last ? last.period : ""}</span></div>
       ${chart(p.series, p.series2, 300, 110)}
       ${!p.series.length && p.series2 ? `<p class="small">Shown: ${p.series2_label}</p>` : ""}
       <div class="window"><span class="pill reg">${p.judgment || "judged"}</span><span>${p.data_status}</span>
         <div class="facts"><span>Sources: ${p.sources.map(s => s.name).join("; ")}</span></div></div>
     </article>`;
   }).join("");
+
+  // attribution lines required by the sources' licenses
+  const seen = new Set(), lines = [];
+  P.forEach(p => p.sources.forEach(src => {
+    if (!src.retrieved || !src.attribution || seen.has(src.key)) return;
+    seen.add(src.key);
+    lines.push(src.attribution.replace("{date}", src.retrieved.slice(0, 10)).replace("{as_of}", src.retrieved));
+  }));
+  const es = S.context.eurostat_ai_use.source;
+  if (es.retrieved) lines.push(es.attribution.replace("{date}", es.retrieved.slice(0, 10)));
+  document.getElementById("attrib").innerHTML = lines.map(l => `<span>${l}</span>`).join("<br>");
 
   // Eurostat context
   const eu = S.context.eurostat_ai_use.series;
