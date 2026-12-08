@@ -1,0 +1,3565 @@
+{
+ "generated": "2026-12-08T08:52:07+00:00",
+ "registered": false,
+ "registration_doi": null,
+ "judgment_rule": "Supported when the predicted difference appears in the predicted direction, exceeds the minimum effect, and holds within the evaluation window after the listed controls. Contradicted when the window has closed with enough observations to detect the minimum effect and the difference is absent or reversed. Otherwise too early to judge.\n",
+ "propositions": {
+  "P1": {
+   "series": [
+    {
+     "period": "2022Q1",
+     "value": -6.83,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2022Q2",
+     "value": -6.28,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2022Q3",
+     "value": -7.63,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2022Q4",
+     "value": -6.93,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2023Q1",
+     "value": -6.79,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2023Q2",
+     "value": -8.18,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2023Q3",
+     "value": -14.62,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2023Q4",
+     "value": -10.15,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2024Q1",
+     "value": -11.29,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2024Q2",
+     "value": -11.7,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2024Q3",
+     "value": -10.79,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2024Q4",
+     "value": -12.24,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2025Q1",
+     "value": -13.73,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2025Q2",
+     "value": -12.38,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2025Q3",
+     "value": -11.75,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2025Q4",
+     "value": -13.84,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2026Q1",
+     "value": -16.79,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2026Q2",
+     "value": -16.44,
+     "n_a": 10,
+     "n_b": 7
+    },
+    {
+     "period": "2026Q3",
+     "value": -19.88,
+     "n_a": 10,
+     "n_b": 7
+    }
+   ],
+   "unit": "pp",
+   "data_status": "live",
+   "sources": [
+    {
+     "key": "sec_edgar",
+     "name": "SEC EDGAR XBRL company facts",
+     "license": "US public domain",
+     "access": "open, requires a descriptive User-Agent with a contact address",
+     "retrieved": "2026-12-08T08:50:31+00:00",
+     "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
+    }
+   ],
+   "id": "P1",
+   "name": "Functional thickening",
+   "indicator": "Median gross margin of cognitive-work service firms minus median gross margin of anchored firms (percentage points)",
+   "judgment": "not yet registered",
+   "threshold_draft": -3.0,
+   "window": "2025-01-01/2027-12-31",
+   "latest": {
+    "period": "2026Q3",
+    "value": -19.88,
+    "n_a": 10,
+    "n_b": 7
+   }
+  },
+  "P2": {
+   "series": [
+    {
+     "period": "2025-W01",
+     "value": 0.28474761798
+    },
+    {
+     "period": "2025-W02",
+     "value": 0.498587281338
+    },
+    {
+     "period": "2025-W03",
+     "value": 0.518344242046
+    },
+    {
+     "period": "2025-W04",
+     "value": 0.527098599049
+    },
+    {
+     "period": "2025-W05",
+     "value": 0.57170837979
+    },
+    {
+     "period": "2025-W06",
+     "value": 0.742834016404
+    },
+    {
+     "period": "2025-W07",
+     "value": 0.840347683547
+    },
+    {
+     "period": "2025-W08",
+     "value": 0.951405842403
+    },
+    {
+     "period": "2025-W09",
+     "value": 1.098895503342
+    },
+    {
+     "period": "2025-W10",
+     "value": 1.282037885409
+    },
+    {
+     "period": "2025-W11",
+     "value": 1.418968721115
+    },
+    {
+     "period": "2025-W12",
+     "value": 1.469668058419
+    },
+    {
+     "period": "2025-W13",
+     "value": 1.619750528536
+    },
+    {
+     "period": "2025-W14",
+     "value": 2.034882147576
+    },
+    {
+     "period": "2025-W15",
+     "value": 2.183122391337
+    },
+    {
+     "period": "2025-W16",
+     "value": 1.778668570114
+    },
+    {
+     "period": "2025-W17",
+     "value": 1.763463924242
+    },
+    {
+     "period": "2025-W18",
+     "value": 1.80295001216
+    },
+    {
+     "period": "2025-W19",
+     "value": 2.130013097588
+    },
+    {
+     "period": "2025-W20",
+     "value": 2.155262266704
+    },
+    {
+     "period": "2025-W21",
+     "value": 2.367972126522
+    },
+    {
+     "period": "2025-W22",
+     "value": 2.498109522494
+    },
+    {
+     "period": "2025-W23",
+     "value": 2.365369818784
+    },
+    {
+     "period": "2025-W24",
+     "value": 1.822025311474
+    },
+    {
+     "period": "2025-W25",
+     "value": 2.254891548607
+    },
+    {
+     "period": "2025-W26",
+     "value": 2.358676377433
+    },
+    {
+     "period": "2025-W27",
+     "value": 2.109904918005
+    },
+    {
+     "period": "2025-W28",
+     "value": 2.371698795227
+    },
+    {
+     "period": "2025-W29",
+     "value": 2.222634927445
+    },
+    {
+     "period": "2025-W30",
+     "value": 2.996484498506
+    },
+    {
+     "period": "2025-W31",
+     "value": 3.408085282012
+    },
+    {
+     "period": "2025-W32",
+     "value": 3.431226249807
+    },
+    {
+     "period": "2025-W33",
+     "value": 3.203655139703
+    },
+    {
+     "period": "2025-W34",
+     "value": 3.207415603183
+    },
+    {
+     "period": "2025-W35",
+     "value": 3.725245731901
+    },
+    {
+     "period": "2025-W36",
+     "value": 4.599726264442
+    },
+    {
+     "period": "2025-W37",
+     "value": 4.897473678785
+    },
+    {
+     "period": "2025-W38",
+     "value": 4.917372773961
+    },
+    {
+     "period": "2025-W39",
+     "value": 5.257980070812
+    },
+    {
+     "period": "2025-W40",
+     "value": 5.38032365929
+    },
+    {
+     "period": "2025-W41",
+     "value": 5.019711272244
+    },
+    {
+     "period": "2025-W42",
+     "value": 4.644497398186
+    },
+    {
+     "period": "2025-W43",
+     "value": 4.886312194357
+    },
+    {
+     "period": "2025-W44",
+     "value": 5.511159006188
+    },
+    {
+     "period": "2025-W45",
+     "value": 5.828207285497
+    },
+    {
+     "period": "2025-W46",
+     "value": 5.927714421614
+    },
+    {
+     "period": "2025-W47",
+     "value": 6.271832101668
+    },
+    {
+     "period": "2025-W48",
+     "value": 7.184885909341
+    },
+    {
+     "period": "2025-W49",
+     "value": 6.183689082546
+    },
+    {
+     "period": "2025-W50",
+     "value": 5.772746635719
+    },
+    {
+     "period": "2025-W51",
+     "value": 5.840500610903
+    },
+    {
+     "period": "2025-W52",
+     "value": 5.6649492085
+    },
+    {
+     "period": "2026-W01",
+     "value": 5.566541388683
+    },
+    {
+     "period": "2026-W02",
+     "value": 6.419683711082
+    },
+    {
+     "period": "2026-W03",
+     "value": 7.643272557692
+    },
+    {
+     "period": "2026-W04",
+     "value": 7.493679593018
+    },
+    {
+     "period": "2026-W05",
+     "value": 8.249934351918
+    },
+    {
+     "period": "2026-W06",
+     "value": 9.804326929861
+    },
+    {
+     "period": "2026-W07",
+     "value": 13.014630127221
+    },
+    {
+     "period": "2026-W08",
+     "value": 13.947727801492
+    },
+    {
+     "period": "2026-W09",
+     "value": 13.615671189056
+    },
+    {
+     "period": "2026-W10",
+     "value": 14.788910154996
+    },
+    {
+     "period": "2026-W11",
+     "value": 16.874474880619
+    },
+    {
+     "period": "2026-W12",
+     "value": 20.296794834531
+    },
+    {
+     "period": "2026-W13",
+     "value": 22.639924441575
+    },
+    {
+     "period": "2026-W14",
+     "value": 27.005556400914
+    },
+    {
+     "period": "2026-W15",
+     "value": 20.990845815775
+    },
+    {
+     "period": "2026-W16",
+     "value": 20.469273117201
+    },
+    {
+     "period": "2026-W17",
+     "value": 21.883269650188
+    },
+    {
+     "period": "2026-W18",
+     "value": 23.79775681357
+    },
+    {
+     "period": "2026-W19",
+     "value": 25.731788579578
+    },
+    {
+     "period": "2026-W20",
+     "value": 26.905682372472
+    },
+    {
+     "period": "2026-W21",
+     "value": 28.920204910828
+    },
+    {
+     "period": "2026-W22",
+     "value": 31.807747787522
+    },
+    {
+     "period": "2026-W23",
+     "value": 36.126105262907
+    },
+    {
+     "period": "2026-W24",
+     "value": 44.60581202287
+    },
+    {
+     "period": "2026-W25",
+     "value": 46.647905566215
+    },
+    {
+     "period": "2026-W26",
+     "value": 46.720348192435
+    },
+    {
+     "period": "2026-W27",
+     "value": 46.719738264038
+    },
+    {
+     "period": "2026-W28",
+     "value": 52.619668699308
+    },
+    {
+     "period": "2026-W29",
+     "value": 62.773944339618
+    },
+    {
+     "period": "2026-W30",
+     "value": 58.04149741598
+    },
+    {
+     "period": "2026-W31",
+     "value": 56.788588911921
+    },
+    {
+     "period": "2026-W32",
+     "value": 69.046537847932
+    },
+    {
+     "period": "2026-W33",
+     "value": 75.340581084831
+    },
+    {
+     "period": "2026-W34",
+     "value": 93.377577206324
+    },
+    {
+     "period": "2026-W35",
+     "value": 112.996824136069
+    },
+    {
+     "period": "2026-W36",
+     "value": 115.463303706156
+    },
+    {
+     "period": "2026-W37",
+     "value": 126.763022044183
+    },
+    {
+     "period": "2026-W38",
+     "value": 128.895269979077
+    },
+    {
+     "period": "2026-W39",
+     "value": 145.845105335054
+    },
+    {
+     "period": "2026-W40",
+     "value": 165.847003742447
+    },
+    {
+     "period": "2026-W41",
+     "value": 171.83935968543
+    },
+    {
+     "period": "2026-W42",
+     "value": 163.830896595589
+    },
+    {
+     "period": "2026-W43",
+     "value": 188.01218444553
+    },
+    {
+     "period": "2026-W44",
+     "value": 193.583878704232
+    },
+    {
+     "period": "2026-W45",
+     "value": 209.479742661067
+    },
+    {
+     "period": "2026-W46",
+     "value": 211.280142506486
+    },
+    {
+     "period": "2026-W47",
+     "value": 314.875955922339
+    },
+    {
+     "period": "2026-W48",
+     "value": 260.773462199621
+    },
+    {
+     "period": "2026-W49",
+     "value": 236.635851974675
+    }
+   ],
+   "unit": "trillion tokens per week",
+   "series2": [
+    {
+     "period": "2026-12-08",
+     "value": 2.1,
+     "n_models": 445
+    }
+   ],
+   "series2_label": "median completion price, USD per million tokens",
+   "data_status": "live",
+   "sources": [
+    {
+     "key": "openrouter_models",
+     "name": "OpenRouter model list with prices",
+     "license": "OpenRouter terms of service (public endpoint); we archive our own daily snapshots",
+     "access": "open, no key",
+     "retrieved": "2026-12-08",
+     "attribution": "Source: OpenRouter model list (openrouter.ai/api/v1/models), retrieved {date}."
+    },
+    {
+     "key": "openrouter_rankings",
+     "name": "OpenRouter Data API, rankings-daily",
+     "license": "CC BY 4.0",
+     "access": "free account and API key",
+     "retrieved": "2026-12-08T08:38:37.417Z",
+     "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of {as_of}. Licensed under CC BY 4.0."
+    }
+   ],
+   "id": "P2",
+   "name": "Economic thickening",
+   "indicator": "Weekly token volume (OpenRouter) set against a task-adjusted price index from archived model prices",
+   "judgment": "not yet registered",
+   "threshold_draft": 1.2,
+   "window": "2025-01-01/2027-12-31",
+   "latest": {
+    "period": "2026-W49",
+    "value": 236.635851974675
+   }
+  },
+  "P3": {
+   "series": [],
+   "data_status": "awaiting provider event log and OpenRouter key",
+   "sources": [
+    {
+     "key": "openrouter_rankings",
+     "name": "OpenRouter Data API, rankings-daily",
+     "license": "CC BY 4.0",
+     "access": "free account and API key",
+     "retrieved": null,
+     "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of {as_of}. Licensed under CC BY 4.0."
+    }
+   ],
+   "id": "P3",
+   "name": "Epistemic thickening",
+   "indicator": "Share of provider application launches in the categories with the fastest observed usage growth",
+   "judgment": "not yet registered",
+   "threshold_draft": 0.6,
+   "window": "2025-01-01/2028-12-31",
+   "latest": null
+  },
+  "P4": {
+   "series": [],
+   "context": {
+    "ted_notices_it_software_sweden": [
+     {
+      "period": "2023",
+      "notices": 2636,
+      "framework": 79
+     },
+     {
+      "period": "2024",
+      "notices": 2579,
+      "framework": 700
+     },
+     {
+      "period": "2025",
+      "notices": 2761,
+      "framework": 773
+     },
+     {
+      "period": "2026",
+      "notices": 2789,
+      "framework": 774
+     }
+    ],
+    "jobtech": {
+     "it_ads": [
+      {
+       "period": "2023-01",
+       "value": 5803
+      },
+      {
+       "period": "2023-02",
+       "value": 5019
+      },
+      {
+       "period": "2023-03",
+       "value": 6423
+      },
+      {
+       "period": "2023-04",
+       "value": 4833
+      },
+      {
+       "period": "2023-05",
+       "value": 7386
+      },
+      {
+       "period": "2023-06",
+       "value": 5096
+      },
+      {
+       "period": "2023-07",
+       "value": 3251
+      },
+      {
+       "period": "2023-08",
+       "value": 4277
+      },
+      {
+       "period": "2023-09",
+       "value": 4349
+      },
+      {
+       "period": "2023-10",
+       "value": 4481
+      },
+      {
+       "period": "2023-11",
+       "value": 4510
+      },
+      {
+       "period": "2023-12",
+       "value": 4105
+      },
+      {
+       "period": "2024-01",
+       "value": 3895
+      },
+      {
+       "period": "2024-02",
+       "value": 4053
+      },
+      {
+       "period": "2024-03",
+       "value": 3837
+      },
+      {
+       "period": "2024-04",
+       "value": 3853
+      },
+      {
+       "period": "2024-05",
+       "value": 3506
+      },
+      {
+       "period": "2024-06",
+       "value": 3392
+      },
+      {
+       "period": "2024-07",
+       "value": 2375
+      },
+      {
+       "period": "2024-08",
+       "value": 2996
+      },
+      {
+       "period": "2024-09",
+       "value": 3694
+      },
+      {
+       "period": "2024-10",
+       "value": 3930
+      },
+      {
+       "period": "2024-11",
+       "value": 3796
+      },
+      {
+       "period": "2024-12",
+       "value": 3491
+      },
+      {
+       "period": "2025-01",
+       "value": 3789
+      },
+      {
+       "period": "2025-02",
+       "value": 3594
+      },
+      {
+       "period": "2025-03",
+       "value": 3662
+      },
+      {
+       "period": "2025-04",
+       "value": 4611
+      },
+      {
+       "period": "2025-05",
+       "value": 3388
+      },
+      {
+       "period": "2025-06",
+       "value": 2597
+      },
+      {
+       "period": "2025-07",
+       "value": 2185
+      },
+      {
+       "period": "2025-08",
+       "value": 1994
+      },
+      {
+       "period": "2025-09",
+       "value": 3379
+      },
+      {
+       "period": "2025-10",
+       "value": 3575
+      },
+      {
+       "period": "2025-11",
+       "value": 3073
+      },
+      {
+       "period": "2025-12",
+       "value": 3128
+      },
+      {
+       "period": "2026-01",
+       "value": 2876
+      },
+      {
+       "period": "2026-02",
+       "value": 3060
+      },
+      {
+       "period": "2026-03",
+       "value": 2894
+      },
+      {
+       "period": "2026-04",
+       "value": 3089
+      },
+      {
+       "period": "2026-05",
+       "value": 2616
+      },
+      {
+       "period": "2026-06",
+       "value": 2729
+      },
+      {
+       "period": "2026-07",
+       "value": 1674
+      },
+      {
+       "period": "2026-08",
+       "value": 2292
+      },
+      {
+       "period": "2026-09",
+       "value": 2902
+      },
+      {
+       "period": "2026-10",
+       "value": 2439
+      },
+      {
+       "period": "2026-11",
+       "value": 1724
+      },
+      {
+       "period": "2026-12",
+       "value": 34
+      }
+     ],
+     "ai_ads": [
+      {
+       "period": "2023-01",
+       "value": 19
+      },
+      {
+       "period": "2023-02",
+       "value": 21
+      },
+      {
+       "period": "2023-03",
+       "value": 31
+      },
+      {
+       "period": "2023-04",
+       "value": 22
+      },
+      {
+       "period": "2023-05",
+       "value": 32
+      },
+      {
+       "period": "2023-06",
+       "value": 27
+      },
+      {
+       "period": "2023-07",
+       "value": 23
+      },
+      {
+       "period": "2023-08",
+       "value": 23
+      },
+      {
+       "period": "2023-09",
+       "value": 40
+      },
+      {
+       "period": "2023-10",
+       "value": 34
+      },
+      {
+       "period": "2023-11",
+       "value": 39
+      },
+      {
+       "period": "2023-12",
+       "value": 32
+      },
+      {
+       "period": "2024-01",
+       "value": 44
+      },
+      {
+       "period": "2024-02",
+       "value": 36
+      },
+      {
+       "period": "2024-03",
+       "value": 38
+      },
+      {
+       "period": "2024-04",
+       "value": 42
+      },
+      {
+       "period": "2024-05",
+       "value": 44
+      },
+      {
+       "period": "2024-06",
+       "value": 46
+      },
+      {
+       "period": "2024-07",
+       "value": 26
+      },
+      {
+       "period": "2024-08",
+       "value": 23
+      },
+      {
+       "period": "2024-09",
+       "value": 39
+      },
+      {
+       "period": "2024-10",
+       "value": 51
+      },
+      {
+       "period": "2024-11",
+       "value": 69
+      },
+      {
+       "period": "2024-12",
+       "value": 38
+      },
+      {
+       "period": "2025-01",
+       "value": 51
+      },
+      {
+       "period": "2025-02",
+       "value": 49
+      },
+      {
+       "period": "2025-03",
+       "value": 59
+      },
+      {
+       "period": "2025-04",
+       "value": 189
+      },
+      {
+       "period": "2025-05",
+       "value": 463
+      },
+      {
+       "period": "2025-06",
+       "value": 488
+      },
+      {
+       "period": "2025-07",
+       "value": 378
+      },
+      {
+       "period": "2025-08",
+       "value": 398
+      },
+      {
+       "period": "2025-09",
+       "value": 542
+      },
+      {
+       "period": "2025-10",
+       "value": 692
+      },
+      {
+       "period": "2025-11",
+       "value": 585
+      },
+      {
+       "period": "2025-12",
+       "value": 617
+      },
+      {
+       "period": "2026-01",
+       "value": 466
+      },
+      {
+       "period": "2026-02",
+       "value": 595
+      },
+      {
+       "period": "2026-03",
+       "value": 587
+      },
+      {
+       "period": "2026-04",
+       "value": 705
+      },
+      {
+       "period": "2026-05",
+       "value": 683
+      },
+      {
+       "period": "2026-06",
+       "value": 765
+      },
+      {
+       "period": "2026-07",
+       "value": 514
+      },
+      {
+       "period": "2026-08",
+       "value": 695
+      },
+      {
+       "period": "2026-09",
+       "value": 909
+      },
+      {
+       "period": "2026-10",
+       "value": 809
+      },
+      {
+       "period": "2026-11",
+       "value": 478
+      },
+      {
+       "period": "2026-12",
+       "value": 5
+      }
+     ]
+    }
+   },
+   "data_status": "awaiting call-off data from central purchasing bodies (requested)",
+   "sources": [
+    {
+     "key": "framework_calloffs",
+     "name": "Call-offs from national framework agreements (Kammarkollegiet, Adda)",
+     "license": "to be agreed",
+     "access": "on request (records request to Kammarkollegiet, data agreement with Adda)",
+     "retrieved": null,
+     "attribution": null
+    },
+    {
+     "key": "ted",
+     "name": "Tenders Electronic Daily (TED) search API v3",
+     "license": "EU open data (Commission Decision 2011/833/EU)",
+     "access": "open, no key",
+     "retrieved": "2026-12-08T08:33:50+00:00",
+     "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
+    },
+    {
+     "key": "jobtech_historical",
+     "name": "JobTech Dev historical job ads (Arbetsförmedlingen)",
+     "license": "open data (Arbetsförmedlingen)",
+     "access": "open, no key",
+     "retrieved": "2026-12-08T08:28:59+00:00",
+     "attribution": "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
+    }
+   ],
+   "id": "P4",
+   "name": "Coupling",
+   "indicator": "Renewal and extension rate with the incumbent supplier, organizations without retained competence and with a single supplier minus comparison group",
+   "judgment": "not yet registered",
+   "threshold_draft": 0.15,
+   "window": "2025-01-01/2029-12-31",
+   "latest": null
+  },
+  "P5": {
+   "series": [],
+   "data_status": "awaiting call-off data from central purchasing bodies (requested)",
+   "sources": [
+    {
+     "key": "framework_calloffs",
+     "name": "Call-offs from national framework agreements (Kammarkollegiet, Adda)",
+     "license": "to be agreed",
+     "access": "on request (records request to Kammarkollegiet, data agreement with Adda)",
+     "retrieved": null,
+     "attribution": null
+    },
+    {
+     "key": "ted",
+     "name": "Tenders Electronic Daily (TED) search API v3",
+     "license": "EU open data (Commission Decision 2011/833/EU)",
+     "access": "open, no key",
+     "retrieved": "2026-12-08T08:33:50+00:00",
+     "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
+    }
+   ],
+   "id": "P5",
+   "name": "Dependency",
+   "indicator": "Renewal price relative to list price trend, low-alternative group minus comparison group",
+   "judgment": "not yet registered",
+   "threshold_draft": 0.1,
+   "window": "2026-01-01/2029-12-31",
+   "latest": null
+  },
+  "P6": {
+   "series": [
+    {
+     "period": "2022Q1",
+     "value": 6.83
+    },
+    {
+     "period": "2022Q2",
+     "value": 6.28
+    },
+    {
+     "period": "2022Q3",
+     "value": 7.63
+    },
+    {
+     "period": "2022Q4",
+     "value": 6.93
+    },
+    {
+     "period": "2023Q1",
+     "value": 6.79
+    },
+    {
+     "period": "2023Q2",
+     "value": 8.18
+    },
+    {
+     "period": "2023Q3",
+     "value": 14.62
+    },
+    {
+     "period": "2023Q4",
+     "value": 10.15
+    },
+    {
+     "period": "2024Q1",
+     "value": 11.29
+    },
+    {
+     "period": "2024Q2",
+     "value": 11.7
+    },
+    {
+     "period": "2024Q3",
+     "value": 10.79
+    },
+    {
+     "period": "2024Q4",
+     "value": 12.24
+    },
+    {
+     "period": "2025Q1",
+     "value": 13.73
+    },
+    {
+     "period": "2025Q2",
+     "value": 12.38
+    },
+    {
+     "period": "2025Q3",
+     "value": 11.75
+    },
+    {
+     "period": "2025Q4",
+     "value": 13.84
+    },
+    {
+     "period": "2026Q1",
+     "value": 16.79
+    },
+    {
+     "period": "2026Q2",
+     "value": 16.44
+    },
+    {
+     "period": "2026Q3",
+     "value": 19.88
+    }
+   ],
+   "unit": "pp",
+   "data_status": "live",
+   "sources": [
+    {
+     "key": "sec_edgar",
+     "name": "SEC EDGAR XBRL company facts",
+     "license": "US public domain",
+     "access": "open, requires a descriptive User-Agent with a contact address",
+     "retrieved": "2026-12-08T08:50:31+00:00",
+     "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
+    }
+   ],
+   "id": "P6",
+   "name": "Boundary condition",
+   "indicator": "Gross margin trend, anchored firms minus cognitive-work firms (percentage points)",
+   "judgment": "not yet registered",
+   "threshold_draft": 2.0,
+   "window": "2025-01-01/2027-12-31",
+   "latest": {
+    "period": "2026Q3",
+    "value": 19.88
+   }
+  },
+  "P7": {
+   "series": [
+    {
+     "period": "2022Q1",
+     "value": -34.02,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2022Q2",
+     "value": -34.83,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2022Q3",
+     "value": -35.74,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2022Q4",
+     "value": -36.93,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2023Q1",
+     "value": -38.47,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2023Q2",
+     "value": -39.7,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2023Q3",
+     "value": -38.68,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2023Q4",
+     "value": -37.37,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2024Q1",
+     "value": -35.93,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2024Q2",
+     "value": -33.16,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2024Q3",
+     "value": -38.39,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2024Q4",
+     "value": -33.87,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2025Q1",
+     "value": -33.57,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2025Q2",
+     "value": -37.98,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2025Q3",
+     "value": -30.87,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2025Q4",
+     "value": -30.72,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2026Q1",
+     "value": -30.97,
+     "n_a": 8,
+     "n_b": 7
+    },
+    {
+     "period": "2026Q2",
+     "value": -28.89,
+     "n_a": 8,
+     "n_b": 7
+    }
+   ],
+   "unit": "pp",
+   "data_status": "live",
+   "sources": [
+    {
+     "key": "sec_edgar",
+     "name": "SEC EDGAR XBRL company facts",
+     "license": "US public domain",
+     "access": "open, requires a descriptive User-Agent with a contact address",
+     "retrieved": "2026-12-08T08:50:31+00:00",
+     "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
+    },
+    {
+     "key": "entsoe",
+     "name": "ENTSO-E Transparency Platform, day-ahead prices SE1 to SE4",
+     "license": "ENTSO-E Transparency Platform terms",
+     "access": "free registration and security token",
+     "retrieved": null,
+     "attribution": "Source: ENTSO-E Transparency Platform, retrieved {date}."
+    }
+   ],
+   "id": "P7",
+   "name": "Bottleneck",
+   "indicator": "Median gross margin of compute-layer firms minus median gross margin of application-software firms (percentage points), with Nordic day-ahead prices as context",
+   "judgment": "not yet registered",
+   "threshold_draft": 10.0,
+   "window": "2025-01-01/2027-12-31",
+   "latest": {
+    "period": "2026Q2",
+    "value": -28.89,
+    "n_a": 8,
+    "n_b": 7
+   }
+  }
+ },
+ "context": {
+  "eurostat_ai_use": {
+   "series": [
+    {
+     "period": "2021",
+     "geo": "EU27_2020",
+     "value": 7.65
+    },
+    {
+     "period": "2021",
+     "geo": "SE",
+     "value": 9.92
+    },
+    {
+     "period": "2023",
+     "geo": "EU27_2020",
+     "value": 8.06
+    },
+    {
+     "period": "2023",
+     "geo": "SE",
+     "value": 10.37
+    },
+    {
+     "period": "2024",
+     "geo": "EU27_2020",
+     "value": 13.48
+    },
+    {
+     "period": "2024",
+     "geo": "SE",
+     "value": 25.09
+    },
+    {
+     "period": "2025",
+     "geo": "EU27_2020",
+     "value": 19.95
+    },
+    {
+     "period": "2025",
+     "geo": "SE",
+     "value": 35.04
+    }
+   ],
+   "source": {
+    "key": "eurostat_ai",
+    "name": "Eurostat, use of artificial intelligence in enterprises (isoc_eb_ai)",
+    "license": "Eurostat reuse policy (CC BY 4.0)",
+    "access": "open",
+    "retrieved": "2026-12-08T08:24:10+00:00",
+    "attribution": "Source: Eurostat (isoc_eb_ai), retrieved {date}."
+   }
+  }
+ },
+ "firm_margins": {
+  "ACN": {
+   "2008Q4": 29.18,
+   "2009Q1": 28.68,
+   "2009Q2": 30.17,
+   "2009Q3": 30.16,
+   "2009Q4": 31.04,
+   "2010Q1": 30.52,
+   "2010Q2": 32.33,
+   "2010Q3": 31.63,
+   "2010Q4": 30.02,
+   "2011Q1": 29.51,
+   "2011Q2": 32.06,
+   "2011Q3": 30.88,
+   "2011Q4": 29.67,
+   "2012Q1": 29.15,
+   "2012Q2": 31.03,
+   "2012Q3": 30.86,
+   "2012Q4": 30.86,
+   "2013Q1": 29.76,
+   "2013Q2": 31.63,
+   "2013Q3": 31.22,
+   "2013Q4": 31.4,
+   "2014Q1": 29.47,
+   "2014Q2": 30.78,
+   "2014Q3": 29.86,
+   "2014Q4": 30.44,
+   "2015Q1": 28.25,
+   "2015Q2": 30.51,
+   "2015Q3": 29.94,
+   "2015Q4": 30.27,
+   "2016Q1": 28.22,
+   "2016Q2": 29.99,
+   "2016Q3": 29.62,
+   "2016Q4": 30.31,
+   "2017Q1": 28.58,
+   "2017Q2": 31.1,
+   "2017Q3": 29.94,
+   "2017Q4": 31.0,
+   "2018Q1": 28.86,
+   "2018Q2": 31.15,
+   "2018Q3": 30.82,
+   "2018Q4": 31.09,
+   "2019Q1": 29.22,
+   "2019Q2": 31.79,
+   "2019Q3": 31.07,
+   "2019Q4": 32.11,
+   "2020Q1": 30.15,
+   "2020Q2": 32.1,
+   "2020Q3": 31.75,
+   "2020Q4": 33.14,
+   "2021Q1": 29.74,
+   "2021Q2": 33.21,
+   "2021Q3": 33.28,
+   "2021Q4": 32.85,
+   "2022Q1": 30.07,
+   "2022Q2": 32.89,
+   "2022Q3": 32.07,
+   "2022Q4": 32.93,
+   "2023Q1": 30.57,
+   "2023Q2": 33.38,
+   "2023Q3": 32.42,
+   "2023Q4": 33.58,
+   "2024Q1": 30.88,
+   "2024Q2": 33.39,
+   "2024Q3": 32.53,
+   "2024Q4": 32.92,
+   "2025Q1": 29.86,
+   "2025Q2": 32.87,
+   "2025Q3": 31.89,
+   "2025Q4": 33.07,
+   "2026Q1": 30.26,
+   "2026Q2": 32.77,
+   "2026Q3": 32.04
+  },
+  "ADBE": {
+   "2008Q2": 90.66,
+   "2008Q3": 87.51,
+   "2009Q1": 90.16,
+   "2009Q2": 89.78,
+   "2009Q3": 90.67,
+   "2009Q4": 89.13,
+   "2010Q1": 89.59,
+   "2010Q2": 88.57,
+   "2010Q3": 89.99,
+   "2010Q4": 89.36,
+   "2011Q1": 89.53,
+   "2011Q2": 89.33,
+   "2011Q3": 89.67,
+   "2011Q4": 89.9,
+   "2012Q1": 89.64,
+   "2012Q2": 88.36,
+   "2012Q3": 88.93,
+   "2012Q4": 89.16,
+   "2013Q1": 84.45,
+   "2013Q2": 86.61,
+   "2013Q3": 85.22,
+   "2013Q4": 85.84,
+   "2014Q1": 85.15,
+   "2014Q2": 85.5,
+   "2014Q3": 84.31,
+   "2014Q4": 85.01,
+   "2015Q1": 84.96,
+   "2015Q2": 84.07,
+   "2015Q3": 84.32,
+   "2015Q4": 84.59,
+   "2016Q1": 85.65,
+   "2016Q2": 85.55,
+   "2016Q3": 86.15,
+   "2016Q4": 86.54,
+   "2017Q1": 85.89,
+   "2017Q2": 86.49,
+   "2017Q3": 85.72,
+   "2017Q4": 86.5,
+   "2018Q1": 87.55,
+   "2018Q2": 87.18,
+   "2018Q3": 87.1,
+   "2018Q4": 85.42,
+   "2019Q1": 84.74,
+   "2019Q2": 85.17,
+   "2019Q3": 85.32,
+   "2019Q4": 84.89,
+   "2020Q1": 85.38,
+   "2020Q2": 86.73,
+   "2020Q3": 86.76,
+   "2020Q4": 87.5,
+   "2021Q1": 88.55,
+   "2021Q2": 88.42,
+   "2021Q3": 88.13,
+   "2022Q1": 87.99,
+   "2022Q2": 87.71,
+   "2022Q3": 87.68,
+   "2023Q1": 87.8,
+   "2023Q2": 88.12,
+   "2023Q3": 88.14,
+   "2024Q1": 88.61,
+   "2024Q2": 88.74,
+   "2024Q3": 89.76,
+   "2025Q1": 89.11,
+   "2025Q2": 89.14,
+   "2025Q3": 89.28,
+   "2026Q1": 89.62,
+   "2026Q2": 89.2,
+   "2026Q3": 88.71,
+   "2021Q4": 87.66,
+   "2022Q4": 87.45,
+   "2023Q4": 87.44,
+   "2024Q4": 89.01,
+   "2025Q4": 89.52
+  },
+  "ADSK": {
+   "2008Q1": 90.31,
+   "2008Q2": 90.36,
+   "2008Q3": 91.29,
+   "2009Q1": 87.72,
+   "2009Q2": 87.92,
+   "2009Q3": 89.21,
+   "2009Q4": 90.27,
+   "2010Q1": 89.19,
+   "2010Q2": 89.76,
+   "2010Q3": 89.83,
+   "2010Q4": 90.83,
+   "2011Q1": 89.66,
+   "2011Q2": 89.49,
+   "2011Q3": 89.14,
+   "2011Q4": 90.29,
+   "2012Q1": 90.01,
+   "2012Q2": 89.48,
+   "2012Q3": 89.43,
+   "2012Q4": 89.78,
+   "2013Q1": 88.17,
+   "2013Q2": 87.93,
+   "2013Q3": 87.91,
+   "2013Q4": 87.74,
+   "2014Q1": 86.72,
+   "2014Q2": 86.2,
+   "2014Q3": 86.08,
+   "2014Q4": 86.53,
+   "2015Q1": 85.8,
+   "2015Q2": 84.74,
+   "2015Q3": 84.83,
+   "2015Q4": 85.36,
+   "2016Q1": 81.95,
+   "2016Q2": 84.55,
+   "2016Q3": 83.35,
+   "2016Q4": 82.69,
+   "2017Q1": 83.9,
+   "2017Q2": 85.13,
+   "2017Q3": 84.96,
+   "2017Q4": 86.8,
+   "2018Q1": 88.07,
+   "2018Q2": 88.59,
+   "2018Q3": 89.06,
+   "2018Q4": 89.56,
+   "2019Q1": 88.76,
+   "2019Q2": 90.02,
+   "2019Q3": 90.57,
+   "2019Q4": 90.75,
+   "2020Q1": 90.75,
+   "2020Q2": 91.14,
+   "2020Q3": 91.21,
+   "2020Q4": 91.28,
+   "2021Q1": 90.7,
+   "2021Q2": 90.0,
+   "2021Q3": 90.41,
+   "2022Q1": 90.0,
+   "2022Q2": 90.38,
+   "2022Q3": 90.62,
+   "2023Q1": 89.99,
+   "2023Q2": 90.56,
+   "2023Q3": 91.02,
+   "2024Q1": 90.33,
+   "2024Q2": 90.7,
+   "2024Q3": 90.64,
+   "2025Q1": 90.2,
+   "2025Q2": 90.98,
+   "2025Q3": 91.1,
+   "2026Q1": 90.95,
+   "2026Q2": 91.4,
+   "2026Q3": 90.56,
+   "2008Q4": 90.1,
+   "2021Q4": 90.75,
+   "2022Q4": 90.59,
+   "2023Q4": 91.15,
+   "2024Q4": 90.6,
+   "2025Q4": 91.52
+  },
+  "AMD": {
+   "2012Q1": 1.7,
+   "2012Q2": 45.15,
+   "2012Q3": 30.89,
+   "2013Q1": 40.9,
+   "2013Q2": 39.53,
+   "2013Q3": 35.66,
+   "2014Q1": 34.86,
+   "2014Q2": 34.56,
+   "2014Q3": 34.57,
+   "2015Q1": 31.65,
+   "2015Q2": 24.63,
+   "2015Q3": 22.53,
+   "2016Q1": 32.33,
+   "2016Q2": 31.06,
+   "2016Q3": 4.51,
+   "2016Q4": 31.74,
+   "2017Q1": 32.09,
+   "2017Q2": 33.54,
+   "2017Q3": 36.05,
+   "2017Q4": 33.73,
+   "2018Q1": 36.25,
+   "2018Q2": 37.13,
+   "2018Q3": 39.99,
+   "2018Q4": 37.84,
+   "2019Q1": 40.96,
+   "2019Q2": 40.56,
+   "2019Q3": 43.14,
+   "2019Q4": 44.62,
+   "2020Q1": 45.8,
+   "2020Q2": 43.89,
+   "2020Q3": 43.91,
+   "2020Q4": 44.73,
+   "2021Q1": 46.07,
+   "2021Q2": 47.53,
+   "2021Q3": 48.37,
+   "2022Q1": 47.87,
+   "2022Q2": 46.23,
+   "2022Q3": 42.3,
+   "2023Q1": 44.07,
+   "2023Q2": 45.59,
+   "2023Q3": 47.36,
+   "2024Q1": 46.78,
+   "2024Q2": 49.08,
+   "2024Q3": 50.14,
+   "2025Q1": 50.23,
+   "2025Q2": 39.8,
+   "2025Q3": 51.7,
+   "2026Q1": 52.82,
+   "2026Q2": 53.77,
+   "2026Q3": 53.9,
+   "2012Q4": 15.41,
+   "2013Q4": 34.8,
+   "2014Q4": 29.06,
+   "2015Q4": 29.54,
+   "2021Q4": 50.27,
+   "2022Q4": 42.92,
+   "2023Q4": 47.2,
+   "2024Q4": 50.69,
+   "2025Q4": 54.3
+  },
+  "ANET": {
+   "2013Q2": 64.56,
+   "2013Q3": 64.0,
+   "2014Q1": 69.38,
+   "2014Q2": 67.69,
+   "2014Q3": 64.94,
+   "2014Q4": 67.12,
+   "2015Q1": 65.77,
+   "2015Q2": 65.4,
+   "2015Q3": 65.16,
+   "2015Q4": 63.63,
+   "2016Q1": 64.03,
+   "2016Q2": 63.8,
+   "2016Q3": 64.22,
+   "2016Q4": 64.08,
+   "2017Q1": 63.85,
+   "2017Q2": 64.11,
+   "2017Q3": 64.12,
+   "2017Q4": 65.65,
+   "2018Q1": 64.11,
+   "2018Q2": 64.23,
+   "2018Q3": 64.19,
+   "2018Q4": 62.95,
+   "2019Q1": 63.92,
+   "2019Q2": 64.14,
+   "2019Q3": 63.76,
+   "2019Q4": 64.48,
+   "2020Q1": 64.67,
+   "2020Q2": 63.65,
+   "2020Q3": 63.58,
+   "2020Q4": 63.93,
+   "2021Q1": 63.71,
+   "2021Q2": 64.21,
+   "2021Q3": 63.93,
+   "2022Q1": 63.15,
+   "2022Q2": 61.15,
+   "2022Q3": 60.33,
+   "2023Q1": 59.53,
+   "2023Q2": 60.6,
+   "2023Q3": 62.43,
+   "2024Q1": 63.73,
+   "2024Q2": 64.91,
+   "2024Q3": 64.15,
+   "2025Q1": 63.65,
+   "2025Q2": 65.25,
+   "2025Q3": 64.56,
+   "2026Q1": 61.9,
+   "2026Q2": 62.93,
+   "2026Q3": 63.59,
+   "2021Q4": 63.4,
+   "2022Q4": 60.26,
+   "2023Q4": 64.87,
+   "2024Q4": 63.77,
+   "2025Q4": 62.86
+  },
+  "AVGO": {
+   "2016Q4": 48.35,
+   "2017Q1": 47.16,
+   "2017Q2": 48.15,
+   "2017Q3": 49.19,
+   "2017Q4": 49.33,
+   "2018Q1": 50.88,
+   "2018Q2": 51.73,
+   "2018Q3": 53.91,
+   "2018Q4": 55.42,
+   "2019Q1": 55.99,
+   "2019Q2": 55.01,
+   "2019Q3": 54.57,
+   "2019Q4": 55.72,
+   "2020Q1": 55.54,
+   "2020Q2": 56.97,
+   "2020Q3": 57.94,
+   "2020Q4": 59.38,
+   "2021Q1": 61.38,
+   "2021Q2": 61.92,
+   "2021Q4": 65.52,
+   "2022Q1": 67.12,
+   "2022Q2": 67.12,
+   "2022Q4": 67.35,
+   "2023Q1": 70.02,
+   "2023Q2": 69.45,
+   "2023Q4": 61.66,
+   "2024Q1": 62.27,
+   "2024Q2": 63.92,
+   "2024Q4": 68.01,
+   "2025Q1": 67.96,
+   "2025Q2": 67.1,
+   "2025Q4": 68.13,
+   "2026Q1": 69.48,
+   "2026Q2": 69.13,
+   "2021Q3": 62.62,
+   "2022Q3": 66.36,
+   "2023Q3": 68.93,
+   "2024Q3": 64.05,
+   "2025Q3": 67.99
+  },
+  "BR": {
+   "2009Q3": 22.75,
+   "2009Q4": 24.54,
+   "2010Q1": 22.39,
+   "2010Q3": 20.12,
+   "2010Q4": 19.38,
+   "2011Q1": 22.86,
+   "2011Q2": 33.35,
+   "2011Q3": 19.65,
+   "2011Q4": 20.26,
+   "2012Q1": 23.07,
+   "2012Q2": 33.91,
+   "2012Q3": 21.34,
+   "2012Q4": 21.41,
+   "2013Q1": 26.1,
+   "2013Q2": 34.81,
+   "2013Q3": 27.09,
+   "2013Q4": 26.03,
+   "2014Q1": 29.47,
+   "2014Q2": 37.78,
+   "2014Q3": 26.86,
+   "2014Q4": 27.95,
+   "2015Q1": 28.63,
+   "2015Q2": 40.29,
+   "2015Q3": 26.25,
+   "2015Q4": 27.3,
+   "2016Q1": 29.37,
+   "2016Q2": 39.84,
+   "2016Q3": 19.81,
+   "2016Q4": 20.71,
+   "2017Q1": 23.31,
+   "2017Q2": 32.37,
+   "2017Q3": 21.5,
+   "2017Q4": 24.04,
+   "2018Q1": 25.12,
+   "2018Q2": 34.15,
+   "2018Q3": 24.03,
+   "2018Q4": 23.01,
+   "2019Q1": 30.82,
+   "2019Q2": 32.99,
+   "2019Q3": 23.31,
+   "2019Q4": 19.38,
+   "2020Q1": 30.19,
+   "2020Q2": 35.08,
+   "2020Q3": 22.64,
+   "2020Q4": 23.56,
+   "2021Q1": 30.88,
+   "2021Q2": 33.62,
+   "2021Q3": 23.37,
+   "2021Q4": 22.32,
+   "2022Q1": 29.74,
+   "2022Q3": 22.82,
+   "2022Q4": 23.57,
+   "2023Q1": 30.87,
+   "2023Q3": 24.86,
+   "2023Q4": 24.75,
+   "2024Q1": 31.23,
+   "2024Q3": 24.45,
+   "2024Q4": 27.9,
+   "2025Q1": 31.78,
+   "2025Q3": 26.59,
+   "2025Q4": 27.63,
+   "2026Q1": 32.09,
+   "2026Q3": 25.67,
+   "2010Q2": 33.74,
+   "2022Q2": 33.44,
+   "2023Q2": 36.97,
+   "2024Q2": 35.55,
+   "2025Q2": 37.27,
+   "2026Q2": 38.43
+  },
+  "CHGG": {
+   "2013Q1": 18.95,
+   "2013Q2": 47.0,
+   "2013Q3": 5.13,
+   "2013Q4": 51.28,
+   "2014Q1": 11.97,
+   "2014Q2": 40.15,
+   "2014Q3": 16.25,
+   "2014Q4": 54.25,
+   "2015Q1": 22.83,
+   "2015Q2": 45.94,
+   "2015Q3": 24.07,
+   "2015Q4": 61.29,
+   "2016Q1": 41.6,
+   "2016Q2": 59.64,
+   "2016Q3": 45.76,
+   "2016Q4": 67.38,
+   "2017Q1": 65.82,
+   "2017Q2": 69.74,
+   "2017Q3": 64.31,
+   "2017Q4": 73.63,
+   "2018Q1": 73.72,
+   "2018Q2": 76.04,
+   "2018Q3": 73.17,
+   "2018Q4": 76.93,
+   "2019Q1": 76.04,
+   "2019Q2": 78.14,
+   "2019Q3": 76.46,
+   "2019Q4": 79.15,
+   "2020Q1": 67.79,
+   "2020Q2": 71.55,
+   "2020Q3": 59.5,
+   "2020Q4": 72.23,
+   "2021Q1": 64.02,
+   "2021Q2": 69.41,
+   "2021Q3": 60.97,
+   "2022Q1": 72.76,
+   "2022Q2": 76.54,
+   "2022Q3": 72.56,
+   "2023Q1": 73.8,
+   "2023Q2": 74.07,
+   "2023Q3": 47.06,
+   "2024Q1": 73.33,
+   "2024Q2": 72.17,
+   "2024Q3": 68.21,
+   "2025Q1": 55.54,
+   "2025Q2": 66.25,
+   "2025Q3": 59.22,
+   "2026Q1": 59.89,
+   "2026Q2": 54.55,
+   "2026Q3": 52.16,
+   "2021Q4": 73.15,
+   "2022Q4": 74.94,
+   "2023Q4": 75.63,
+   "2024Q4": 68.22,
+   "2025Q4": 57.34
+  },
+  "CNXC": {
+   "2020Q1": 37.45,
+   "2020Q2": 32.37,
+   "2020Q3": 35.45,
+   "2021Q1": 35.92,
+   "2021Q2": 35.24,
+   "2021Q3": 34.45,
+   "2022Q1": 35.03,
+   "2022Q2": 35.64,
+   "2022Q3": 35.89,
+   "2023Q1": 35.51,
+   "2023Q2": 35.93,
+   "2023Q3": 36.36,
+   "2024Q1": 35.65,
+   "2024Q2": 36.02,
+   "2024Q3": 36.2,
+   "2025Q1": 36.08,
+   "2025Q2": 35.09,
+   "2025Q3": 34.43,
+   "2026Q1": 33.98,
+   "2026Q2": 33.44,
+   "2026Q3": 34.6,
+   "2020Q4": 35.26,
+   "2021Q4": 35.41,
+   "2022Q4": 36.16,
+   "2023Q4": 36.89,
+   "2024Q4": 35.56,
+   "2025Q4": 34.31
+  },
+  "COUR": {
+   "2020Q1": 53.66,
+   "2020Q2": 52.31,
+   "2020Q3": 52.86,
+   "2021Q1": 56.06,
+   "2021Q2": 59.68,
+   "2021Q3": 61.63,
+   "2022Q1": 64.46,
+   "2022Q2": 62.85,
+   "2022Q3": 64.2,
+   "2023Q1": 52.47,
+   "2023Q2": 51.85,
+   "2023Q3": 50.3,
+   "2024Q1": 52.93,
+   "2024Q2": 52.97,
+   "2024Q3": 54.63,
+   "2025Q1": 54.6,
+   "2025Q2": 54.89,
+   "2025Q3": 54.58,
+   "2026Q1": 55.49,
+   "2026Q2": 58.07,
+   "2026Q3": 58.43,
+   "2020Q4": 52.24,
+   "2021Q4": 62.01,
+   "2022Q4": 61.81,
+   "2023Q4": 52.9,
+   "2024Q4": 53.29,
+   "2025Q4": 54.24
+  },
+  "CRM": {
+   "2008Q2": 79.44,
+   "2008Q3": 79.62,
+   "2009Q1": 79.73,
+   "2009Q2": 80.23,
+   "2009Q3": 80.16,
+   "2009Q4": 80.78,
+   "2010Q1": 81.0,
+   "2010Q2": 80.27,
+   "2010Q3": 80.86,
+   "2010Q4": 79.79,
+   "2011Q1": 79.57,
+   "2011Q2": 77.86,
+   "2011Q3": 78.0,
+   "2011Q4": 78.42,
+   "2012Q1": 78.21,
+   "2012Q2": 77.8,
+   "2012Q3": 76.38,
+   "2012Q4": 78.03,
+   "2013Q1": 76.59,
+   "2013Q2": 77.25,
+   "2013Q3": 75.08,
+   "2013Q4": 76.12,
+   "2014Q1": 76.17,
+   "2014Q2": 76.65,
+   "2014Q3": 75.92,
+   "2014Q4": 75.36,
+   "2015Q1": 74.73,
+   "2015Q2": 75.2,
+   "2015Q3": 75.25,
+   "2015Q4": 75.48,
+   "2016Q1": 74.07,
+   "2016Q2": 74.19,
+   "2016Q3": 72.7,
+   "2016Q4": 72.71,
+   "2017Q1": 72.84,
+   "2017Q2": 74.0,
+   "2017Q3": 73.57,
+   "2017Q4": 74.24,
+   "2018Q1": 74.48,
+   "2018Q2": 74.12,
+   "2018Q3": 73.79,
+   "2018Q4": 73.74,
+   "2019Q1": 75.54,
+   "2019Q2": 75.81,
+   "2019Q3": 74.87,
+   "2019Q4": 74.85,
+   "2020Q1": 74.22,
+   "2020Q2": 74.55,
+   "2020Q3": 74.28,
+   "2021Q1": 73.92,
+   "2021Q2": 74.56,
+   "2021Q3": 73.13,
+   "2022Q1": 72.41,
+   "2022Q2": 72.45,
+   "2022Q3": 73.36,
+   "2023Q1": 74.23,
+   "2023Q2": 75.44,
+   "2023Q3": 75.29,
+   "2024Q1": 76.33,
+   "2024Q2": 76.85,
+   "2024Q3": 77.71,
+   "2025Q1": 76.96,
+   "2025Q2": 78.1,
+   "2025Q3": 78.02,
+   "2026Q1": 76.92,
+   "2026Q2": 76.65,
+   "2026Q3": 77.81,
+   "2020Q4": 74.57,
+   "2021Q4": 72.51,
+   "2022Q4": 74.95,
+   "2023Q4": 76.87,
+   "2024Q4": 77.81,
+   "2025Q4": 77.61
+  },
+  "CTSH": {},
+  "DLR": {},
+  "DOCU": {
+   "2017Q1": 76.1,
+   "2017Q2": 77.33,
+   "2017Q3": 76.1,
+   "2018Q1": 62.59,
+   "2018Q2": 78.23,
+   "2018Q3": 74.73,
+   "2019Q1": 75.69,
+   "2019Q2": 74.04,
+   "2019Q3": 75.16,
+   "2020Q1": 75.07,
+   "2020Q2": 73.52,
+   "2020Q3": 74.45,
+   "2021Q1": 77.56,
+   "2021Q2": 77.77,
+   "2021Q3": 78.74,
+   "2022Q1": 77.51,
+   "2022Q2": 78.03,
+   "2022Q3": 79.93,
+   "2023Q1": 79.36,
+   "2023Q2": 78.83,
+   "2023Q3": 79.63,
+   "2024Q1": 78.94,
+   "2024Q2": 78.88,
+   "2024Q3": 79.26,
+   "2025Q1": 79.41,
+   "2025Q2": 79.33,
+   "2025Q3": 79.16,
+   "2026Q1": 79.37,
+   "2026Q2": 79.69,
+   "2026Q3": 80.58,
+   "2017Q4": 78.86,
+   "2018Q4": 73.62,
+   "2019Q4": 75.24,
+   "2020Q4": 76.43,
+   "2021Q4": 77.37,
+   "2022Q4": 79.16,
+   "2023Q4": 79.24,
+   "2024Q4": 79.36,
+   "2025Q4": 79.71
+  },
+  "EFX": {
+   "2017Q1": 63.85,
+   "2017Q2": 65.72,
+   "2017Q3": 64.39,
+   "2018Q1": 60.4,
+   "2017Q4": 61.97
+  },
+  "EPAM": {
+   "2011Q1": 37.49,
+   "2011Q2": 39.11,
+   "2011Q3": 40.26,
+   "2011Q4": 37.57,
+   "2012Q1": 36.24,
+   "2012Q2": 38.53,
+   "2012Q3": 37.23,
+   "2012Q4": 38.44,
+   "2013Q1": 37.25,
+   "2013Q2": 37.27,
+   "2013Q3": 36.83,
+   "2013Q4": 38.05,
+   "2014Q1": 36.12,
+   "2014Q2": 36.97,
+   "2014Q3": 36.45,
+   "2014Q4": 39.92,
+   "2015Q1": 37.07,
+   "2015Q2": 38.35,
+   "2015Q3": 37.1,
+   "2015Q4": 39.18,
+   "2016Q1": 36.71,
+   "2016Q2": 36.31,
+   "2016Q3": 36.04,
+   "2016Q4": 36.78,
+   "2017Q1": 36.01,
+   "2017Q2": 36.92,
+   "2017Q3": 36.59,
+   "2017Q4": 36.36,
+   "2018Q1": 34.54,
+   "2018Q2": 35.11,
+   "2018Q3": 35.69,
+   "2018Q4": 36.82,
+   "2019Q1": 33.88,
+   "2019Q2": 35.47,
+   "2019Q3": 35.81,
+   "2019Q4": 35.2,
+   "2020Q1": 34.94,
+   "2020Q2": 33.66,
+   "2020Q3": 35.09,
+   "2020Q4": 35.62,
+   "2021Q1": 33.49,
+   "2021Q2": 33.77,
+   "2021Q3": 33.91,
+   "2022Q1": 33.35,
+   "2022Q2": 29.17,
+   "2022Q3": 32.61,
+   "2023Q1": 29.32,
+   "2023Q2": 30.89,
+   "2023Q3": 31.06,
+   "2024Q1": 28.41,
+   "2024Q2": 29.28,
+   "2024Q3": 34.56,
+   "2025Q1": 26.86,
+   "2025Q2": 28.77,
+   "2025Q3": 29.49,
+   "2026Q1": 27.71,
+   "2026Q2": 30.36,
+   "2026Q3": 31.26,
+   "2021Q4": 34.33,
+   "2022Q4": 32.37,
+   "2023Q4": 31.08,
+   "2024Q4": 30.44,
+   "2025Q4": 30.07
+  },
+  "EQIX": {
+   "2009Q2": 44.39,
+   "2009Q3": 44.63,
+   "2010Q1": 46.49,
+   "2010Q2": 45.09,
+   "2010Q3": 43.85,
+   "2011Q1": 46.1,
+   "2011Q2": 45.39,
+   "2011Q3": 46.17,
+   "2011Q4": 47.58,
+   "2012Q1": 50.13,
+   "2012Q2": 50.28,
+   "2012Q3": 48.24,
+   "2012Q4": 50.73,
+   "2013Q1": 49.9,
+   "2013Q2": 49.49,
+   "2013Q3": 50.48,
+   "2013Q4": 52.23,
+   "2014Q1": 50.43,
+   "2014Q2": 51.61,
+   "2014Q3": 50.99,
+   "2014Q4": 50.88,
+   "2015Q1": 53.62,
+   "2015Q2": 52.56,
+   "2015Q3": 52.6,
+   "2015Q4": 51.82,
+   "2016Q1": 49.34,
+   "2016Q2": 49.25,
+   "2016Q3": 49.14,
+   "2016Q4": 50.57,
+   "2017Q1": 50.61,
+   "2017Q2": 51.03,
+   "2017Q3": 49.46,
+   "2017Q4": 48.37,
+   "2018Q1": 48.81,
+   "2018Q2": 48.35,
+   "2018Q3": 48.56,
+   "2018Q4": 48.79,
+   "2019Q1": 49.97,
+   "2019Q2": 49.59,
+   "2019Q3": 49.58,
+   "2019Q4": 48.8,
+   "2020Q1": 49.03,
+   "2020Q2": 49.71,
+   "2020Q3": 49.47,
+   "2020Q4": 46.89,
+   "2021Q1": 49.17,
+   "2021Q2": 47.82,
+   "2021Q3": 47.13,
+   "2022Q1": 47.19,
+   "2022Q2": 48.81,
+   "2022Q3": 49.22,
+   "2023Q1": 54.79,
+   "2023Q2": 47.45,
+   "2023Q3": 48.13,
+   "2024Q1": 48.71,
+   "2024Q2": 49.88,
+   "2024Q3": 50.11,
+   "2025Q1": 51.28,
+   "2025Q2": 51.95,
+   "2025Q3": 50.69,
+   "2026Q1": 51.47,
+   "2026Q2": 53.14,
+   "2026Q3": 51.11,
+   "2010Q4": 46.73,
+   "2021Q4": 46.65,
+   "2022Q4": 48.14,
+   "2023Q4": 42.01,
+   "2024Q4": 47.1,
+   "2025Q4": 50.5
+  },
+  "EXLS": {
+   "2010Q2": 38.25,
+   "2010Q3": 39.95,
+   "2011Q1": 39.35,
+   "2011Q2": 38.85,
+   "2011Q3": 38.26,
+   "2011Q4": 39.54,
+   "2012Q1": 36.26,
+   "2012Q2": 38.86,
+   "2012Q3": 39.05,
+   "2012Q4": 40.07,
+   "2013Q1": 37.15,
+   "2013Q2": 36.27,
+   "2013Q3": 41.1,
+   "2013Q4": 41.95,
+   "2014Q1": 38.49,
+   "2017Q1": 34.95,
+   "2017Q2": 34.55,
+   "2017Q3": 36.01,
+   "2017Q4": 34.68,
+   "2018Q1": 33.28,
+   "2018Q2": 33.54,
+   "2018Q3": 34.17,
+   "2018Q4": 34.04,
+   "2019Q1": 34.37,
+   "2019Q2": 33.29,
+   "2019Q3": 33.35,
+   "2019Q4": 34.5,
+   "2020Q1": 33.88,
+   "2020Q2": 28.8,
+   "2020Q3": 36.9,
+   "2020Q4": 39.43,
+   "2021Q1": 39.25,
+   "2021Q2": 37.94,
+   "2021Q3": 38.78,
+   "2022Q1": 36.97,
+   "2022Q2": 36.21,
+   "2022Q3": 36.22,
+   "2023Q1": 37.23,
+   "2023Q2": 37.48,
+   "2023Q3": 37.71,
+   "2024Q1": 37.36,
+   "2024Q2": 37.08,
+   "2024Q3": 37.76,
+   "2025Q1": 38.58,
+   "2025Q2": 37.75,
+   "2025Q3": 38.51,
+   "2026Q1": 38.94,
+   "2026Q2": 37.99,
+   "2026Q3": 38.04,
+   "2021Q4": 37.84,
+   "2022Q4": 36.64,
+   "2023Q4": 36.67,
+   "2024Q4": 38.1,
+   "2025Q4": 38.63
+  },
+  "FICO": {
+   "2009Q2": 69.13,
+   "2009Q4": 71.93,
+   "2010Q1": 68.94,
+   "2010Q2": 70.83,
+   "2010Q3": 68.76,
+   "2010Q4": 70.63,
+   "2011Q1": 68.26,
+   "2011Q2": 71.2,
+   "2011Q3": 69.57,
+   "2011Q4": 73.01,
+   "2012Q1": 69.4,
+   "2012Q2": 70.19,
+   "2012Q3": 70.27,
+   "2012Q4": 70.45,
+   "2013Q1": 67.18,
+   "2013Q2": 68.63,
+   "2013Q3": 70.15,
+   "2013Q4": 68.91,
+   "2014Q1": 68.63,
+   "2014Q2": 68.24,
+   "2014Q3": 67.94,
+   "2014Q4": 65.02,
+   "2015Q1": 65.72,
+   "2015Q2": 68.38,
+   "2015Q3": 71.2,
+   "2015Q4": 68.92,
+   "2016Q1": 69.86,
+   "2016Q2": 72.2,
+   "2016Q3": 68.49,
+   "2016Q4": 68.13,
+   "2017Q1": 68.42,
+   "2017Q2": 69.78,
+   "2017Q3": 70.3,
+   "2017Q4": 67.97,
+   "2018Q1": 68.98,
+   "2018Q2": 69.01,
+   "2018Q3": 68.83,
+   "2018Q4": 71.0,
+   "2019Q1": 69.25,
+   "2019Q2": 72.25,
+   "2019Q3": 71.18,
+   "2019Q4": 69.6,
+   "2020Q1": 71.38,
+   "2020Q2": 71.77,
+   "2020Q3": 74.98,
+   "2020Q4": 71.34,
+   "2021Q1": 73.34,
+   "2021Q2": 75.68,
+   "2021Q4": 78.53,
+   "2022Q1": 79.9,
+   "2022Q2": 77.45,
+   "2022Q4": 77.8,
+   "2023Q1": 79.01,
+   "2023Q2": 81.98,
+   "2023Q4": 78.15,
+   "2024Q1": 79.96,
+   "2024Q2": 80.3,
+   "2024Q4": 80.15,
+   "2025Q1": 82.43,
+   "2025Q2": 83.67,
+   "2025Q4": 82.96,
+   "2026Q1": 86.81,
+   "2026Q2": 87.09,
+   "2021Q3": 78.37,
+   "2022Q3": 76.35,
+   "2023Q3": 78.75,
+   "2024Q3": 80.26,
+   "2025Q3": 82.32,
+   "2026Q3": 86.91
+  },
+  "FORR": {
+   "2010Q2": 62.41,
+   "2010Q3": 62.53,
+   "2011Q1": 61.22,
+   "2011Q2": 61.85,
+   "2011Q3": 64.07,
+   "2012Q1": 61.66,
+   "2012Q2": 62.29,
+   "2012Q3": 62.44,
+   "2013Q1": 65.12,
+   "2017Q1": 64.73,
+   "2017Q2": 63.45,
+   "2017Q3": 64.96,
+   "2018Q1": 62.1,
+   "2018Q2": 64.34,
+   "2018Q3": 63.59,
+   "2019Q1": 58.65,
+   "2019Q2": 58.91,
+   "2019Q3": 62.64,
+   "2020Q1": 64.11,
+   "2020Q2": 65.5,
+   "2020Q3": 63.55,
+   "2021Q1": 60.8,
+   "2021Q2": 64.09,
+   "2021Q3": 62.24,
+   "2022Q1": 59.79,
+   "2022Q2": 60.87,
+   "2022Q3": 59.91,
+   "2023Q1": 56.46,
+   "2023Q2": 59.81,
+   "2023Q3": 60.45,
+   "2024Q1": 54.94,
+   "2024Q2": 57.32,
+   "2024Q3": 60.49,
+   "2025Q1": 55.94,
+   "2025Q2": 55.53,
+   "2025Q3": 60.01,
+   "2026Q1": 54.79,
+   "2026Q2": 56.38,
+   "2026Q3": 59.95,
+   "2011Q4": 66.54,
+   "2017Q4": 66.22,
+   "2018Q4": 65.89,
+   "2019Q4": 61.6,
+   "2020Q4": 62.4,
+   "2021Q4": 64.69,
+   "2022Q4": 61.42,
+   "2023Q4": 58.34,
+   "2024Q4": 58.81,
+   "2025Q4": 56.71
+  },
+  "G": {
+   "2009Q2": 39.23,
+   "2009Q3": 41.29,
+   "2010Q1": 38.7,
+   "2010Q2": 37.88,
+   "2010Q3": 36.3,
+   "2010Q4": 36.79,
+   "2011Q1": 35.11,
+   "2011Q2": 36.11,
+   "2011Q3": 37.54,
+   "2011Q4": 39.45,
+   "2012Q1": 39.04,
+   "2012Q2": 39.01,
+   "2012Q3": 39.48,
+   "2012Q4": 38.98,
+   "2013Q1": 38.13,
+   "2013Q2": 37.79,
+   "2013Q3": 38.44,
+   "2013Q4": 38.07,
+   "2014Q1": 38.6,
+   "2014Q2": 39.44,
+   "2014Q3": 39.73,
+   "2014Q4": 40.29,
+   "2015Q1": 39.12,
+   "2015Q2": 39.9,
+   "2015Q3": 39.17,
+   "2016Q1": 38.85,
+   "2016Q2": 39.14,
+   "2016Q3": 39.51,
+   "2017Q1": 38.47,
+   "2017Q2": 38.2,
+   "2017Q3": 39.51,
+   "2017Q4": 38.07,
+   "2018Q1": 35.5,
+   "2018Q2": 36.46,
+   "2018Q3": 35.64,
+   "2018Q4": 36.18,
+   "2019Q1": 35.85,
+   "2019Q2": 35.22,
+   "2019Q3": 35.46,
+   "2019Q4": 32.96,
+   "2020Q1": 34.49,
+   "2020Q2": 34.02,
+   "2020Q3": 35.24,
+   "2020Q4": 35.44,
+   "2021Q1": 36.48,
+   "2021Q2": 35.94,
+   "2021Q3": 35.64,
+   "2022Q1": 35.8,
+   "2022Q2": 34.42,
+   "2022Q3": 35.45,
+   "2023Q1": 33.99,
+   "2023Q2": 35.28,
+   "2023Q3": 35.47,
+   "2024Q1": 35.05,
+   "2024Q2": 35.4,
+   "2024Q3": 35.63,
+   "2025Q1": 35.31,
+   "2025Q2": 35.88,
+   "2025Q3": 36.37,
+   "2026Q1": 36.39,
+   "2026Q2": 36.5,
+   "2026Q3": 38.02,
+   "2021Q4": 34.47,
+   "2022Q4": 34.94,
+   "2023Q4": 35.56,
+   "2024Q4": 35.7,
+   "2025Q4": 36.56
+  },
+  "HUBS": {
+   "2013Q1": 61.53,
+   "2013Q2": 59.93,
+   "2013Q3": 63.42,
+   "2013Q4": 64.83,
+   "2014Q1": 68.3,
+   "2014Q2": 69.44,
+   "2014Q3": 69.77,
+   "2014Q4": 70.93,
+   "2015Q1": 72.58,
+   "2015Q2": 73.75,
+   "2015Q3": 73.85,
+   "2015Q4": 74.2,
+   "2016Q1": 76.3,
+   "2016Q2": 76.61,
+   "2016Q3": 77.6,
+   "2016Q4": 77.91,
+   "2017Q1": 79.24,
+   "2017Q2": 79.13,
+   "2017Q3": 80.55,
+   "2017Q4": 80.24,
+   "2018Q1": 80.47,
+   "2018Q2": 79.73,
+   "2018Q3": 80.46,
+   "2018Q4": 81.0,
+   "2019Q1": 80.51,
+   "2019Q2": 80.92,
+   "2019Q3": 80.84,
+   "2019Q4": 80.68,
+   "2020Q1": 80.76,
+   "2020Q2": 80.96,
+   "2020Q3": 81.35,
+   "2020Q4": 81.24,
+   "2021Q1": 80.55,
+   "2021Q2": 79.77,
+   "2021Q3": 79.48,
+   "2022Q1": 81.56,
+   "2022Q2": 81.29,
+   "2022Q3": 81.5,
+   "2023Q1": 83.99,
+   "2023Q2": 83.94,
+   "2023Q3": 84.64,
+   "2024Q1": 84.6,
+   "2024Q2": 85.01,
+   "2024Q3": 85.17,
+   "2025Q1": 83.88,
+   "2025Q2": 83.94,
+   "2025Q3": 83.51,
+   "2026Q1": 83.46,
+   "2026Q2": 82.35,
+   "2026Q3": 82.62,
+   "2021Q4": 80.6,
+   "2022Q4": 84.24,
+   "2023Q4": 84.97,
+   "2024Q4": 85.3,
+   "2025Q4": 83.74
+  },
+  "INTU": {
+   "2008Q3": 67.75,
+   "2008Q4": 78.27,
+   "2009Q1": 88.43,
+   "2009Q2": 65.86,
+   "2009Q3": 70.1,
+   "2009Q4": 79.58,
+   "2010Q1": 91.13,
+   "2010Q2": 71.69,
+   "2010Q3": 74.95,
+   "2010Q4": 82.22,
+   "2011Q1": 91.63,
+   "2011Q2": 72.25,
+   "2011Q3": 75.27,
+   "2011Q4": 81.22,
+   "2012Q1": 93.07,
+   "2012Q2": 74.25,
+   "2012Q3": 75.27,
+   "2012Q4": 81.22,
+   "2013Q1": 93.07,
+   "2013Q2": 79.97,
+   "2013Q3": 76.46,
+   "2013Q4": 76.93,
+   "2014Q1": 93.18,
+   "2014Q2": 74.42,
+   "2014Q3": 74.02,
+   "2014Q4": 74.9,
+   "2015Q1": 90.54,
+   "2015Q2": 74.71,
+   "2015Q3": 76.72,
+   "2015Q4": 78.44,
+   "2016Q1": 90.62,
+   "2016Q2": 77.32,
+   "2016Q3": 76.48,
+   "2016Q4": 79.72,
+   "2017Q1": 90.67,
+   "2017Q2": 78.27,
+   "2017Q3": 78.24,
+   "2017Q4": 81.63,
+   "2018Q1": 89.53,
+   "2018Q2": 73.5,
+   "2018Q3": 75.69,
+   "2018Q4": 81.03,
+   "2019Q1": 89.18,
+   "2019Q2": 71.73,
+   "2019Q3": 75.11,
+   "2019Q4": 79.95,
+   "2020Q1": 85.81,
+   "2020Q2": 82.27
+  },
+  "IT": {
+   "2009Q2": 56.62,
+   "2009Q3": 55.84,
+   "2010Q1": 58.41,
+   "2010Q2": 57.06,
+   "2010Q3": 57.6,
+   "2011Q1": 59.37,
+   "2011Q2": 58.68,
+   "2011Q3": 58.89,
+   "2012Q1": 60.7,
+   "2012Q2": 59.82,
+   "2012Q3": 59.41,
+   "2013Q1": 60.2,
+   "2013Q2": 60.47,
+   "2013Q3": 60.51,
+   "2014Q1": 62.55,
+   "2014Q2": 61.32,
+   "2014Q3": 60.06,
+   "2015Q1": 62.78,
+   "2015Q2": 61.58,
+   "2015Q3": 61.29,
+   "2016Q1": 61.95,
+   "2016Q2": 62.06,
+   "2016Q3": 61.13,
+   "2017Q1": 61.99,
+   "2017Q2": 58.28,
+   "2017Q3": 59.88,
+   "2018Q1": 62.93,
+   "2018Q2": 63.29,
+   "2018Q3": 63.53,
+   "2019Q1": 64.28,
+   "2019Q2": 63.77,
+   "2019Q3": 63.51,
+   "2020Q1": 66.5,
+   "2020Q2": 66.85,
+   "2020Q3": 66.84,
+   "2021Q1": 69.71,
+   "2021Q2": 69.95,
+   "2021Q3": 68.93,
+   "2022Q1": 70.14,
+   "2022Q2": 69.16,
+   "2022Q3": 68.7,
+   "2023Q1": 69.11,
+   "2023Q2": 67.57,
+   "2023Q3": 68.0,
+   "2024Q1": 69.39,
+   "2024Q2": 68.65,
+   "2024Q3": 68.41,
+   "2025Q1": 69.44,
+   "2025Q2": 68.64,
+   "2025Q3": 69.35,
+   "2026Q1": 71.89,
+   "2026Q2": 71.5,
+   "2026Q3": 71.48,
+   "2011Q4": 58.33,
+   "2012Q4": 58.86,
+   "2013Q4": 60.51,
+   "2014Q4": 60.49,
+   "2015Q4": 60.05,
+   "2018Q4": 62.54,
+   "2019Q4": 62.54,
+   "2020Q4": 68.42,
+   "2021Q4": 69.41,
+   "2022Q4": 68.41,
+   "2023Q4": 66.6,
+   "2024Q4": 66.76,
+   "2025Q4": 67.81
+  },
+  "LZ": {
+   "2020Q2": 67.79,
+   "2020Q3": 66.68,
+   "2021Q1": 67.35,
+   "2021Q2": 66.86,
+   "2021Q3": 68.04,
+   "2022Q1": 63.85,
+   "2022Q2": 64.86,
+   "2022Q3": 67.6,
+   "2022Q4": 67.64,
+   "2023Q1": 63.6,
+   "2023Q2": 62.25,
+   "2023Q3": 64.6,
+   "2024Q1": 60.75,
+   "2024Q2": 64.14,
+   "2024Q3": 67.55,
+   "2025Q1": 63.65,
+   "2025Q2": 64.99,
+   "2025Q3": 67.25,
+   "2026Q1": 63.96,
+   "2026Q2": 68.16,
+   "2026Q3": 70.75,
+   "2021Q4": 66.03,
+   "2023Q4": 64.76,
+   "2024Q4": 66.99,
+   "2025Q4": 67.56
+  },
+  "MCO": {
+   "2019Q1": 70.05,
+   "2019Q2": 71.99,
+   "2019Q3": 71.77,
+   "2020Q1": 73.64,
+   "2020Q2": 74.77,
+   "2020Q3": 73.16,
+   "2021Q1": 75.44,
+   "2021Q2": 76.5,
+   "2021Q3": 74.18,
+   "2022Q1": 72.6,
+   "2022Q2": 71.54,
+   "2022Q3": 69.18,
+   "2023Q1": 70.88,
+   "2023Q2": 71.49,
+   "2023Q3": 72.01,
+   "2024Q1": 73.85,
+   "2024Q2": 74.19,
+   "2024Q3": 71.76,
+   "2025Q1": 74.48,
+   "2025Q2": 74.24,
+   "2025Q3": 75.49,
+   "2026Q1": 74.46,
+   "2026Q2": 76.29,
+   "2026Q3": 74.1,
+   "2019Q4": 71.21,
+   "2020Q4": 68.29,
+   "2021Q4": 68.49,
+   "2022Q4": 68.22,
+   "2023Q4": 71.55,
+   "2024Q4": 70.28,
+   "2025Q4": 73.48
+  },
+  "MORN": {
+   "2009Q2": 74.32,
+   "2009Q3": 73.39,
+   "2010Q1": 73.25,
+   "2010Q2": 70.8,
+   "2010Q3": 70.88,
+   "2011Q1": 73.2,
+   "2011Q2": 71.94,
+   "2011Q3": 69.96,
+   "2012Q1": 68.7,
+   "2012Q2": 70.2,
+   "2012Q3": 62.37,
+   "2013Q1": 63.49,
+   "2013Q2": 63.27,
+   "2013Q3": 58.25,
+   "2014Q1": 58.17,
+   "2014Q2": 56.97,
+   "2014Q3": 58.57,
+   "2015Q1": 58.54,
+   "2015Q2": 58.83,
+   "2015Q3": 57.3,
+   "2016Q1": 55.6,
+   "2016Q2": 56.56,
+   "2016Q3": 56.71,
+   "2017Q1": 53.7,
+   "2017Q2": 58.42,
+   "2017Q3": 60.46,
+   "2018Q1": 57.95,
+   "2018Q2": 60.46,
+   "2018Q3": 61.73,
+   "2019Q1": 59.41,
+   "2019Q2": 60.75,
+   "2019Q3": 59.08,
+   "2020Q1": 57.72,
+   "2020Q2": 60.02,
+   "2020Q3": 61.17,
+   "2021Q1": 59.95,
+   "2021Q2": 59.46,
+   "2021Q3": 57.31,
+   "2022Q1": 58.14,
+   "2022Q2": 57.99,
+   "2022Q3": 58.27,
+   "2023Q1": 54.39,
+   "2023Q2": 57.12,
+   "2023Q3": 60.64,
+   "2024Q1": 59.82,
+   "2024Q2": 61.06,
+   "2024Q3": 60.89,
+   "2025Q1": 60.23,
+   "2025Q2": 61.89,
+   "2025Q3": 60.85,
+   "2026Q1": 62.95,
+   "2026Q2": 63.92,
+   "2026Q3": 64.19,
+   "2010Q4": 72.01,
+   "2011Q4": 36.08,
+   "2012Q4": 49.33,
+   "2013Q4": 59.62,
+   "2014Q4": 58.6,
+   "2015Q4": 57.94,
+   "2017Q4": 57.47,
+   "2018Q4": 58.55,
+   "2019Q4": 57.25,
+   "2020Q4": 60.67,
+   "2021Q4": 58.98,
+   "2022Q4": 58.95,
+   "2023Q4": 61.87,
+   "2024Q4": 60.71,
+   "2025Q4": 61.13
+  },
+  "MRVL": {
+   "2020Q1": 47.13,
+   "2020Q2": 49.4,
+   "2020Q3": 50.8,
+   "2021Q1": 50.25,
+   "2021Q2": 34.56,
+   "2021Q3": 48.53,
+   "2022Q1": 51.9,
+   "2022Q2": 51.82,
+   "2022Q3": 50.56,
+   "2023Q1": 42.16,
+   "2023Q2": 38.86,
+   "2023Q3": 38.86,
+   "2024Q1": 45.46,
+   "2024Q2": 46.16,
+   "2024Q3": 23.05,
+   "2025Q1": 50.25,
+   "2025Q2": 50.38,
+   "2025Q3": 51.57,
+   "2026Q1": 52.15,
+   "2026Q2": 53.14,
+   "2026Q3": 52.84,
+   "2020Q4": 52.78,
+   "2021Q4": 51.11,
+   "2022Q4": 47.47,
+   "2023Q4": 46.55,
+   "2024Q4": 50.48,
+   "2025Q4": 51.74
+  },
+  "MSCI": {
+   "2009Q3": 74.05,
+   "2010Q1": 75.93,
+   "2010Q2": 75.66,
+   "2010Q3": 65.6,
+   "2010Q4": 67.59,
+   "2011Q1": 68.55,
+   "2011Q2": 69.6,
+   "2011Q3": 69.35,
+   "2011Q4": 69.43,
+   "2012Q1": 68.44,
+   "2012Q2": 69.3,
+   "2012Q3": 70.97,
+   "2012Q4": 69.97,
+   "2013Q1": 70.25,
+   "2013Q2": 69.49,
+   "2013Q3": 70.19,
+   "2013Q4": 69.49,
+   "2014Q1": 72.13,
+   "2014Q2": 72.38,
+   "2014Q3": 72.28,
+   "2014Q4": 72.19,
+   "2015Q1": 73.4,
+   "2015Q2": 75.09,
+   "2015Q3": 75.6,
+   "2015Q4": 76.25,
+   "2016Q1": 77.34,
+   "2016Q2": 78.62,
+   "2016Q3": 78.16,
+   "2016Q4": 78.2,
+   "2017Q1": 77.6,
+   "2017Q2": 78.32,
+   "2017Q3": 78.75,
+   "2017Q4": 79.32,
+   "2018Q1": 79.7,
+   "2018Q2": 80.34,
+   "2018Q3": 80.19,
+   "2018Q4": 79.61,
+   "2019Q1": 77.83,
+   "2019Q2": 81.33,
+   "2019Q3": 82.12,
+   "2019Q4": 82.75,
+   "2020Q1": 82.1,
+   "2020Q2": 82.8,
+   "2020Q3": 83.38,
+   "2020Q4": 82.88,
+   "2021Q1": 82.07,
+   "2021Q2": 82.47,
+   "2021Q3": 82.66,
+   "2021Q4": 82.56
+  },
+  "MU": {
+   "2008Q4": -32.03,
+   "2009Q4": 25.46,
+   "2010Q1": 32.74,
+   "2010Q2": 37.06,
+   "2010Q3": 31.33,
+   "2010Q4": 23.27,
+   "2011Q1": 19.27,
+   "2011Q2": 22.35,
+   "2011Q3": 15.0,
+   "2011Q4": 14.59,
+   "2012Q1": 10.45,
+   "2012Q2": 10.77,
+   "2012Q3": 11.16,
+   "2012Q4": 11.83,
+   "2013Q1": 17.61,
+   "2013Q2": 23.99,
+   "2013Q3": 24.9,
+   "2013Q4": 31.69,
+   "2014Q1": 34.16,
+   "2014Q2": 34.35,
+   "2014Q3": 32.77,
+   "2014Q4": 35.82,
+   "2015Q1": 33.73,
+   "2015Q2": 31.2,
+   "2015Q3": 26.94,
+   "2015Q4": 25.34,
+   "2016Q1": 19.73,
+   "2016Q2": 17.18,
+   "2016Q3": 18.0,
+   "2016Q4": 25.47,
+   "2017Q1": 36.66,
+   "2017Q2": 46.87,
+   "2017Q3": 50.7,
+   "2017Q4": 55.08,
+   "2018Q1": 58.09,
+   "2018Q2": 60.57,
+   "2018Q3": 61.03,
+   "2018Q4": 58.32,
+   "2019Q1": 49.08,
+   "2019Q2": 38.18,
+   "2019Q3": 28.64,
+   "2019Q4": 26.56,
+   "2020Q1": 28.25,
+   "2020Q2": 32.42,
+   "2020Q3": 34.15,
+   "2020Q4": 30.07,
+   "2021Q1": 26.44,
+   "2021Q2": 42.12,
+   "2021Q4": 46.38,
+   "2022Q1": 47.21,
+   "2022Q2": 46.69,
+   "2022Q4": 21.86,
+   "2023Q1": -32.66,
+   "2023Q2": -17.8,
+   "2023Q4": -0.74,
+   "2024Q1": 18.53,
+   "2024Q2": 26.9,
+   "2024Q4": 38.44,
+   "2025Q1": 36.79,
+   "2025Q2": 37.72,
+   "2025Q4": 56.04,
+   "2026Q1": 74.41,
+   "2026Q2": 84.56,
+   "2021Q3": 47.28,
+   "2022Q3": 39.47,
+   "2023Q3": -10.85,
+   "2024Q3": 35.32,
+   "2025Q3": 44.67,
+   "2026Q3": 86.76
+  },
+  "NOW": {
+   "2011Q2": 67.82,
+   "2011Q3": 65.11,
+   "2012Q1": 55.23,
+   "2012Q2": 59.68,
+   "2012Q3": 57.15,
+   "2013Q1": 62.41,
+   "2013Q2": 64.78,
+   "2013Q3": 62.63,
+   "2014Q1": 61.81,
+   "2014Q2": 64.66,
+   "2014Q3": 63.02,
+   "2015Q1": 63.72,
+   "2015Q2": 67.69,
+   "2015Q3": 68.64,
+   "2016Q1": 69.18,
+   "2016Q2": 71.68,
+   "2016Q3": 71.25,
+   "2017Q1": 72.93,
+   "2017Q2": 72.75,
+   "2017Q3": 74.11,
+   "2018Q1": 75.65,
+   "2018Q2": 75.73,
+   "2018Q3": 76.55,
+   "2019Q1": 76.39,
+   "2019Q2": 76.24,
+   "2019Q3": 77.33,
+   "2020Q1": 78.68,
+   "2020Q2": 78.24,
+   "2020Q3": 78.12,
+   "2021Q1": 78.01,
+   "2021Q2": 76.65,
+   "2021Q3": 76.85,
+   "2022Q1": 78.57,
+   "2022Q2": 77.8,
+   "2022Q3": 78.15,
+   "2023Q1": 79.1,
+   "2023Q2": 78.09,
+   "2023Q3": 78.32,
+   "2024Q1": 80.02,
+   "2024Q2": 78.99,
+   "2024Q3": 79.12,
+   "2025Q1": 78.92,
+   "2025Q2": 77.48,
+   "2025Q3": 77.28,
+   "2026Q1": 75.07,
+   "2026Q2": 70.68,
+   "2026Q3": 70.51,
+   "2013Q4": 63.76,
+   "2014Q4": 64.32,
+   "2015Q4": 68.17,
+   "2018Q4": 76.5,
+   "2019Q4": 77.84,
+   "2020Q4": 77.68,
+   "2021Q4": 76.78,
+   "2022Q4": 78.61,
+   "2023Q4": 78.83,
+   "2024Q4": 78.66,
+   "2025Q4": 76.63
+  },
+  "NVDA": {
+   "2008Q2": 16.79,
+   "2008Q3": 40.98,
+   "2009Q1": 28.56,
+   "2009Q2": 20.18,
+   "2009Q3": 43.38,
+   "2009Q4": 44.65,
+   "2010Q1": 45.56,
+   "2010Q2": 16.55,
+   "2010Q3": 46.46,
+   "2010Q4": 48.1,
+   "2011Q1": 50.36,
+   "2011Q2": 51.67,
+   "2011Q3": 52.22,
+   "2011Q4": 51.41,
+   "2012Q1": 50.1,
+   "2012Q2": 51.78,
+   "2012Q3": 52.87,
+   "2012Q4": 52.9,
+   "2013Q1": 54.32,
+   "2013Q2": 55.82,
+   "2013Q3": 55.45,
+   "2013Q4": 54.12,
+   "2014Q1": 54.76,
+   "2014Q2": 56.12,
+   "2014Q3": 55.27,
+   "2014Q4": 55.88,
+   "2015Q1": 56.73,
+   "2015Q2": 54.99,
+   "2015Q3": 56.17,
+   "2015Q4": 56.46,
+   "2016Q1": 57.55,
+   "2016Q2": 57.84,
+   "2016Q3": 59.03,
+   "2016Q4": 59.96,
+   "2017Q1": 59.37,
+   "2017Q2": 58.39,
+   "2017Q3": 59.52,
+   "2017Q4": 61.87,
+   "2018Q1": 64.48,
+   "2018Q2": 63.24,
+   "2018Q3": 60.39,
+   "2018Q4": 54.74,
+   "2019Q1": 58.38,
+   "2019Q2": 59.75,
+   "2019Q3": 63.57,
+   "2019Q4": 64.9,
+   "2020Q1": 65.06,
+   "2020Q2": 58.85,
+   "2020Q3": 62.63,
+   "2021Q1": 64.11,
+   "2021Q2": 64.78,
+   "2021Q3": 65.2,
+   "2022Q1": 65.53,
+   "2022Q2": 43.48,
+   "2022Q3": 53.57,
+   "2023Q1": 64.63,
+   "2023Q2": 70.05,
+   "2023Q3": 73.95,
+   "2024Q1": 78.35,
+   "2024Q2": 75.15,
+   "2024Q3": 74.56,
+   "2025Q1": 60.52,
+   "2025Q2": 72.42,
+   "2025Q3": 73.41,
+   "2026Q1": 74.93,
+   "2026Q2": 74.98,
+   "2022Q4": 63.34,
+   "2023Q4": 75.97,
+   "2024Q4": 73.03,
+   "2025Q4": 75.0
+  },
+  "SMCI": {
+   "2010Q3": 15.95,
+   "2010Q4": 16.68,
+   "2011Q1": 16.16,
+   "2011Q2": 15.38,
+   "2011Q3": 15.99,
+   "2011Q4": 17.05,
+   "2012Q1": 16.96,
+   "2012Q2": 15.39,
+   "2012Q3": 12.93,
+   "2012Q4": 13.76,
+   "2013Q1": 13.99,
+   "2013Q2": 14.28,
+   "2013Q3": 15.14,
+   "2013Q4": 15.46,
+   "2014Q1": 15.32,
+   "2014Q2": 15.51,
+   "2014Q3": 15.61,
+   "2014Q4": 16.79,
+   "2015Q1": 16.3,
+   "2015Q2": 15.65,
+   "2015Q3": 14.37,
+   "2015Q4": 16.09,
+   "2016Q1": 15.38,
+   "2016Q2": 13.34,
+   "2016Q3": 15.61,
+   "2016Q4": 14.5,
+   "2017Q1": 13.88,
+   "2017Q2": 12.67,
+   "2017Q3": 12.01,
+   "2017Q4": 12.78,
+   "2018Q1": 12.68,
+   "2018Q2": 13.48,
+   "2018Q3": 12.69,
+   "2018Q4": 13.73,
+   "2019Q1": 15.11,
+   "2019Q2": 15.46,
+   "2019Q3": 16.37,
+   "2019Q4": 15.89,
+   "2020Q1": 17.27,
+   "2020Q2": 13.78,
+   "2020Q3": 17.04,
+   "2020Q4": 16.39,
+   "2021Q1": 13.73,
+   "2021Q3": 13.38,
+   "2021Q4": 13.97,
+   "2022Q1": 15.55,
+   "2022Q3": 18.76,
+   "2022Q4": 18.71,
+   "2023Q1": 17.64,
+   "2023Q3": 16.69,
+   "2023Q4": 15.4,
+   "2024Q1": 15.52,
+   "2024Q3": 13.06,
+   "2024Q4": 11.8,
+   "2025Q1": 9.57,
+   "2025Q3": 9.31,
+   "2025Q4": 6.3,
+   "2026Q1": 9.95,
+   "2026Q3": 12.74,
+   "2021Q2": 13.61,
+   "2022Q2": 17.57,
+   "2023Q2": 17.01,
+   "2024Q2": 10.2,
+   "2025Q2": 9.45,
+   "2026Q2": 17.47
+  },
+  "SPGI": {
+   "2008Q2": 61.32,
+   "2008Q3": 63.14,
+   "2009Q1": 57.42,
+   "2009Q2": 60.24,
+   "2009Q3": 60.77,
+   "2010Q1": 59.33,
+   "2010Q2": 61.29,
+   "2010Q3": 63.8,
+   "2011Q1": 47.55,
+   "2011Q2": 41.86,
+   "2011Q3": 31.3,
+   "2012Q1": 65.12,
+   "2012Q2": 67.26,
+   "2012Q3": 67.11,
+   "2013Q1": 67.19,
+   "2013Q2": 67.22,
+   "2013Q3": 67.8,
+   "2014Q1": 66.89,
+   "2014Q2": 68.74,
+   "2014Q3": 68.17,
+   "2015Q1": 67.79,
+   "2015Q2": 69.3,
+   "2015Q3": 68.35,
+   "2016Q1": 66.22,
+   "2016Q2": 68.35,
+   "2016Q3": 70.05,
+   "2017Q1": 71.71,
+   "2017Q2": 71.37,
+   "2017Q3": 72.31,
+   "2018Q1": 72.56,
+   "2018Q2": 72.59,
+   "2018Q3": 73.48,
+   "2019Q1": 69.89,
+   "2019Q2": 72.36,
+   "2019Q3": 71.58,
+   "2020Q1": 71.0,
+   "2020Q2": 74.63,
+   "2020Q3": 71.99,
+   "2021Q1": 73.86,
+   "2021Q2": 74.69,
+   "2021Q3": 73.98,
+   "2022Q1": 68.65,
+   "2022Q2": 66.35,
+   "2022Q3": 65.43,
+   "2023Q1": 65.57,
+   "2023Q2": 66.91,
+   "2023Q3": 67.74,
+   "2024Q1": 68.18,
+   "2024Q2": 69.63,
+   "2024Q3": 70.21,
+   "2025Q1": 69.47,
+   "2025Q2": 70.2,
+   "2025Q3": 71.36,
+   "2026Q1": 70.39,
+   "2026Q2": 71.9,
+   "2026Q3": 71.89,
+   "2009Q4": 61.49,
+   "2011Q4": 144.68,
+   "2012Q4": 66.19,
+   "2013Q4": 64.81,
+   "2014Q4": 65.43,
+   "2015Q4": 65.28,
+   "2017Q4": 72.8,
+   "2018Q4": 63.74,
+   "2019Q4": 68.18,
+   "2020Q4": 69.68,
+   "2021Q4": 72.37,
+   "2022Q4": 65.69,
+   "2023Q4": 67.26,
+   "2024Q4": 69.19,
+   "2025Q4": 70.08
+  },
+  "SSTK": {
+   "2017Q1": 59.75,
+   "2017Q2": 57.25,
+   "2017Q3": 58.31,
+   "2017Q4": 57.46,
+   "2018Q1": 57.85,
+   "2018Q2": 56.64,
+   "2018Q3": 56.15,
+   "2018Q4": 57.53,
+   "2019Q1": 57.62,
+   "2019Q2": 57.63,
+   "2019Q3": 56.85,
+   "2019Q4": 56.85,
+   "2020Q1": 57.14,
+   "2020Q2": 59.93,
+   "2020Q3": 63.49,
+   "2020Q4": 63.35,
+   "2021Q1": 66.26,
+   "2021Q2": 64.32,
+   "2021Q3": 64.19,
+   "2022Q1": 65.12,
+   "2022Q2": 62.77,
+   "2022Q3": 60.85,
+   "2023Q1": 63.69,
+   "2023Q2": 59.58,
+   "2023Q3": 59.61,
+   "2024Q1": 58.84,
+   "2024Q2": 58.53,
+   "2024Q3": 58.34,
+   "2025Q1": 58.42,
+   "2025Q2": 60.3,
+   "2025Q3": 60.57,
+   "2026Q1": 52.41,
+   "2026Q2": 57.72,
+   "2026Q3": 51.86,
+   "2021Q4": 61.88,
+   "2022Q4": 59.62,
+   "2023Q4": 55.88,
+   "2024Q4": 55.08,
+   "2025Q4": 55.77
+  },
+  "TASK": {},
+  "TEAM": {
+   "2021Q3": 84.32,
+   "2021Q4": 84.0,
+   "2022Q1": 84.33,
+   "2022Q3": 82.74,
+   "2022Q4": 82.13,
+   "2023Q1": 81.58,
+   "2023Q3": 81.79,
+   "2023Q4": 81.65,
+   "2024Q1": 82.05,
+   "2024Q3": 81.68,
+   "2024Q4": 82.66,
+   "2025Q1": 83.81,
+   "2025Q3": 82.0,
+   "2025Q4": 85.02,
+   "2026Q1": 85.3,
+   "2026Q3": 85.22,
+   "2022Q2": 82.84,
+   "2023Q2": 81.92,
+   "2024Q2": 80.78,
+   "2025Q2": 83.07,
+   "2026Q2": 86.5
+  },
+  "TRU": {
+   "2012Q3": 61.78,
+   "2013Q1": 59.48,
+   "2013Q2": 59.67,
+   "2013Q3": 61.3,
+   "2014Q1": 60.15,
+   "2014Q2": 59.42,
+   "2014Q3": 63.04,
+   "2015Q1": 64.43,
+   "2015Q2": 65.26,
+   "2015Q3": 65.28,
+   "2016Q1": 63.25,
+   "2016Q2": 66.22,
+   "2016Q3": 67.66,
+   "2017Q1": 66.77,
+   "2017Q2": 68.01,
+   "2017Q3": 66.0,
+   "2018Q1": 66.08
+  },
+  "TTEC": {
+   "2018Q3": 21.38
+  },
+  "UPWK": {
+   "2017Q3": 67.67,
+   "2018Q1": 66.87,
+   "2018Q2": 67.36,
+   "2018Q3": 68.02,
+   "2019Q1": 69.15,
+   "2019Q2": 70.74,
+   "2019Q3": 71.17,
+   "2020Q1": 71.77,
+   "2020Q2": 70.97,
+   "2020Q3": 72.51,
+   "2021Q1": 73.21,
+   "2021Q2": 73.36,
+   "2021Q3": 72.74,
+   "2022Q1": 73.17,
+   "2022Q2": 73.96,
+   "2022Q3": 74.49,
+   "2023Q1": 74.87,
+   "2023Q2": 75.75,
+   "2023Q3": 75.38,
+   "2024Q1": 76.85,
+   "2024Q2": 77.29,
+   "2024Q3": 77.6,
+   "2025Q1": 78.31,
+   "2025Q2": 77.72,
+   "2025Q3": 77.28,
+   "2026Q1": 77.16,
+   "2026Q2": 76.37,
+   "2026Q3": 76.13,
+   "2018Q4": 68.99,
+   "2019Q4": 71.43,
+   "2020Q4": 72.89,
+   "2021Q4": 72.93,
+   "2022Q4": 74.51,
+   "2023Q4": 75.06,
+   "2024Q4": 77.73,
+   "2025Q4": 77.99
+  },
+  "VEEV": {
+   "2012Q1": 53.69,
+   "2012Q2": 55.7,
+   "2012Q3": 55.7,
+   "2012Q4": 57.87,
+   "2013Q1": 58.61,
+   "2013Q2": 61.39,
+   "2013Q3": 61.09,
+   "2013Q4": 61.22,
+   "2014Q1": 61.11,
+   "2014Q2": 62.81,
+   "2014Q3": 63.71,
+   "2014Q4": 64.19,
+   "2015Q1": 64.43,
+   "2015Q2": 65.88,
+   "2015Q3": 65.38,
+   "2015Q4": 65.22,
+   "2016Q1": 65.69,
+   "2016Q2": 67.88,
+   "2016Q3": 69.24,
+   "2016Q4": 69.05,
+   "2017Q1": 69.41,
+   "2017Q2": 69.96,
+   "2017Q3": 69.93,
+   "2017Q4": 68.32,
+   "2018Q1": 69.24,
+   "2018Q2": 71.74,
+   "2018Q3": 72.69,
+   "2018Q4": 72.23,
+   "2019Q1": 73.24,
+   "2019Q2": 73.69,
+   "2019Q3": 73.9,
+   "2019Q4": 69.72,
+   "2020Q1": 71.85,
+   "2020Q2": 72.52,
+   "2020Q3": 72.72,
+   "2020Q4": 71.31,
+   "2021Q1": 73.21,
+   "2021Q2": 73.2,
+   "2021Q3": 72.79,
+   "2022Q1": 72.38,
+   "2022Q2": 71.61,
+   "2022Q3": 72.14,
+   "2023Q1": 68.33,
+   "2023Q2": 71.36,
+   "2023Q3": 72.8,
+   "2024Q1": 73.26,
+   "2024Q2": 74.8,
+   "2024Q3": 75.06,
+   "2025Q1": 77.1,
+   "2025Q2": 75.26,
+   "2025Q3": 75.41,
+   "2026Q1": 74.98,
+   "2026Q2": 75.0,
+   "2026Q3": 75.37,
+   "2021Q4": 72.01,
+   "2022Q4": 70.83,
+   "2023Q4": 72.42,
+   "2024Q4": 74.89,
+   "2025Q4": 74.46
+  },
+  "VRSK": {
+   "2017Q1": 63.61,
+   "2017Q2": 62.98,
+   "2017Q3": 63.85,
+   "2018Q1": 61.94,
+   "2018Q2": 63.01,
+   "2018Q3": 63.39,
+   "2019Q1": 62.98,
+   "2019Q2": 62.81,
+   "2019Q3": 62.79,
+   "2020Q1": 62.64,
+   "2020Q2": 65.26,
+   "2020Q3": 65.85,
+   "2021Q1": 63.86,
+   "2021Q2": 64.56,
+   "2021Q3": 65.05,
+   "2022Q1": 64.47,
+   "2022Q2": 68.1,
+   "2022Q3": 68.01,
+   "2023Q1": 66.82,
+   "2023Q2": 67.87,
+   "2023Q3": 67.95,
+   "2024Q1": 67.64,
+   "2024Q2": 69.39,
+   "2024Q3": 69.2,
+   "2025Q1": 69.35,
+   "2025Q2": 70.3,
+   "2025Q3": 70.13,
+   "2026Q1": 69.77,
+   "2026Q2": 71.05,
+   "2026Q3": 70.09,
+   "2018Q4": 63.61,
+   "2019Q4": 61.61,
+   "2020Q4": 70.62,
+   "2022Q4": 67.45,
+   "2023Q4": 66.6,
+   "2024Q4": 68.67,
+   "2025Q4": 69.74
+  },
+  "VRT": {
+   "2019Q1": 32.92,
+   "2019Q2": 32.38,
+   "2019Q3": 32.81,
+   "2019Q4": 33.05,
+   "2020Q1": 31.98,
+   "2020Q2": 34.44,
+   "2020Q3": 35.54,
+   "2020Q4": 32.72,
+   "2021Q1": 32.59,
+   "2021Q2": 32.48,
+   "2021Q3": 31.06,
+   "2022Q1": 26.25,
+   "2022Q2": 26.55,
+   "2022Q3": 28.99,
+   "2023Q1": 32.58,
+   "2023Q2": 34.25,
+   "2023Q3": 36.02,
+   "2024Q1": 34.56,
+   "2024Q2": 37.96,
+   "2024Q3": 36.48,
+   "2025Q1": 33.72,
+   "2025Q2": 33.99,
+   "2025Q3": 37.77,
+   "2026Q1": 37.73,
+   "2026Q2": 37.71,
+   "2026Q3": 38.11,
+   "2021Q4": 26.49,
+   "2022Q4": 30.93,
+   "2023Q4": 36.64,
+   "2024Q4": 37.09,
+   "2025Q4": 38.94
+  },
+  "WDAY": {
+   "2011Q3": 51.5,
+   "2012Q1": 55.84,
+   "2012Q2": 54.92,
+   "2012Q3": 58.42,
+   "2013Q1": 59.96,
+   "2013Q2": 62.11,
+   "2013Q3": 62.0,
+   "2012Q4": 59.54
+  }
+ },
+ "panels": {
+  "P1": {
+   "cognitive_work": [
+    "ACN",
+    "EPAM",
+    "EXLS",
+    "G",
+    "IT",
+    "FORR",
+    "CHGG",
+    "UPWK",
+    "LZ",
+    "SSTK"
+   ],
+   "anchored": [
+    "MCO",
+    "SPGI",
+    "FICO",
+    "VRSK",
+    "VEEV",
+    "BR",
+    "MORN"
+   ]
+  },
+  "P7": {
+   "compute": [
+    "NVDA",
+    "AMD",
+    "MU",
+    "MRVL",
+    "ANET",
+    "VRT",
+    "SMCI",
+    "EQIX"
+   ],
+   "application_software": [
+    "CRM",
+    "ADBE",
+    "NOW",
+    "ADSK",
+    "HUBS",
+    "TEAM",
+    "DOCU"
+   ]
+  },
+  "selection": {
+   "ACN": "included (0 derived fourth quarters)",
+   "CTSH": "excluded: reports no cost of revenue that includes depreciation, so gross margin is not comparable",
+   "EPAM": "included (4 derived fourth quarters)",
+   "EXLS": "included (4 derived fourth quarters)",
+   "G": "included (4 derived fourth quarters)",
+   "CNXC": "excluded: Acquisition of Webhelp (closed September 2023) changed the revenue base.",
+   "TASK": "excluded: reports no cost of revenue that includes depreciation, so gross margin is not comparable",
+   "TTEC": "excluded: reports no cost of revenue that includes depreciation, so gross margin is not comparable",
+   "IT": "included (4 derived fourth quarters)",
+   "FORR": "included (4 derived fourth quarters)",
+   "CHGG": "included (4 derived fourth quarters)",
+   "COUR": "excluded: Combination with Udemy (closed May 11, 2026) changed the revenue base.",
+   "UPWK": "included (4 derived fourth quarters)",
+   "LZ": "included (3 derived fourth quarters)",
+   "SSTK": "included (4 derived fourth quarters)",
+   "MCO": "included (4 derived fourth quarters)",
+   "SPGI": "included (4 derived fourth quarters)",
+   "FICO": "included (4 derived fourth quarters)",
+   "VRSK": "included (4 derived fourth quarters)",
+   "EFX": "excluded: reports no cost of revenue that includes depreciation, so gross margin is not comparable",
+   "TRU": "excluded: reports no cost of revenue that includes depreciation, so gross margin is not comparable",
+   "MSCI": "excluded: reports no cost of revenue that includes depreciation, so gross margin is not comparable",
+   "VEEV": "included (4 derived fourth quarters)",
+   "BR": "included (5 derived fourth quarters)",
+   "MORN": "included (4 derived fourth quarters)",
+   "NVDA": "included (4 derived fourth quarters)",
+   "AMD": "included (4 derived fourth quarters)",
+   "AVGO": "excluded: Acquisition of VMware (closed November 2023) changed the revenue base and mix.",
+   "MU": "included (4 derived fourth quarters)",
+   "MRVL": "included (4 derived fourth quarters)",
+   "ANET": "included (4 derived fourth quarters)",
+   "VRT": "included (4 derived fourth quarters)",
+   "SMCI": "included (5 derived fourth quarters)",
+   "EQIX": "included (4 derived fourth quarters)",
+   "DLR": "excluded: reports no cost of revenue that includes depreciation, so gross margin is not comparable",
+   "CRM": "included (4 derived fourth quarters)",
+   "ADBE": "included (4 derived fourth quarters)",
+   "NOW": "included (4 derived fourth quarters)",
+   "INTU": "excluded: reports no cost of revenue that includes depreciation, so gross margin is not comparable",
+   "WDAY": "excluded: reports no cost of revenue that includes depreciation, so gross margin is not comparable",
+   "ADSK": "included (4 derived fourth quarters)",
+   "HUBS": "included (4 derived fourth quarters)",
+   "TEAM": "included (5 derived fourth quarters)",
+   "DOCU": "included (4 derived fourth quarters)"
+  },
+  "rule": "A firm enters its group if it is a US domestic filer with XBRL financial statements, and if its gross margin can be computed for every calendar quarter from the start of the panel to the last complete quarter. Fourth fiscal quarters are derived as the annual figure minus the first three quarters. Firms whose revenue base changed through a major acquisition or merger during the panel are excluded, with the reason recorded. The panel is frozen at registration and is not changed afterwards.\n"
+ }
+}

@@ -1,0 +1,98 @@
+# Data sources for the Thickening Monitor.
+# Every source lists its license or terms, the attribution line we must carry,
+# the cadence at which we retrieve it, and the secret it needs (if any).
+
+openrouter_models:
+  name: OpenRouter model list with prices
+  url: https://openrouter.ai/api/v1/models
+  access: open, no key
+  license: OpenRouter terms of service (public endpoint); we archive our own daily snapshots
+  attribution: "Source: OpenRouter model list (openrouter.ai/api/v1/models), retrieved {date}."
+  cadence: daily
+  propositions: [P2, P7]
+
+openrouter_rankings:
+  name: OpenRouter Data API, rankings-daily
+  url: https://openrouter.ai/api/v1/datasets/rankings-daily
+  access: free account and API key
+  secret: OPENROUTER_API_KEY
+  license: CC BY 4.0
+  attribution: "Source: OpenRouter (openrouter.ai/rankings), as of {as_of}. Licensed under CC BY 4.0."
+  cadence: daily
+  backfill_from: "2025-01-01"
+  propositions: [P2, P3]
+
+epoch_models:
+  name: Epoch AI, all AI models
+  url: https://epoch.ai/data/all_ai_models.csv
+  access: open
+  license: CC BY 4.0
+  attribution: "Source: Epoch AI, 'Data on AI Models', retrieved {date}. Licensed under CC BY 4.0."
+  cadence: weekly
+  propositions: [P1, P7]
+
+sec_edgar:
+  name: SEC EDGAR XBRL company facts
+  url: https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json
+  access: open, requires a descriptive User-Agent with a contact address
+  secret: SEC_USER_AGENT
+  license: US public domain
+  attribution: "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
+  cadence: weekly (filings arrive quarterly)
+  propositions: [P1, P6, P7]
+
+ted:
+  name: Tenders Electronic Daily (TED) search API v3
+  url: https://api.ted.europa.eu/v3/notices/search
+  access: open, no key
+  license: EU open data (Commission Decision 2011/833/EU)
+  attribution: "Source: Publications Office of the EU, TED, retrieved {date}."
+  cadence: weekly
+  propositions: [P4, P5]
+
+uhm_notices:
+  name: Upphandlingsmyndigheten, open data on advertised procurements
+  url: null   # to be confirmed: EntryScape rowstore endpoint (JSON via Accept header)
+  access: open
+  license: free reuse with attribution
+  attribution: "Uppgifter: Upphandlingsmyndigheten | Bearbetning: Thickening Monitor, {date}, period {period}."
+  cadence: monthly
+  propositions: [P4, P5]
+  note: Call-offs from framework agreements are not advertised and are missing here. See docs/data-requests.
+
+jobtech_historical:
+  name: JobTech Dev historical job ads (Arbetsförmedlingen)
+  url: https://historical.api.jobtechdev.se/search
+  access: open, no key
+  license: open data (Arbetsförmedlingen)
+  attribution: "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
+  cadence: monthly
+  propositions: [P4]
+
+eurostat_ai:
+  name: Eurostat, use of artificial intelligence in enterprises (isoc_eb_ai)
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai
+  access: open
+  license: Eurostat reuse policy (CC BY 4.0)
+  attribution: "Source: Eurostat (isoc_eb_ai), retrieved {date}."
+  cadence: monthly check, annual data
+  propositions: [P2]
+
+entsoe:
+  name: ENTSO-E Transparency Platform, day-ahead prices SE1 to SE4
+  url: https://web-api.tp.entsoe.eu/api
+  access: free registration and security token
+  secret: ENTSOE_TOKEN
+  license: ENTSO-E Transparency Platform terms
+  attribution: "Source: ENTSO-E Transparency Platform, retrieved {date}."
+  cadence: daily
+  propositions: [P7]
+
+framework_calloffs:
+  name: Call-offs from national framework agreements (Kammarkollegiet, Adda)
+  url: null
+  access: on request (records request to Kammarkollegiet, data agreement with Adda)
+  license: to be agreed
+  cadence: quarterly once received
+  propositions: [P4, P5]
+  status: requested
