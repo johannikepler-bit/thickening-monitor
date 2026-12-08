@@ -1,0 +1,70 @@
+name: monitor
+
+on:
+  schedule:
+    - cron: "17 4 * * *"    # daily: model prices, token volumes, electricity prices
+    - cron: "41 5 * * 1"    # weekly (Mondays): Epoch AI, SEC EDGAR, TED
+    - cron: "23 6 3 * *"    # monthly (3rd): JobTech, Eurostat
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Which jobs to run (daily, weekly, monthly; several separated by spaces)"
+        default: "daily weekly monthly"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Choose jobs
+        id: pick
+        run: |
+          case "${{ github.event.schedule }}" in
+            "17 4 * * *") echo "jobs=daily" >> "$GITHUB_OUTPUT" ;;
+            "41 5 * * 1") echo "jobs=weekly" >> "$GITHUB_OUTPUT" ;;
+            "23 6 3 * *") echo "jobs=monthly" >> "$GITHUB_OUTPUT" ;;
+            *) echo "jobs=${{ github.event.inputs.jobs || 'daily' }}" >> "$GITHUB_OUTPUT" ;;
+          esac
+      - name: Fetch data
+        run: python -m monitor.fetch ${{ steps.pick.outputs.jobs }}
+        continue-on-error: true
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ENTSOE_TOKEN: ${{ secrets.ENTSOE_TOKEN }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      - name: Compute indicators
+        run: python -m monitor.indicators
+      - name: Save snapshots
+        run: |
+          git config user.name "thickening-monitor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data site/data
+          git diff --cached --quiet || git commit -m "${{ steps.pick.outputs.jobs }} update $(date -u +%F)"
+          git pull --rebase && git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
