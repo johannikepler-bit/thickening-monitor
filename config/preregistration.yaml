@@ -32,6 +32,8 @@ panel_rule:
 propositions:
   P1:
     name: Functional thickening
+    claim: "Where AI can do the core cognitive work of a service, the firms that sell that service keep a shrinking share of the value as AI improves. Firms that can switch providers or differentiate are less exposed."
+    test: "Do gross margins of cognitive-work service firms (IT services, outsourcing, research, education, freelancing) fall relative to firms anchored in proprietary data and regulated ratings? Predicted: the gap widens by at least 3 percentage points against 2023–24."
     indicator: Median gross margin of cognitive-work service firms minus median gross margin of anchored firms (percentage points)
     sources: [sec_edgar, epoch_models]
     candidate_pools:   # firms are drawn from these pools by the balanced-panel rule below
@@ -43,6 +45,8 @@ propositions:
     direction: decrease
   P2:
     name: Economic thickening
+    claim: "When AI gets cheaper per task, organizations delegate much more work to it. Total spending on AI infrastructure rises when the growth in use outpaces the fall in price."
+    test: "Does AI use grow faster than prices fall? Predicted: spending (token volume times price) above 1.2 times its early-2025 level while prices fall."
     indicator: Weekly token volume (OpenRouter) set against a task-adjusted price index from archived model prices
     sources: [openrouter_rankings, openrouter_models, eurostat_ai]
     baseline: "2025-01-01/2025-06-30"
@@ -51,14 +55,35 @@ propositions:
     direction: increase
   P3:
     name: Epistemic thickening
-    indicator: Share of provider application launches in the categories with the fastest observed usage growth
-    sources: [openrouter_rankings, provider_events]
+    claim: "Providers that can see what users do on their platforms learn where demand is growing, and use that knowledge to launch their own applications there."
+    test: "Do providers' own launches land in the occupational areas where AI use grew fastest just before the launch? Predicted: at least 60 percent of launches fall in the top third by growth."
+    indicator: Share of provider application launches in the occupational categories with the fastest observed usage growth
+    sources: [provider_events, aei, npm_downloads]
     window: "2025-01-01/2028-12-31"
     minimum_events: 12
-    minimum_effect: 0.60   # DRAFT
+    minimum_effect: 0.60   # DRAFT: share of categorised launches in the top third of growth
     direction: increase
+    test_type: screening (open data)
+    targeting_rule: >-
+      For each launch with an occupational category, compare growth in that SOC major group's share of Claude usage
+      between the two most recent Economic Index periods ending before the launch. A launch is targeted if its
+      group is in the top third of the 22 groups by growth (log ratio of shares). General-purpose agents are not
+      categorised and are excluded. Variants: all launches, first entry per provider and category, and API data only.
+    squeeze_rule: >-
+      Provider share of monthly npm downloads within a category, before and after the provider launches in that
+      category. A rising provider share after entry is the predicted pattern.
+    npm_groups:
+      coding_agents:
+        provider: ["@anthropic-ai/claude-code", "@openai/codex", "@google/gemini-cli", "@qwen-code/qwen-code"]
+        independent: ["opencode-ai", "@sourcegraph/amp", "cline", "@kilocode/cli", "@continuedev/cli",
+                      "@charmland/crush", "@augmentcode/auggie", "@github/copilot"]
+      agent_frameworks:
+        provider: ["@openai/agents", "@anthropic-ai/claude-agent-sdk", "@google/adk"]
+        independent: ["@langchain/core", "@langchain/langgraph", "@mastra/core", "ai"]
   P4:
     name: Coupling
+    claim: "Dependence on a provider becomes durable when integrations, contracts and the loss of in-house competence make it costly to switch. Organizations that keep their own competence stay mobile."
+    test: "Do Swedish public buyers with little in-house IT hiring lock in their IT suppliers more often than buyers with more? Predicted: at least 15 percentage points more direct awards on lock-in grounds."
     indicator: Renewal and extension rate with the incumbent supplier, organizations without retained competence and with a single supplier minus comparison group
     sources: [framework_calloffs, ted, uhm_notices, jobtech_historical]
     baseline: "2023-01-01/2024-12-31"
@@ -69,6 +94,8 @@ propositions:
     shock: {name: EU Data Act switching charges abolished, date: "2027-01-12"}
   P5:
     name: Dependency
+    claim: "Once switching becomes hard, bargaining power moves to the provider and shows up in worse renewal terms. Buyers who keep competence or alternatives are less affected."
+    test: "When the same supplier wins again, do buyers with little in-house IT competence pay more in real terms than buyers with more? Predicted: at least 10 percent more."
     indicator: Renewal price relative to list price trend, low-alternative group minus comparison group
     sources: [framework_calloffs, ted, uhm_notices]
     window: "2026-01-01/2029-12-31"
@@ -76,6 +103,8 @@ propositions:
     direction: increase
   P6:
     name: Boundary condition
+    claim: "Service firms keep more of the value when they control resources that providers cannot easily copy or bypass, such as data rights, regulated authority and trusted relationships."
+    test: "Do firms anchored in proprietary data and regulated ratings hold their margins better than cognitive-work service firms? Same firm groups as P1, seen from the protected side. Predicted: at least 2 percentage points in their favor against 2023–24."
     indicator: Gross margin trend, anchored firms minus cognitive-work firms (percentage points)
     sources: [sec_edgar]
     window: "2025-01-01/2027-12-31"
@@ -83,6 +112,8 @@ propositions:
     direction: increase
   P7:
     name: Bottleneck
+    claim: "As AI models become commodities, value settles at the scarcest layer of the infrastructure: compute, energy and physical capacity."
+    test: "Do gross margins of chip and data-center firms rise relative to application-software firms? Predicted: the gap moves at least 10 percentage points in their favor against 2023–24."
     indicator: Median gross margin of compute-layer firms minus median gross margin of application-software firms (percentage points), with Nordic day-ahead prices as context
     sources: [sec_edgar, epoch_models, entsoe, openrouter_models]
     candidate_pools:

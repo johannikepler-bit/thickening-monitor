@@ -41,6 +41,7 @@ body {
   padding-block: 0 48px;
 }
 .wrap { max-width: 1280px; margin: 0 auto; display: grid; gap: 28px; }
+.wrap > *, .section > * { min-width: 0; }
 h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: 0.01em; }
 h1 { font-size: 2.1rem; font-weight: 700; }
 h2 { font-size: 1.35rem; font-weight: 600; }

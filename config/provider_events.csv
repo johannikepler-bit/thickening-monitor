@@ -1,2 +1,34 @@
-date,provider,product,category,source_url,verified
-2025-02-24,Anthropic,Claude Code,software development,https://www.anthropic.com/news/claude-3-7-sonnet,yes
+date,provider,product,category,soc_major,first_party_type,source_url,verified,note
+2025-01-23,OpenAI,Operator,general agent,,agent,https://openai.com/index/introducing-operator/,yes,Browser agent; no single occupational category
+2025-02-02,OpenAI,Deep research,general agent,,agent,https://openai.com/index/introducing-deep-research/,yes,General research agent; no single occupational category
+2025-02-24,Anthropic,Claude Code (research preview),software development,15-0000,developer tool,https://www.anthropic.com/news/claude-3-7-sonnet,yes,
+2025-04-02,Anthropic,Claude for Education,education,25-0000,vertical offering,https://www.anthropic.com/news/introducing-claude-for-education,yes,
+2025-04-16,OpenAI,Codex CLI,software development,15-0000,developer tool,https://techcrunch.com/2025/04/16/openai-debuts-codex-cli-an-open-source-coding-tool-for-terminals,yes,
+2025-05-16,OpenAI,Codex (cloud agent in ChatGPT),software development,15-0000,developer tool,https://openai.com/index/introducing-codex/,yes,
+2025-05-20,Google,Jules (public beta),software development,15-0000,developer tool,https://blog.google/technology/google-labs/jules/,yes,
+2025-06-04,Mistral,Mistral Code,software development,15-0000,developer tool,https://mistral.ai/news/mistral-code,yes,
+2025-06-25,Google,Gemini CLI,software development,15-0000,developer tool,https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/,yes,
+2025-07-15,Anthropic,Claude for Financial Services,finance,13-0000,vertical offering,https://www.anthropic.com/news/claude-for-financial-services,yes,
+2025-07-17,OpenAI,ChatGPT agent,general agent,,agent,https://openai.com/index/introducing-chatgpt-agent/,yes,
+2025-07-29,OpenAI,ChatGPT study mode,education,25-0000,feature,https://openai.com/index/chatgpt-study-mode/,yes,
+2025-08-26,Anthropic,Claude for Chrome,general agent,,agent,https://www.anthropic.com/news/claude-for-chrome,yes,
+2025-09-29,OpenAI,Instant Checkout in ChatGPT,commerce,41-0000,feature,https://openai.com/index/buy-it-in-chatgpt/,check date,
+2025-09-30,OpenAI,Sora app,media production,27-0000,consumer app,https://techcrunch.com/2025/09/30/openai-is-launching-the-sora-app-its-own-tiktok-competitor-alongside-the-sora-2-model,yes,
+2025-10-20,Anthropic,Claude for Life Sciences,science,19-0000,vertical offering,https://www.anthropic.com/news/claude-for-life-sciences,yes,
+2025-10-21,OpenAI,ChatGPT Atlas,general agent,,browser,https://openai.com/index/introducing-chatgpt-atlas/,yes,
+2025-10-27,Anthropic,Claude for Excel,finance,13-0000,vertical offering,https://www.theregister.com/2025/10/28/anthropic_claude_excel/,yes,Announced in Advancing Claude for Financial Services
+2025-11-18,Google,Antigravity,software development,15-0000,developer tool,https://developers.googleblog.com/en/build-with-google-antigravity-our-new-agentic-development-platform/,yes,
+2025-11-19,OpenAI,ChatGPT for Teachers,education,25-0000,vertical offering,https://www.axios.com/2025/11/19/openai-chatgpt-teachers-educators,yes,
+2025-12-09,Mistral,Mistral Vibe CLI,software development,15-0000,developer tool,https://mistral.ai/news/devstral-2-vibe-cli,yes,
+2026-01-07,OpenAI,ChatGPT Health,health,29-0000,vertical offering,https://fortune.com/2026/01/07/openai-launches-chatgpt-health-in-a-push-to-become-a-hub-for-personal-health-data/,yes,
+2026-01-11,Anthropic,Claude for Healthcare,health,29-0000,vertical offering,https://fortune.com/2026/01/11/anthropic-unveils-claude-for-healthcare-and-expands-life-science-features-partners-with-healthex-to-let-users-connect-medical-records/,yes,
+2026-01-12,Anthropic,Cowork,general agent,,agent,https://simonwillison.net/2026/jan/12/claude-cowork,yes,
+2026-01-27,OpenAI,Prism,science,19-0000,vertical offering,https://techcrunch.com/2026/01/27/openai-launches-prism-a-new-ai-workspace-for-scientists/,yes,
+2026-01-30,Anthropic,Cowork plugins,general agent,,plugins,https://www.axios.com/2026/01/30/ai-anthropic-enterprise-claude,yes,Several domains (legal plugin moved legal-software stocks); coded general
+2026-02-02,OpenAI,Codex app,software development,15-0000,developer tool,https://openai.com/index/introducing-the-codex-app/,yes,
+2026-05-05,Anthropic,Agents for financial services,finance,13-0000,vertical offering,https://www.anthropic.com/news/finance-agents,yes,
+2026-05-12,Anthropic,Claude for the legal industry,legal,23-0000,vertical offering,https://claude.com/blog/claude-for-the-legal-industry,yes,
+2026-06-30,Anthropic,Claude Science,science,19-0000,vertical offering,https://www.anthropic.com/news/claude-science-ai-workbench,yes,
+2026-09-10,OpenAI,ChatGPT for Financial Services,finance,13-0000,vertical offering,https://www.cnbc.com/2026/09/10/openai-chatgpt-for-financial-services-targets-work-of-junior-bankers.html,yes,Date from article URL
+2026-09-17,OpenAI,Astra for Law,legal,23-0000,vertical offering,https://openai.com/index/astra-for-law/,yes,
+2026-10-08,Google,Gemini agent for businesses,general agent,,agent,https://techcrunch.com/2026/10/08/google-brings-agentic-ai-to-gemini-starting-with-businesses/,yes,

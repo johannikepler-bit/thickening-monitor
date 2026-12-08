@@ -78,6 +78,51 @@ eurostat_ai:
   cadence: monthly check, annual data
   propositions: [P2]
 
+eurostat_sppi:
+  name: Eurostat, services producer price index (sts_sepp_q), NACE J62 computer programming and consultancy
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_sepp_q
+  access: open
+  license: Eurostat reuse policy (CC BY 4.0)
+  attribution: "Source: Eurostat (sts_sepp_q), retrieved {date}."
+  cadence: monthly check, quarterly data
+  propositions: [P5]
+
+ted_modifications:
+  name: Tenders Electronic Daily, contract modification notices for IT services and software (CPV 72, 48), EU
+  url: https://api.ted.europa.eu/v3/notices/search
+  access: open
+  license: EU open data (Commission Decision 2011/833/EU)
+  attribution: "Source: Publications Office of the EU, TED, retrieved {date}."
+  cadence: weekly
+  propositions: [P5]
+
+provider_events:
+  name: Launch log of first-party products by model providers (hand-coded from provider announcements and press)
+  url: config/provider_events.csv
+  access: open (in this repository)
+  license: MIT (the log); each row links its public source
+  attribution: null
+  cadence: updated by hand when providers launch products
+  propositions: [P3]
+
+aei:
+  name: Anthropic Economic Index (task shares of Claude usage, claude.ai and first-party API)
+  url: https://huggingface.co/datasets/Anthropic/EconomicIndex
+  access: open
+  license: MIT
+  attribution: "Source: Anthropic Economic Index (huggingface.co/datasets/Anthropic/EconomicIndex), retrieved {date}."
+  cadence: monthly check, irregular releases
+  propositions: [P3]
+
+npm_downloads:
+  name: npm registry download counts for coding agents and agent frameworks
+  url: https://api.npmjs.org/downloads/range/
+  access: open
+  license: npm public API, no stated license
+  attribution: "Source: npm registry download counts (api.npmjs.org), retrieved {date}."
+  cadence: monthly
+  propositions: [P3]
+
 entsoe:
   name: ENTSO-E Transparency Platform, day-ahead prices SE1 to SE4
   url: https://web-api.tp.entsoe.eu/api

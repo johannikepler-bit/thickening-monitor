@@ -18,6 +18,18 @@ body { margin: 0; }
 .card { min-width: 0; overflow: hidden; }
 .reading .val { white-space: normal; overflow-wrap: anywhere; }
 .small { font-size: 0.78rem; color: var(--ink-soft); }
+.card { grid-template-rows: none; align-content: start; }
+.card .lbl3 { font-family: var(--f-data); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 2px; }
+.card .claim { font-size: 0.92rem; color: var(--ink); min-height: 0; line-height: 1.45; }
+.card .test { font-size: 0.82rem; color: var(--ink-soft); line-height: 1.45; }
+.verdict { border-radius: var(--r); padding: 10px 12px; border-left: 4px solid; display: grid; gap: 4px; }
+.verdict .v { font-family: var(--f-head, inherit); font-weight: 700; font-size: 1.15rem; letter-spacing: 0.01em; }
+.verdict .why { font-size: 0.8rem; color: var(--ink); line-height: 1.4; }
+.verdict .prov { font-family: var(--f-data); font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); }
+.verdict.sup { background: var(--ok-wash); border-color: var(--ok); } .verdict.sup .v { color: var(--ok); }
+.verdict.not { background: var(--bad-wash); border-color: var(--bad); } .verdict.not .v { color: var(--bad); }
+.verdict.nyt { background: var(--wait-wash); border-color: var(--wait); } .verdict.nyt .v { color: var(--wait); }
+.card .reading { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
 </style>
 </head>
 <body>
@@ -35,13 +47,13 @@ body { margin: 0; }
         <dt>Version</dt><dd>0.2 (live data, draft protocol)</dd>
       </dl>
     </div>
-    <div class="simbanner" role="note"><strong>Draft protocol</strong><span id="banner">Indicators are live. Thresholds and evaluation windows are drafts, so no proposition is judged until the protocol is registered.</span></div>
+    <div class="simbanner" role="note"><strong>Draft protocol</strong><span id="banner">Verdicts are provisional. They apply the draft thresholds to the data collected so far, and several rest on screening proxies from open data. They become formal judgments once the protocol is registered, and the evaluation windows run to 2027–2029.</span></div>
   </header>
 
-  <section class="strip" aria-label="Data status">
-    <div class="ok"><span class="n" id="n-live">0</span><span class="lbl">Propositions with live data</span></div>
-    <div class="wait"><span class="n" id="n-part">0</span><span class="lbl">Partly live</span></div>
-    <div class="bad"><span class="n" id="n-wait">0</span><span class="lbl">Awaiting data access</span></div>
+  <section class="strip" aria-label="Verdicts">
+    <div class="ok"><span class="n" id="n-sup">0</span><span class="lbl">Supported</span></div>
+    <div class="bad"><span class="n" id="n-not">0</span><span class="lbl">Not supported</span></div>
+    <div class="wait"><span class="n" id="n-nyt">0</span><span class="lbl">Not yet testable</span></div>
     <div><span class="lbl">Rule</span><span class="registry" id="rule"></span></div>
   </section>
 
@@ -55,12 +67,23 @@ body { margin: 0; }
       <svg class="chart" id="eu-chart" viewBox="0 0 520 190" role="img" aria-label="Eurostat AI use"></svg>
       <p class="small" id="eu-src"></p>
     </section>
-    <section class="section">
-      <div><div class="eyebrow">P4 screening on open data</div><h2>Lock-in signals in Swedish IT procurement</h2></div>
-      <p class="intro">Contract award notices for IT services and software from Swedish buyers in TED (eForms, from 2024), and IT job ads from public employers. Call-offs from framework agreements are not advertised and are missing here, so these are screening proxies, not the decisive test.</p>
-      <div id="p4ctx" class="ctx"></div>
-    </section>
   </div>
+
+  <section class="section">
+    <div><div class="eyebrow">P3 screening on open data</div><h2>Do provider launches follow usage growth?</h2></div>
+    <p class="intro">A dated log of first-party launches by model providers, set against growth in each occupational group's share of Claude usage before the launch (Anthropic Economic Index). A launch counts as targeted if its group was in the top third by growth. Provider share of developer downloads on npm shows whether providers gain ground in categories they enter. Providers see their own usage data; outsiders see only what is published, so this is a screening test.</p>
+    <div id="p3ctx" class="ctx"></div>
+  </section>
+  <section class="section">
+    <div><div class="eyebrow">P4 screening on open data</div><h2>Lock-in signals in Swedish IT procurement</h2></div>
+    <p class="intro">Contract award notices for IT services and software from Swedish buyers in TED (eForms, from 2024), and IT job ads from public employers. Call-offs from framework agreements are not advertised and are missing here, so these are screening proxies, not the decisive test.</p>
+    <div id="p4ctx" class="ctx"></div>
+  </section>
+  <section class="section">
+    <div><div class="eyebrow">P5 screening on open data</div><h2>Dependency signals: modifications and renewal prices</h2></div>
+    <p class="intro">Contract modification notices for IT services and software across the EU (Swedish buyers publish very few), and the real value of successive Swedish awards from the same buyer, deflated by Eurostat's producer price index for IT services. Call-off prices under framework agreements are missing, so these are screening proxies, not the decisive test.</p>
+    <div id="p5ctx" class="ctx"></div>
+  </section>
 
   <footer>
     <span>Code, raw snapshots, and the protocol are open. Each value carries the attribution its source requires.</span>
@@ -76,9 +99,10 @@ body { margin: 0; }
   document.getElementById("reg").textContent = S.registered ? (S.registration_doi || "registered") : "pending (draft)";
   document.getElementById("rule").textContent = S.judgment_rule;
   const kind = p => p.data_status === "live" ? "live" : p.data_status.startsWith("partial") ? "partial" : "awaiting";
-  document.getElementById("n-live").textContent = P.filter(p => kind(p) === "live").length;
-  document.getElementById("n-part").textContent = P.filter(p => kind(p) === "partial").length;
-  document.getElementById("n-wait").textContent = P.filter(p => kind(p) === "awaiting").length;
+  const vlab = p => (p.verdict && p.verdict.label) || "Not yet testable";
+  document.getElementById("n-sup").textContent = P.filter(p => vlab(p) === "Supported").length;
+  document.getElementById("n-not").textContent = P.filter(p => vlab(p) === "Not supported").length;
+  document.getElementById("n-nyt").textContent = P.filter(p => vlab(p) === "Not yet testable").length;
 
   const fmt = v => (Math.abs(v) >= 100 ? Math.round(v) : v.toFixed(1)).toString().replace("-", "−");
   function chart(series, series2, w, h) {
@@ -101,15 +125,17 @@ body { margin: 0; }
   const grid = document.getElementById("grid");
   grid.innerHTML = P.map(p => {
     const k = kind(p), last = p.latest || (p.series2 && p.series2[p.series2.length - 1]);
+    const v = p.verdict || {}, vc = vlab(p) === "Supported" ? "sup" : vlab(p) === "Not supported" ? "not" : "nyt";
     return `<article class="card">
       <div class="head"><span class="pid">${p.id}</span><span class="pill ${k}">${k === "live" ? (p.test_type ? "Live, screening" : "Live data") : k === "partial" ? "Partly live" : "Awaiting data"}</span></div>
       <h3>${p.name}</h3>
-      <div class="reading"><span>${p.indicator}</span></div>
+      <div><div class="lbl3">Proposition</div><p class="claim">${p.claim || ""}</p></div>
+      <div class="verdict ${vc}"><span class="v">${vlab(p)}</span><span class="why">${v.reason || ""}</span>${v.provisional ? `<span class="prov">Provisional · draft threshold${p.test_type ? " · screening on open data" : ""}</span>` : ""}</div>
+      <div><div class="lbl3">What we test</div><p class="test">${p.test || p.indicator}</p></div>
       <div class="reading"><span class="val">${last ? fmt(last.value) + " " + (p.series.length ? (p.unit || "").replace("trillion tokens per week", "T tokens/wk") : "") : "—"}</span><span class="thr">${last ? last.period : ""}</span></div>
       ${chart(p.series, p.series2, 300, 110)}
-      ${!p.series.length && p.series2 ? `<p class="small">Shown: ${p.series2_label}</p>` : ""}
-      <div class="window"><span class="pill reg">${p.judgment || "judged"}</span><span>${p.data_status}</span>
-        <div class="facts"><span>Sources: ${p.sources.map(s => s.name).join("; ")}</span></div></div>
+      <p class="small">Chart: ${p.chart_label || p.indicator}</p>
+      <div class="window"><div class="facts"><span>Sources: ${p.sources.map(s => s.name).join("; ")}</span></div></div>
     </article>`;
   }).join("");
 
@@ -122,7 +148,7 @@ body { margin: 0; }
   }));
   const es = S.context.eurostat_ai_use.source;
   if (es.retrieved) lines.push(es.attribution.replace("{date}", es.retrieved.slice(0, 10)));
-  document.getElementById("attrib").innerHTML = lines.map(l => `<span>${l}</span>`).join("<br>");
+  document.getElementById("attrib").innerHTML = [...new Set(lines)].map(l => `<span>${l}</span>`).join("<br>");
 
   // Eurostat context
   const eu = S.context.eurostat_ai_use.series;
@@ -147,13 +173,61 @@ body { margin: 0; }
   const dv = P4.divergence || {};
   if (dv.high_competence) {
     html += `<p class="small" style="margin-top:12px"><strong>Divergence test (screening).</strong> ${dv.n_buyers} public buyers with at least three awards, split at the ${dv.split}.</p>
-      <table><thead><tr><th></th><th>Buyers</th><th>Lock-in direct awards %</th><th>Single-bid lots %</th><th>Incumbent re-wins %</th></tr></thead><tbody>
+      <div class="table-scroll"><table><thead><tr><th></th><th>Buyers</th><th>Lock-in direct awards %</th><th>Single-bid lots %</th><th>Incumbent re-wins %</th></tr></thead><tbody>
       <tr><td>More in-house IT hiring</td><td class="mono">${dv.high_competence.n}</td><td class="mono">${dv.high_competence.lockin_pct}</td><td class="mono">${dv.high_competence.single_bid_pct}</td><td class="mono">${dv.high_competence.incumbent_rewin_pct}</td></tr>
-      <tr><td>Less in-house IT hiring</td><td class="mono">${dv.low_competence.n}</td><td class="mono">${dv.low_competence.lockin_pct}</td><td class="mono">${dv.low_competence.single_bid_pct}</td><td class="mono">${dv.low_competence.incumbent_rewin_pct}</td></tr></tbody></table>`;
+      <tr><td>Less in-house IT hiring</td><td class="mono">${dv.low_competence.n}</td><td class="mono">${dv.low_competence.lockin_pct}</td><td class="mono">${dv.low_competence.single_bid_pct}</td><td class="mono">${dv.low_competence.incumbent_rewin_pct}</td></tr></tbody></table></div>`;
   } else if (dv.note) { html += `<p class="small">${dv.note}</p>`; }
   const ads = P4.public_it_ads || [];
   if (ads.length > 1) html += `<p class="small">Data/IT job ads from public employers, ${ads[ads.length - 2].period}: ${ads[ads.length - 2].value}</p>`;
   document.getElementById("p4ctx").innerHTML = html;
+  const P3 = S.propositions.P3;
+  if (P3 && P3.targeting) {
+    const T = P3.targeting, N = P3.group_names || {};
+    const pct = x => x == null ? "–" : (100 * x).toFixed(0) + "%";
+    const row = (lab, r) => r ? `<tr><td>${lab}</td><td class="mono">${r.n}</td><td class="mono">${r.targeted}</td><td class="mono">${pct(r.share)}</td><td class="mono">${pct(r.chance)}</td><td class="mono">${r.p_one_sided}</td></tr>` : "";
+    let h3 = `<p class="small">${P3.events_total} launches logged, ${P3.events_categorised} with an occupational category; general-purpose agents are not categorised.</p>
+      <div class="table-scroll"><table><thead><tr><th>Test</th><th>Launches</th><th>Targeted</th><th>Share</th><th>By chance</th><th>p (one-sided)</th></tr></thead><tbody>
+      ${row("Claude.ai usage, all launches", T.claude_ai && T.claude_ai.all)}
+      ${row("Claude.ai usage, first entry per provider and group", T.claude_ai && T.claude_ai.first_entry)}
+      ${row("API usage, all launches", T["1p_api"] && T["1p_api"].all)}</tbody></table></div>`;
+    const L = (T.claude_ai && T.claude_ai.launches) || [];
+    if (L.length) h3 += `<details style="margin-top:10px"><summary class="small">Launches and the growth rank of their group (Claude.ai usage)</summary>
+      <div class="table-scroll"><table><thead><tr><th>Date</th><th>Provider</th><th>Product</th><th>Occupational group</th><th>Growth rank</th><th>Usage periods compared</th></tr></thead><tbody>` +
+      L.map(r => `<tr><td class="mono">${r.date}</td><td>${r.provider}</td><td>${r.product}</td><td>${N[r.soc_major] || r.soc_major}</td><td class="mono">${r.rank} of ${r.of}${r.targeted ? " ✓" : ""}</td><td class="mono">${r.from.slice(0, 7)} → ${r.to.slice(0, 7)}</td></tr>`).join("") +
+      `</tbody></table></div></details>`;
+    const sq = P3.squeeze || {}, lab = {coding_agents: "Coding agents", agent_frameworks: "Agent frameworks and SDKs"};
+    const pick = (ser, m) => (ser.find(r => r.period === m) || {}).value;
+    const rows = Object.keys(sq).filter(k => sq[k].length).map(k => {
+      const s = sq[k], last = s[s.length - 1];
+      return `<tr><td>${lab[k] || k}</td><td class="mono">${pick(s, "2025-06") ?? "–"}</td><td class="mono">${pick(s, "2026-01") ?? "–"}</td><td class="mono">${last.value} (${last.period})</td></tr>`;
+    }).join("");
+    if (rows) h3 += `<p class="small" style="margin-top:12px"><strong>Provider share of npm downloads, %.</strong> Provider packages are the model providers' own tools; independent packages are third-party tools in the same category.</p>
+      <div class="table-scroll"><table><thead><tr><th>Category</th><th>June 2025</th><th>January 2026</th><th>Latest</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    if (P3.data_note) h3 += `<p class="small">${P3.data_note}</p>`;
+    document.getElementById("p3ctx").innerHTML = h3;
+  }
+  const P5 = S.propositions.P5;
+  if (P5 && P5.proxies) {
+    const m = P5.proxies, L5 = P5.proxy_labels || {}, minN = P5.renewal_min_n || 20;
+    let h5 = `<div class="table-scroll"><table><thead><tr><th>Proxy</th>${m.map(r => `<th>${r.period}</th>`).join("")}</tr></thead><tbody>` +
+      ["modifications", "add_wss_share_pct", "sweden_modifications"].map(k => `<tr><td>${L5[k] || k}</td>${m.map(r => `<td class="mono">${r[k] == null ? "–" : r[k]}</td>`).join("")}</tr>`).join("") +
+      `</tbody></table></div>`;
+    const rp = P5.renewal_prices || {};
+    const cell = g => g ? `<td class="mono">${g.n}</td><td class="mono">${g.median_real_ratio == null ? "–" : g.median_real_ratio.toFixed(2)}${g.n < minN ? " *" : ""}</td>` : "<td>–</td><td>–</td>";
+    if (rp.incumbent) {
+      h5 += `<p class="small" style="margin-top:12px"><strong>Renewal prices (screening).</strong> Median ratio of the next award's value to the previous one, same buyer and CPV group, at least nine months apart, in real terms. Above 1 means the buyer pays more for the next round.</p>
+        <div class="table-scroll"><table><thead><tr><th>Next award won by</th><th>Pairs</th><th>Median real ratio</th></tr></thead><tbody>
+        <tr><td>Same supplier (incumbent)</td>${cell(rp.incumbent)}</tr>
+        <tr><td>New supplier</td>${cell(rp.new_supplier)}</tr>
+        <tr><td>Incumbent, buyer with more in-house IT hiring</td>${cell(rp.incumbent_high_competence)}</tr>
+        <tr><td>Incumbent, buyer with less in-house IT hiring</td>${cell(rp.incumbent_low_competence)}</tr></tbody></table></div>
+        <p class="small">* Fewer than ${minN} pairs: too few to read.</p>`;
+    }
+    const sp = (P5.sppi || []).filter(r => r.SE != null);
+    if (sp.length) h5 += `<p class="small">IT services producer prices, Sweden (2021 = 100): ${sp[sp.length - 1].SE} in ${sp[sp.length - 1].period}.</p>`;
+    if (P5.data_note) h5 += `<p class="small">${P5.data_note}</p>`;
+    document.getElementById("p5ctx").innerHTML = h5;
+  }
 })();
 </script>
 </body>

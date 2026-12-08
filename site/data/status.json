@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:16:19+00:00",
+ "generated": "2026-12-08T13:00:17+00:00",
  "registered": false,
  "registration_doi": null,
  "judgment_rule": "Supported when the predicted difference appears in the predicted direction, exceeds the minimum effect, and holds within the evaluation window after the listed controls. Contradicted when the window has closed with enough observations to detect the minimum effect and the difference is absent or reversed. Otherwise too early to judge.\n",
@@ -129,7 +129,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T10:14:00+00:00",
+     "retrieved": "2026-12-08T08:50:31+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -144,6 +144,16 @@
     "value": -19.88,
     "n_a": 10,
     "n_b": 7
+   },
+   "claim": "Where AI can do the core cognitive work of a service, the firms that sell that service keep a shrinking share of the value as AI improves. Firms that can switch providers or differentiate are less exposed.",
+   "test": "Do gross margins of cognitive-work service firms (IT services, outsourcing, research, education, freelancing) fall relative to firms anchored in proprietary data and regulated ratings? Predicted: the gap widens by at least 3 percentage points against 2023–24.",
+   "chart_label": "Median gross margin, cognitive-work firms minus anchored firms, percentage points by quarter.",
+   "verdict": {
+    "label": "Supported",
+    "observed": -6.0,
+    "threshold": -3.0,
+    "reason": "Gap −10.7 pp in 2023–24, −16.7 pp in the last four quarters: a change of −6.0 pp against a required −3.0 pp.",
+    "provisional": true
    }
   },
   "P2": {
@@ -590,31 +600,1562 @@
    "latest": {
     "period": "2026-W49",
     "value": 236.635851974675
+   },
+   "claim": "When AI gets cheaper per task, organizations delegate much more work to it. Total spending on AI infrastructure rises when the growth in use outpaces the fall in price.",
+   "test": "Does AI use grow faster than prices fall? Predicted: spending (token volume times price) above 1.2 times its early-2025 level while prices fall.",
+   "chart_label": "Weekly token volume on OpenRouter, trillions of tokens.",
+   "verdict": {
+    "label": "Not yet testable",
+    "observed": 169.1,
+    "reason": "Token volume is 169 times its early-2025 level, but the archive of model prices began in December 2026, so the fall in prices cannot be checked yet.",
+    "provisional": true
    }
   },
   "P3": {
-   "series": [],
-   "data_status": "awaiting provider event log and OpenRouter key",
+   "series": [
+    {
+     "period": "2025Q2",
+     "value": 100.0
+    },
+    {
+     "period": "2025Q3",
+     "value": 70.0
+    },
+    {
+     "period": "2025Q4",
+     "value": 66.7
+    },
+    {
+     "period": "2026Q1",
+     "value": 52.6
+    },
+    {
+     "period": "2026Q2",
+     "value": 50.0
+    },
+    {
+     "period": "2026Q3",
+     "value": 45.8
+    }
+   ],
+   "unit": "% of launches",
+   "targeting": {
+    "claude_ai": {
+     "all": {
+      "n": 24,
+      "targeted": 11,
+      "share": 0.458,
+      "chance": 0.341,
+      "p_one_sided": 0.158
+     },
+     "first_entry": {
+      "n": 15,
+      "targeted": 6,
+      "share": 0.4,
+      "chance": 0.342,
+      "p_one_sided": 0.408
+     },
+     "launches": [
+      {
+       "date": "2025-04-02",
+       "provider": "Anthropic",
+       "product": "Claude for Education",
+       "category": "education",
+       "soc_major": "25",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": 0.179,
+       "rank": 4,
+       "of": 20,
+       "share_pct": 11.157,
+       "targeted": true
+      },
+      {
+       "date": "2025-04-16",
+       "provider": "OpenAI",
+       "product": "Codex CLI",
+       "category": "software development",
+       "soc_major": "15",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": 0.078,
+       "rank": 7,
+       "of": 20,
+       "share_pct": 40.239,
+       "targeted": true
+      },
+      {
+       "date": "2025-05-16",
+       "provider": "OpenAI",
+       "product": "Codex (cloud agent in ChatGPT)",
+       "category": "software development",
+       "soc_major": "15",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": 0.078,
+       "rank": 7,
+       "of": 20,
+       "share_pct": 40.239,
+       "targeted": true
+      },
+      {
+       "date": "2025-05-20",
+       "provider": "Google",
+       "product": "Jules (public beta)",
+       "category": "software development",
+       "soc_major": "15",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": 0.078,
+       "rank": 7,
+       "of": 20,
+       "share_pct": 40.239,
+       "targeted": true
+      },
+      {
+       "date": "2025-06-04",
+       "provider": "Mistral",
+       "product": "Mistral Code",
+       "category": "software development",
+       "soc_major": "15",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": 0.078,
+       "rank": 7,
+       "of": 20,
+       "share_pct": 40.239,
+       "targeted": true
+      },
+      {
+       "date": "2025-06-25",
+       "provider": "Google",
+       "product": "Gemini CLI",
+       "category": "software development",
+       "soc_major": "15",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": 0.078,
+       "rank": 7,
+       "of": 20,
+       "share_pct": 40.239,
+       "targeted": true
+      },
+      {
+       "date": "2025-07-15",
+       "provider": "Anthropic",
+       "product": "Claude for Financial Services",
+       "category": "finance",
+       "soc_major": "13",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": -0.28,
+       "rank": 15,
+       "of": 20,
+       "share_pct": 4.481,
+       "targeted": false
+      },
+      {
+       "date": "2025-07-29",
+       "provider": "OpenAI",
+       "product": "ChatGPT study mode",
+       "category": "education",
+       "soc_major": "25",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": 0.179,
+       "rank": 4,
+       "of": 20,
+       "share_pct": 11.157,
+       "targeted": true
+      },
+      {
+       "date": "2025-09-29",
+       "provider": "OpenAI",
+       "product": "Instant Checkout in ChatGPT",
+       "category": "commerce",
+       "soc_major": "41",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": -0.12,
+       "rank": 12,
+       "of": 20,
+       "share_pct": 2.013,
+       "targeted": false
+      },
+      {
+       "date": "2025-09-30",
+       "provider": "OpenAI",
+       "product": "Sora app",
+       "category": "media production",
+       "soc_major": "27",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": -0.07,
+       "rank": 9,
+       "of": 20,
+       "share_pct": 9.58,
+       "targeted": false
+      },
+      {
+       "date": "2025-10-20",
+       "provider": "Anthropic",
+       "product": "Claude for Life Sciences",
+       "category": "science",
+       "soc_major": "19",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": 0.079,
+       "rank": 6,
+       "of": 20,
+       "share_pct": 6.902,
+       "targeted": true
+      },
+      {
+       "date": "2025-10-27",
+       "provider": "Anthropic",
+       "product": "Claude for Excel",
+       "category": "finance",
+       "soc_major": "13",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": -0.28,
+       "rank": 15,
+       "of": 20,
+       "share_pct": 4.481,
+       "targeted": false
+      },
+      {
+       "date": "2025-11-18",
+       "provider": "Google",
+       "product": "Antigravity",
+       "category": "software development",
+       "soc_major": "15",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": 0.078,
+       "rank": 7,
+       "of": 20,
+       "share_pct": 40.239,
+       "targeted": true
+      },
+      {
+       "date": "2025-11-19",
+       "provider": "OpenAI",
+       "product": "ChatGPT for Teachers",
+       "category": "education",
+       "soc_major": "25",
+       "testable": true,
+       "from": "2024-12-01",
+       "to": "2025-02-24",
+       "growth_log": 0.179,
+       "rank": 4,
+       "of": 20,
+       "share_pct": 11.157,
+       "targeted": true
+      },
+      {
+       "date": "2025-12-09",
+       "provider": "Mistral",
+       "product": "Mistral Vibe CLI",
+       "category": "software development",
+       "soc_major": "15",
+       "testable": true,
+       "from": "2025-08-04",
+       "to": "2025-11-13",
+       "growth_log": -0.08,
+       "rank": 18,
+       "of": 22,
+       "share_pct": 36.059,
+       "targeted": false
+      },
+      {
+       "date": "2026-01-07",
+       "provider": "OpenAI",
+       "product": "ChatGPT Health",
+       "category": "health",
+       "soc_major": "29",
+       "testable": true,
+       "from": "2025-08-04",
+       "to": "2025-11-13",
+       "growth_log": -0.004,
+       "rank": 13,
+       "of": 22,
+       "share_pct": 2.755,
+       "targeted": false
+      },
+      {
+       "date": "2026-01-11",
+       "provider": "Anthropic",
+       "product": "Claude for Healthcare",
+       "category": "health",
+       "soc_major": "29",
+       "testable": true,
+       "from": "2025-08-04",
+       "to": "2025-11-13",
+       "growth_log": -0.004,
+       "rank": 13,
+       "of": 22,
+       "share_pct": 2.755,
+       "targeted": false
+      },
+      {
+       "date": "2026-01-27",
+       "provider": "OpenAI",
+       "product": "Prism",
+       "category": "science",
+       "soc_major": "19",
+       "testable": true,
+       "from": "2025-08-04",
+       "to": "2025-11-13",
+       "growth_log": -0.291,
+       "rank": 21,
+       "of": 22,
+       "share_pct": 5.836,
+       "targeted": false
+      },
+      {
+       "date": "2026-02-02",
+       "provider": "OpenAI",
+       "product": "Codex app",
+       "category": "software development",
+       "soc_major": "15",
+       "testable": true,
+       "from": "2025-08-04",
+       "to": "2025-11-13",
+       "growth_log": -0.08,
+       "rank": 18,
+       "of": 22,
+       "share_pct": 36.059,
+       "targeted": false
+      },
+      {
+       "date": "2026-05-05",
+       "provider": "Anthropic",
+       "product": "Agents for financial services",
+       "category": "finance",
+       "soc_major": "13",
+       "testable": true,
+       "from": "2025-11-13",
+       "to": "2026-02-05",
+       "growth_log": 0.341,
+       "rank": 3,
+       "of": 22,
+       "share_pct": 4.775,
+       "targeted": true
+      },
+      {
+       "date": "2026-05-12",
+       "provider": "Anthropic",
+       "product": "Claude for the legal industry",
+       "category": "legal",
+       "soc_major": "23",
+       "testable": true,
+       "from": "2025-11-13",
+       "to": "2026-02-05",
+       "growth_log": 0.01,
+       "rank": 17,
+       "of": 22,
+       "share_pct": 0.597,
+       "targeted": false
+      },
+      {
+       "date": "2026-06-30",
+       "provider": "Anthropic",
+       "product": "Claude Science",
+       "category": "science",
+       "soc_major": "19",
+       "testable": true,
+       "from": "2026-04-01",
+       "to": "2026-05-01",
+       "growth_log": -0.038,
+       "rank": 16,
+       "of": 20,
+       "share_pct": 3.891,
+       "targeted": false
+      },
+      {
+       "date": "2026-09-10",
+       "provider": "OpenAI",
+       "product": "ChatGPT for Financial Services",
+       "category": "finance",
+       "soc_major": "13",
+       "testable": true,
+       "from": "2026-04-01",
+       "to": "2026-05-01",
+       "growth_log": -0.013,
+       "rank": 13,
+       "of": 20,
+       "share_pct": 5.815,
+       "targeted": false
+      },
+      {
+       "date": "2026-09-17",
+       "provider": "OpenAI",
+       "product": "Astra for Law",
+       "category": "legal",
+       "soc_major": "23",
+       "testable": true,
+       "from": "2026-04-01",
+       "to": "2026-05-01",
+       "growth_log": 0.007,
+       "rank": 12,
+       "of": 20,
+       "share_pct": 0.948,
+       "targeted": false
+      }
+     ]
+    },
+    "1p_api": {
+     "all": {
+      "n": 10,
+      "targeted": 3,
+      "share": 0.3,
+      "chance": 0.328,
+      "p_one_sided": 0.688
+     },
+     "first_entry": {
+      "n": 10,
+      "targeted": 3,
+      "share": 0.3,
+      "chance": 0.328,
+      "p_one_sided": 0.688
+     },
+     "launches": [
+      {
+       "date": "2025-12-09",
+       "provider": "Mistral",
+       "product": "Mistral Vibe CLI",
+       "category": "software development",
+       "soc_major": "15",
+       "testable": true,
+       "from": "2025-08-04",
+       "to": "2025-11-13",
+       "growth_log": 0.034,
+       "rank": 8,
+       "of": 21,
+       "share_pct": 51.829,
+       "targeted": false
+      },
+      {
+       "date": "2026-01-07",
+       "provider": "OpenAI",
+       "product": "ChatGPT Health",
+       "category": "health",
+       "soc_major": "29",
+       "testable": true,
+       "from": "2025-08-04",
+       "to": "2025-11-13",
+       "growth_log": -0.478,
+       "rank": 19,
+       "of": 21,
+       "share_pct": 1.153,
+       "targeted": false
+      },
+      {
+       "date": "2026-01-11",
+       "provider": "Anthropic",
+       "product": "Claude for Healthcare",
+       "category": "health",
+       "soc_major": "29",
+       "testable": true,
+       "from": "2025-08-04",
+       "to": "2025-11-13",
+       "growth_log": -0.478,
+       "rank": 19,
+       "of": 21,
+       "share_pct": 1.153,
+       "targeted": false
+      },
+      {
+       "date": "2026-01-27",
+       "provider": "OpenAI",
+       "product": "Prism",
+       "category": "science",
+       "soc_major": "19",
+       "testable": true,
+       "from": "2025-08-04",
+       "to": "2025-11-13",
+       "growth_log": -0.562,
+       "rank": 20,
+       "of": 21,
+       "share_pct": 4.617,
+       "targeted": false
+      },
+      {
+       "date": "2026-02-02",
+       "provider": "OpenAI",
+       "product": "Codex app",
+       "category": "software development",
+       "soc_major": "15",
+       "testable": true,
+       "from": "2025-08-04",
+       "to": "2025-11-13",
+       "growth_log": 0.034,
+       "rank": 8,
+       "of": 21,
+       "share_pct": 51.829,
+       "targeted": false
+      },
+      {
+       "date": "2026-05-05",
+       "provider": "Anthropic",
+       "product": "Agents for financial services",
+       "category": "finance",
+       "soc_major": "13",
+       "testable": true,
+       "from": "2025-11-13",
+       "to": "2026-02-05",
+       "growth_log": -0.001,
+       "rank": 8,
+       "of": 21,
+       "share_pct": 3.527,
+       "targeted": false
+      },
+      {
+       "date": "2026-05-12",
+       "provider": "Anthropic",
+       "product": "Claude for the legal industry",
+       "category": "legal",
+       "soc_major": "23",
+       "testable": true,
+       "from": "2025-11-13",
+       "to": "2026-02-05",
+       "growth_log": 0.099,
+       "rank": 5,
+       "of": 21,
+       "share_pct": 0.18,
+       "targeted": true
+      },
+      {
+       "date": "2026-06-30",
+       "provider": "Anthropic",
+       "product": "Claude Science",
+       "category": "science",
+       "soc_major": "19",
+       "testable": true,
+       "from": "2026-04-01",
+       "to": "2026-05-01",
+       "growth_log": 0.056,
+       "rank": 8,
+       "of": 19,
+       "share_pct": 5.039,
+       "targeted": false
+      },
+      {
+       "date": "2026-09-10",
+       "provider": "OpenAI",
+       "product": "ChatGPT for Financial Services",
+       "category": "finance",
+       "soc_major": "13",
+       "testable": true,
+       "from": "2026-04-01",
+       "to": "2026-05-01",
+       "growth_log": 0.1,
+       "rank": 6,
+       "of": 19,
+       "share_pct": 3.547,
+       "targeted": true
+      },
+      {
+       "date": "2026-09-17",
+       "provider": "OpenAI",
+       "product": "Astra for Law",
+       "category": "legal",
+       "soc_major": "23",
+       "testable": true,
+       "from": "2026-04-01",
+       "to": "2026-05-01",
+       "growth_log": 0.344,
+       "rank": 2,
+       "of": 19,
+       "share_pct": 0.426,
+       "targeted": true
+      }
+     ]
+    }
+   },
+   "events_total": 33,
+   "events_categorised": 25,
+   "usage_groups": [
+    {
+     "period": "2024-12",
+     "approximate": true,
+     "method": "early",
+     "13": 5.928,
+     "15": 37.225,
+     "19": 6.378,
+     "23": 0.897,
+     "25": 9.329,
+     "27": 10.277,
+     "29": 2.583,
+     "43": 7.867
+    },
+    {
+     "period": "2025-02",
+     "approximate": true,
+     "method": "early",
+     "13": 4.481,
+     "15": 40.239,
+     "19": 6.902,
+     "23": 0.711,
+     "25": 11.157,
+     "27": 9.58,
+     "29": 3.226,
+     "43": 7.083
+    },
+    {
+     "period": "2025-08",
+     "approximate": false,
+     "method": "weekly",
+     "13": 3.265,
+     "15": 39.07,
+     "19": 7.808,
+     "23": 0.727,
+     "25": 13.449,
+     "27": 8.96,
+     "29": 2.765,
+     "43": 8.893
+    },
+    {
+     "period": "2025-11",
+     "approximate": false,
+     "method": "weekly",
+     "13": 3.397,
+     "15": 36.059,
+     "19": 5.836,
+     "23": 0.591,
+     "25": 16.24,
+     "27": 10.583,
+     "29": 2.755,
+     "43": 8.346
+    },
+    {
+     "period": "2026-02",
+     "approximate": false,
+     "method": "weekly",
+     "13": 4.775,
+     "15": 32.263,
+     "19": 6.315,
+     "23": 0.597,
+     "25": 13.483,
+     "27": 10.432,
+     "29": 3.034,
+     "43": 9.437
+    },
+    {
+     "period": "2026-04",
+     "approximate": false,
+     "method": "monthly",
+     "13": 5.891,
+     "15": 27.875,
+     "19": 4.04,
+     "23": 0.941,
+     "25": 7.695,
+     "27": 12.213,
+     "29": 2.113,
+     "43": 9.468
+    },
+    {
+     "period": "2026-05",
+     "approximate": false,
+     "method": "monthly",
+     "13": 5.815,
+     "15": 25.896,
+     "19": 3.891,
+     "23": 0.948,
+     "25": 7.983,
+     "27": 11.845,
+     "29": 2.283,
+     "43": 9.62
+    }
+   ],
+   "usage_groups_api": [
+    {
+     "period": "2025-08",
+     "approximate": false,
+     "method": "weekly",
+     "13": 3.78,
+     "15": 50.084,
+     "19": 8.096,
+     "23": 0.247,
+     "25": 4.105,
+     "27": 5.917,
+     "29": 1.859,
+     "43": 11.084
+    },
+    {
+     "period": "2025-11",
+     "approximate": false,
+     "method": "weekly",
+     "13": 3.529,
+     "15": 51.829,
+     "19": 4.617,
+     "23": 0.163,
+     "25": 4.077,
+     "27": 6.316,
+     "29": 1.153,
+     "43": 15.14
+    },
+    {
+     "period": "2026-02",
+     "approximate": false,
+     "method": "weekly",
+     "13": 3.527,
+     "15": 51.708,
+     "19": 4.41,
+     "23": 0.18,
+     "25": 3.099,
+     "27": 5.237,
+     "29": 0.995,
+     "43": 17.565
+    },
+    {
+     "period": "2026-04",
+     "approximate": false,
+     "method": "monthly",
+     "13": 3.208,
+     "15": 30.236,
+     "19": 4.765,
+     "23": 0.302,
+     "25": 5.067,
+     "27": 12.309,
+     "29": 0.286,
+     "43": 17.122
+    },
+    {
+     "period": "2026-05",
+     "approximate": false,
+     "method": "monthly",
+     "13": 3.547,
+     "15": 30.279,
+     "19": 5.039,
+     "23": 0.426,
+     "25": 4.81,
+     "27": 12.011,
+     "29": 0.472,
+     "43": 16.304
+    }
+   ],
+   "group_names": {
+    "11": "Management",
+    "13": "Business and financial operations",
+    "15": "Computer and mathematical",
+    "17": "Architecture and engineering",
+    "19": "Life, physical and social science",
+    "21": "Community and social service",
+    "23": "Legal",
+    "25": "Educational instruction and library",
+    "27": "Arts, design, entertainment, sports and media",
+    "29": "Healthcare practitioners and technical",
+    "31": "Healthcare support",
+    "33": "Protective service",
+    "35": "Food preparation and serving",
+    "37": "Building and grounds cleaning and maintenance",
+    "39": "Personal care and service",
+    "41": "Sales and related",
+    "43": "Office and administrative support",
+    "45": "Farming, fishing and forestry",
+    "47": "Construction and extraction",
+    "49": "Installation, maintenance and repair",
+    "51": "Production",
+    "53": "Transportation and material moving"
+   },
+   "squeeze": {
+    "coding_agents": [
+     {
+      "period": "2024-01",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 147150
+     },
+     {
+      "period": "2024-02",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 66094
+     },
+     {
+      "period": "2024-03",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 93872
+     },
+     {
+      "period": "2024-04",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 68141
+     },
+     {
+      "period": "2024-05",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 169253
+     },
+     {
+      "period": "2024-06",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 163179
+     },
+     {
+      "period": "2024-07",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 167240
+     },
+     {
+      "period": "2024-08",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 159656
+     },
+     {
+      "period": "2024-09",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 156846
+     },
+     {
+      "period": "2024-10",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 163595
+     },
+     {
+      "period": "2024-11",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 159574
+     },
+     {
+      "period": "2024-12",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 133946
+     },
+     {
+      "period": "2025-01",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 141455
+     },
+     {
+      "period": "2025-02",
+      "value": 54.6,
+      "provider": 147648,
+      "independent": 122754
+     },
+     {
+      "period": "2025-03",
+      "value": 82.5,
+      "provider": 650866,
+      "independent": 137643
+     },
+     {
+      "period": "2025-04",
+      "value": 87.3,
+      "provider": 944720,
+      "independent": 138009
+     },
+     {
+      "period": "2025-05",
+      "value": 90.7,
+      "provider": 1656479,
+      "independent": 168980
+     },
+     {
+      "period": "2025-06",
+      "value": 95.6,
+      "provider": 4784246,
+      "independent": 217697
+     },
+     {
+      "period": "2025-07",
+      "value": 99.0,
+      "provider": 18032281,
+      "independent": 179217
+     },
+     {
+      "period": "2025-08",
+      "value": 98.7,
+      "provider": 23027521,
+      "independent": 314100
+     },
+     {
+      "period": "2025-09",
+      "value": 98.9,
+      "provider": 26274012,
+      "independent": 301576
+     },
+     {
+      "period": "2025-10",
+      "value": 97.1,
+      "provider": 26478224,
+      "independent": 789524
+     },
+     {
+      "period": "2025-11",
+      "value": 96.5,
+      "provider": 25096000,
+      "independent": 915095
+     },
+     {
+      "period": "2025-12",
+      "value": 95.9,
+      "provider": 25340237,
+      "independent": 1074020
+     },
+     {
+      "period": "2026-01",
+      "value": 93.3,
+      "provider": 32098751,
+      "independent": 2308793
+     },
+     {
+      "period": "2026-02",
+      "value": 92.0,
+      "provider": 39239696,
+      "independent": 3417046
+     },
+     {
+      "period": "2026-03",
+      "value": 91.0,
+      "provider": 62659111,
+      "independent": 6231442
+     },
+     {
+      "period": "2026-04",
+      "value": 87.1,
+      "provider": 84705055,
+      "independent": 12548307
+     },
+     {
+      "period": "2026-05",
+      "value": 95.5,
+      "provider": 277436332,
+      "independent": 13053299
+     },
+     {
+      "period": "2026-06",
+      "value": 87.4,
+      "provider": 96691567,
+      "independent": 13881578
+     },
+     {
+      "period": "2026-07",
+      "value": 87.6,
+      "provider": 115768438,
+      "independent": 16402529
+     },
+     {
+      "period": "2026-08",
+      "value": 87.9,
+      "provider": 164609630,
+      "independent": 22706316
+     },
+     {
+      "period": "2026-09",
+      "value": 88.8,
+      "provider": 172288522,
+      "independent": 21655440
+     },
+     {
+      "period": "2026-10",
+      "value": 87.2,
+      "provider": 170284572,
+      "independent": 25088322
+     },
+     {
+      "period": "2026-11",
+      "value": 88.6,
+      "provider": 185318035,
+      "independent": 23861432
+     }
+    ],
+    "agent_frameworks": [
+     {
+      "period": "2024-01",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 1006932
+     },
+     {
+      "period": "2024-02",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 1205692
+     },
+     {
+      "period": "2024-03",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 1606862
+     },
+     {
+      "period": "2024-04",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 2062318
+     },
+     {
+      "period": "2024-05",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 2894057
+     },
+     {
+      "period": "2024-06",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 3390427
+     },
+     {
+      "period": "2024-07",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 3006451
+     },
+     {
+      "period": "2024-08",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 3746178
+     },
+     {
+      "period": "2024-09",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 4064117
+     },
+     {
+      "period": "2024-10",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 4696261
+     },
+     {
+      "period": "2024-11",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 5127591
+     },
+     {
+      "period": "2024-12",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 5584949
+     },
+     {
+      "period": "2025-01",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 7173765
+     },
+     {
+      "period": "2025-02",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 8656204
+     },
+     {
+      "period": "2025-03",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 9084543
+     },
+     {
+      "period": "2025-04",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 9835272
+     },
+     {
+      "period": "2025-05",
+      "value": 0.0,
+      "provider": 0,
+      "independent": 12259545
+     },
+     {
+      "period": "2025-06",
+      "value": 0.3,
+      "provider": 45746,
+      "independent": 14995184
+     },
+     {
+      "period": "2025-07",
+      "value": 0.7,
+      "provider": 127708,
+      "independent": 17346638
+     },
+     {
+      "period": "2025-08",
+      "value": 1.1,
+      "provider": 221004,
+      "independent": 19270049
+     },
+     {
+      "period": "2025-09",
+      "value": 1.7,
+      "provider": 386096,
+      "independent": 22199071
+     },
+     {
+      "period": "2025-10",
+      "value": 5.0,
+      "provider": 1497801,
+      "independent": 28739667
+     },
+     {
+      "period": "2025-11",
+      "value": 6.3,
+      "provider": 2163834,
+      "independent": 32280536
+     },
+     {
+      "period": "2025-12",
+      "value": 11.0,
+      "provider": 4205702,
+      "independent": 34082820
+     },
+     {
+      "period": "2026-01",
+      "value": 14.3,
+      "provider": 7113348,
+      "independent": 42478066
+     },
+     {
+      "period": "2026-02",
+      "value": 16.5,
+      "provider": 9957158,
+      "independent": 50451629
+     },
+     {
+      "period": "2026-03",
+      "value": 19.1,
+      "provider": 16682222,
+      "independent": 70565547
+     },
+     {
+      "period": "2026-04",
+      "value": 21.5,
+      "provider": 21084655,
+      "independent": 77078783
+     },
+     {
+      "period": "2026-05",
+      "value": 25.1,
+      "provider": 29673402,
+      "independent": 88341629
+     },
+     {
+      "period": "2026-06",
+      "value": 25.2,
+      "provider": 34638905,
+      "independent": 102598697
+     },
+     {
+      "period": "2026-07",
+      "value": 26.3,
+      "provider": 43367358,
+      "independent": 121585060
+     },
+     {
+      "period": "2026-08",
+      "value": 27.6,
+      "provider": 53413968,
+      "independent": 139971954
+     },
+     {
+      "period": "2026-09",
+      "value": 27.5,
+      "provider": 66850262,
+      "independent": 176192484
+     },
+     {
+      "period": "2026-10",
+      "value": 25.4,
+      "provider": 75935075,
+      "independent": 223029743
+     },
+     {
+      "period": "2026-11",
+      "value": 26.2,
+      "provider": 93855279,
+      "independent": 264576004
+     }
+    ]
+   },
+   "test_type": "screening (open data)",
+   "data_status": "live",
+   "data_note": "Screening on open data. Usage growth comes from Anthropic's Economic Index, so it shows Claude usage only, and is compared only within one publication method. The decisive test needs the providers' own telemetry, which is closed.",
    "sources": [
     {
-     "key": "openrouter_rankings",
-     "name": "OpenRouter Data API, rankings-daily",
-     "license": "CC BY 4.0",
-     "access": "free account and API key",
+     "key": "provider_events",
+     "name": "Launch log of first-party products by model providers (hand-coded from provider announcements and press)",
+     "license": "MIT (the log); each row links its public source",
+     "access": "open (in this repository)",
      "retrieved": null,
-     "attribution": "Source: OpenRouter (openrouter.ai/rankings), as of {as_of}. Licensed under CC BY 4.0."
+     "attribution": null
+    },
+    {
+     "key": "aei",
+     "name": "Anthropic Economic Index (task shares of Claude usage, claude.ai and first-party API)",
+     "license": "MIT",
+     "access": "open",
+     "retrieved": "2026-12-08T12:53:16+00:00",
+     "attribution": "Source: Anthropic Economic Index (huggingface.co/datasets/Anthropic/EconomicIndex), retrieved {date}."
+    },
+    {
+     "key": "npm_downloads",
+     "name": "npm registry download counts for coding agents and agent frameworks",
+     "license": "npm public API, no stated license",
+     "access": "open",
+     "retrieved": "2026-12-08T12:52:42+00:00",
+     "attribution": "Source: npm registry download counts (api.npmjs.org), retrieved {date}."
     }
    ],
    "id": "P3",
    "name": "Epistemic thickening",
-   "indicator": "Share of provider application launches in the categories with the fastest observed usage growth",
+   "indicator": "Share of provider application launches in the occupational categories with the fastest observed usage growth",
    "judgment": "not yet registered",
    "threshold_draft": 0.6,
    "window": "2025-01-01/2028-12-31",
-   "latest": null
+   "latest": {
+    "period": "2026Q3",
+    "value": 45.8
+   },
+   "claim": "Providers that can see what users do on their platforms learn where demand is growing, and use that knowledge to launch their own applications there.",
+   "test": "Do providers' own launches land in the occupational areas where AI use grew fastest just before the launch? Predicted: at least 60 percent of launches fall in the top third by growth.",
+   "chart_label": "Cumulative share of launches that fell in the fastest-growing third, percent.",
+   "verdict": {
+    "label": "Not supported",
+    "observed": 0.458,
+    "threshold": 0.6,
+    "reason": "11 of 24 launches (46%) fell in the fastest-growing third, against 60% required and 34% expected by chance.",
+    "provisional": true
+   }
   },
   "P4": {
-   "series": [],
+   "series": [
+    {
+     "period": "2024H1",
+     "value": 3.58
+    },
+    {
+     "period": "2024H2",
+     "value": 2.0
+    },
+    {
+     "period": "2025H1",
+     "value": 6.33
+    },
+    {
+     "period": "2025H2",
+     "value": 5.35
+    },
+    {
+     "period": "2026H1",
+     "value": 4.03
+    },
+    {
+     "period": "2026H2",
+     "value": 4.14
+    }
+   ],
+   "unit": "% of awards",
+   "proxies": [
+    {
+     "period": "2024H1",
+     "awards": 447,
+     "lockin_direct_awards": 16,
+     "lockin_share_pct": 3.58,
+     "single_bid_share_pct": 29.2,
+     "median_bids": 2,
+     "incumbent_rewin_pct": 25.3,
+     "n_repeat_pairs": 83
+    },
+    {
+     "period": "2024H2",
+     "awards": 551,
+     "lockin_direct_awards": 11,
+     "lockin_share_pct": 2.0,
+     "single_bid_share_pct": 24.8,
+     "median_bids": 2,
+     "incumbent_rewin_pct": 27.4,
+     "n_repeat_pairs": 175
+    },
+    {
+     "period": "2025H1",
+     "awards": 616,
+     "lockin_direct_awards": 39,
+     "lockin_share_pct": 6.33,
+     "single_bid_share_pct": 26.7,
+     "median_bids": 2,
+     "incumbent_rewin_pct": 32.4,
+     "n_repeat_pairs": 250
+    },
+    {
+     "period": "2025H2",
+     "awards": 523,
+     "lockin_direct_awards": 28,
+     "lockin_share_pct": 5.35,
+     "single_bid_share_pct": 18.5,
+     "median_bids": 1.0,
+     "incumbent_rewin_pct": 30.3,
+     "n_repeat_pairs": 264
+    },
+    {
+     "period": "2026H1",
+     "awards": 621,
+     "lockin_direct_awards": 25,
+     "lockin_share_pct": 4.03,
+     "single_bid_share_pct": 25.9,
+     "median_bids": 2.0,
+     "incumbent_rewin_pct": 17.6,
+     "n_repeat_pairs": 301
+    },
+    {
+     "period": "2026H2",
+     "awards": 507,
+     "lockin_direct_awards": 21,
+     "lockin_share_pct": 4.14,
+     "single_bid_share_pct": 23.5,
+     "median_bids": 2,
+     "incumbent_rewin_pct": 19.3,
+     "n_repeat_pairs": 243
+    }
+   ],
+   "proxy_labels": {
+    "lockin_share_pct": "Direct awards justified by technical reasons or exclusive rights, % of IT and software awards",
+    "single_bid_share_pct": "Lots with a single bid, %",
+    "median_bids": "Median number of bids per lot",
+    "incumbent_rewin_pct": "Awards won again by the previous winner (same buyer and CPV group), %"
+   },
+   "public_it_ads": [
+    {
+     "period": "2023-01",
+     "value": 663
+    },
+    {
+     "period": "2023-02",
+     "value": 758
+    },
+    {
+     "period": "2023-03",
+     "value": 805
+    },
+    {
+     "period": "2023-04",
+     "value": 604
+    },
+    {
+     "period": "2023-05",
+     "value": 980
+    },
+    {
+     "period": "2023-06",
+     "value": 602
+    },
+    {
+     "period": "2023-07",
+     "value": 351
+    },
+    {
+     "period": "2023-08",
+     "value": 448
+    },
+    {
+     "period": "2023-09",
+     "value": 588
+    },
+    {
+     "period": "2023-10",
+     "value": 613
+    },
+    {
+     "period": "2023-11",
+     "value": 633
+    },
+    {
+     "period": "2023-12",
+     "value": 728
+    },
+    {
+     "period": "2024-01",
+     "value": 540
+    },
+    {
+     "period": "2024-02",
+     "value": 669
+    },
+    {
+     "period": "2024-03",
+     "value": 613
+    },
+    {
+     "period": "2024-04",
+     "value": 673
+    },
+    {
+     "period": "2024-05",
+     "value": 479
+    },
+    {
+     "period": "2024-06",
+     "value": 332
+    },
+    {
+     "period": "2024-07",
+     "value": 300
+    },
+    {
+     "period": "2024-08",
+     "value": 330
+    },
+    {
+     "period": "2024-09",
+     "value": 518
+    },
+    {
+     "period": "2024-10",
+     "value": 620
+    },
+    {
+     "period": "2024-11",
+     "value": 469
+    },
+    {
+     "period": "2024-12",
+     "value": 725
+    },
+    {
+     "period": "2025-01",
+     "value": 526
+    },
+    {
+     "period": "2025-02",
+     "value": 614
+    },
+    {
+     "period": "2025-03",
+     "value": 723
+    },
+    {
+     "period": "2025-04",
+     "value": 860
+    },
+    {
+     "period": "2025-05",
+     "value": 554
+    },
+    {
+     "period": "2025-06",
+     "value": 439
+    },
+    {
+     "period": "2025-07",
+     "value": 549
+    },
+    {
+     "period": "2025-08",
+     "value": 391
+    },
+    {
+     "period": "2025-09",
+     "value": 623
+    },
+    {
+     "period": "2025-10",
+     "value": 661
+    },
+    {
+     "period": "2025-11",
+     "value": 595
+    },
+    {
+     "period": "2025-12",
+     "value": 940
+    },
+    {
+     "period": "2026-01",
+     "value": 480
+    },
+    {
+     "period": "2026-02",
+     "value": 646
+    },
+    {
+     "period": "2026-03",
+     "value": 579
+    },
+    {
+     "period": "2026-04",
+     "value": 666
+    },
+    {
+     "period": "2026-05",
+     "value": 459
+    },
+    {
+     "period": "2026-06",
+     "value": 345
+    },
+    {
+     "period": "2026-07",
+     "value": 459
+    },
+    {
+     "period": "2026-08",
+     "value": 476
+    },
+    {
+     "period": "2026-09",
+     "value": 486
+    },
+    {
+     "period": "2026-10",
+     "value": 474
+    },
+    {
+     "period": "2026-11",
+     "value": 347
+    },
+    {
+     "period": "2026-12",
+     "value": 0
+    }
+   ],
+   "divergence": {
+    "n_buyers": 201,
+    "split": "median IT job ads per award, 2023 to 2024",
+    "high_competence": {
+     "n": 99,
+     "lockin_pct": 4.0,
+     "single_bid_pct": 30.6,
+     "incumbent_rewin_pct": 17.9
+    },
+    "low_competence": {
+     "n": 102,
+     "lockin_pct": 4.6,
+     "single_bid_pct": 28.9,
+     "incumbent_rewin_pct": 18.4
+    }
+   },
+   "test_type": "screening (open data)",
    "context": {
     "ted_notices_it_software_sweden": [
      {
@@ -1029,8 +2570,25 @@
      ]
     }
    },
-   "data_status": "awaiting call-off data from central purchasing bodies (requested)",
+   "data_status": "live",
+   "data_note": "Screening on open data. The decisive test needs call-off data from central purchasing bodies (requested).",
    "sources": [
+    {
+     "key": "ted",
+     "name": "Tenders Electronic Daily (TED) search API v3",
+     "license": "EU open data (Commission Decision 2011/833/EU)",
+     "access": "open, no key",
+     "retrieved": "2026-12-08T11:57:33+00:00",
+     "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
+    },
+    {
+     "key": "jobtech_public_it",
+     "name": "JobTech Dev historical job ads, Data/IT ads from public employers by organization number",
+     "license": "open data (Arbetsförmedlingen)",
+     "access": "open, no key",
+     "retrieved": "2026-12-08T12:07:17+00:00",
+     "attribution": "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
+    },
     {
      "key": "framework_calloffs",
      "name": "Call-offs from national framework agreements (Kammarkollegiet, Adda)",
@@ -1038,22 +2596,6 @@
      "access": "on request (records request to Kammarkollegiet, data agreement with Adda)",
      "retrieved": null,
      "attribution": null
-    },
-    {
-     "key": "ted",
-     "name": "Tenders Electronic Daily (TED) search API v3",
-     "license": "EU open data (Commission Decision 2011/833/EU)",
-     "access": "open, no key",
-     "retrieved": "2026-12-08T10:15:05+00:00",
-     "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
-    },
-    {
-     "key": "jobtech_historical",
-     "name": "JobTech Dev historical job ads (Arbetsförmedlingen)",
-     "license": "open data (Arbetsförmedlingen)",
-     "access": "open, no key",
-     "retrieved": "2026-12-08T10:16:18+00:00",
-     "attribution": "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
     }
    ],
    "id": "P4",
@@ -1062,12 +2604,606 @@
    "judgment": "not yet registered",
    "threshold_draft": 0.15,
    "window": "2025-01-01/2029-12-31",
-   "latest": null
+   "latest": {
+    "period": "2026H2",
+    "value": 4.14
+   },
+   "claim": "Dependence on a provider becomes durable when integrations, contracts and the loss of in-house competence make it costly to switch. Organizations that keep their own competence stay mobile.",
+   "test": "Do Swedish public buyers with little in-house IT hiring lock in their IT suppliers more often than buyers with more? Predicted: at least 15 percentage points more direct awards on lock-in grounds.",
+   "chart_label": "Direct awards on lock-in grounds, percent of Swedish IT and software awards, by half-year.",
+   "verdict": {
+    "label": "Not supported",
+    "observed": 0.6,
+    "threshold": 15.0,
+    "reason": "Lock-in direct awards: 4.6% for buyers with less in-house IT hiring, 4.0% for buyers with more, a difference of 0.6 points against 15 required.",
+    "provisional": true
+   }
   },
   "P5": {
-   "series": [],
-   "data_status": "awaiting call-off data from central purchasing bodies (requested)",
+   "series": [
+    {
+     "period": "2024H1",
+     "value": 26.3
+    },
+    {
+     "period": "2024H2",
+     "value": 39.3
+    },
+    {
+     "period": "2025H1",
+     "value": 43.5
+    },
+    {
+     "period": "2025H2",
+     "value": 32.0
+    },
+    {
+     "period": "2026H1",
+     "value": 28.8
+    },
+    {
+     "period": "2026H2",
+     "value": 32.6
+    }
+   ],
+   "unit": "% of modifications",
+   "proxies": [
+    {
+     "period": "2024H1",
+     "modifications": 891,
+     "add_wss": 234,
+     "add_wss_share_pct": 26.3,
+     "sweden_modifications": 3,
+     "sweden_add_wss": 2
+    },
+    {
+     "period": "2024H2",
+     "modifications": 1042,
+     "add_wss": 410,
+     "add_wss_share_pct": 39.3,
+     "sweden_modifications": 5,
+     "sweden_add_wss": 3
+    },
+    {
+     "period": "2025H1",
+     "modifications": 1185,
+     "add_wss": 516,
+     "add_wss_share_pct": 43.5,
+     "sweden_modifications": 2,
+     "sweden_add_wss": 1
+    },
+    {
+     "period": "2025H2",
+     "modifications": 1239,
+     "add_wss": 397,
+     "add_wss_share_pct": 32.0,
+     "sweden_modifications": 1,
+     "sweden_add_wss": 1
+    },
+    {
+     "period": "2026H1",
+     "modifications": 1619,
+     "add_wss": 467,
+     "add_wss_share_pct": 28.8,
+     "sweden_modifications": 3,
+     "sweden_add_wss": 1
+    },
+    {
+     "period": "2026H2",
+     "modifications": 1475,
+     "add_wss": 481,
+     "add_wss_share_pct": 32.6,
+     "sweden_modifications": 3,
+     "sweden_add_wss": 0
+    }
+   ],
+   "proxy_labels": {
+    "modifications": "Contract modification notices, IT and software, EU",
+    "add_wss_share_pct": "Modifications for additional works, services or supplies from the original contractor, %",
+    "sweden_modifications": "Of which Swedish buyers"
+   },
+   "renewal_prices": {
+    "incumbent": {
+     "n": 16,
+     "median_real_ratio": 1.06
+    },
+    "new_supplier": {
+     "n": 128,
+     "median_real_ratio": 0.916
+    },
+    "incumbent_high_competence": {
+     "n": 5,
+     "median_real_ratio": 1.008
+    },
+    "incumbent_low_competence": {
+     "n": 8,
+     "median_real_ratio": 1.121
+    }
+   },
+   "renewal_sensitivity": [
+    {
+     "same_round_days": 90,
+     "min_gap_days": 180,
+     "incumbent": {
+      "n": 19,
+      "median_real_ratio": 1.079
+     },
+     "new_supplier": {
+      "n": 207,
+      "median_real_ratio": 0.909
+     }
+    },
+    {
+     "same_round_days": 120,
+     "min_gap_days": 270,
+     "incumbent": {
+      "n": 16,
+      "median_real_ratio": 1.06
+     },
+     "new_supplier": {
+      "n": 128,
+      "median_real_ratio": 0.916
+     }
+    },
+    {
+     "same_round_days": 180,
+     "min_gap_days": 365,
+     "incumbent": {
+      "n": 6,
+      "median_real_ratio": 1.113
+     },
+     "new_supplier": {
+      "n": 87,
+      "median_real_ratio": 0.784
+     }
+    }
+   ],
+   "renewal_min_n": 20,
+   "sppi": [
+    {
+     "period": "2006-Q1",
+     "SE": null,
+     "EU27_2020": 94.9
+    },
+    {
+     "period": "2006-Q2",
+     "SE": null,
+     "EU27_2020": 94.8
+    },
+    {
+     "period": "2006-Q3",
+     "SE": null,
+     "EU27_2020": 94.3
+    },
+    {
+     "period": "2006-Q4",
+     "SE": null,
+     "EU27_2020": 94.5
+    },
+    {
+     "period": "2007-Q1",
+     "SE": null,
+     "EU27_2020": 94.7
+    },
+    {
+     "period": "2007-Q2",
+     "SE": null,
+     "EU27_2020": 95.1
+    },
+    {
+     "period": "2007-Q3",
+     "SE": null,
+     "EU27_2020": 94.9
+    },
+    {
+     "period": "2007-Q4",
+     "SE": null,
+     "EU27_2020": 94.6
+    },
+    {
+     "period": "2008-Q1",
+     "SE": null,
+     "EU27_2020": 94.2
+    },
+    {
+     "period": "2008-Q2",
+     "SE": null,
+     "EU27_2020": 93.8
+    },
+    {
+     "period": "2008-Q3",
+     "SE": null,
+     "EU27_2020": 93.1
+    },
+    {
+     "period": "2008-Q4",
+     "SE": null,
+     "EU27_2020": 93.5
+    },
+    {
+     "period": "2009-Q1",
+     "SE": null,
+     "EU27_2020": 92.4
+    },
+    {
+     "period": "2009-Q2",
+     "SE": null,
+     "EU27_2020": 93.0
+    },
+    {
+     "period": "2009-Q3",
+     "SE": null,
+     "EU27_2020": 91.8
+    },
+    {
+     "period": "2009-Q4",
+     "SE": null,
+     "EU27_2020": 92.0
+    },
+    {
+     "period": "2010-Q1",
+     "SE": 92.2,
+     "EU27_2020": 91.6
+    },
+    {
+     "period": "2010-Q2",
+     "SE": 92.0,
+     "EU27_2020": 91.8
+    },
+    {
+     "period": "2010-Q3",
+     "SE": 91.9,
+     "EU27_2020": 92.0
+    },
+    {
+     "period": "2010-Q4",
+     "SE": 92.3,
+     "EU27_2020": 92.2
+    },
+    {
+     "period": "2011-Q1",
+     "SE": 92.5,
+     "EU27_2020": 92.2
+    },
+    {
+     "period": "2011-Q2",
+     "SE": 92.4,
+     "EU27_2020": 92.1
+    },
+    {
+     "period": "2011-Q3",
+     "SE": 92.3,
+     "EU27_2020": 92.1
+    },
+    {
+     "period": "2011-Q4",
+     "SE": 92.5,
+     "EU27_2020": 92.3
+    },
+    {
+     "period": "2012-Q1",
+     "SE": 92.8,
+     "EU27_2020": 92.7
+    },
+    {
+     "period": "2012-Q2",
+     "SE": 92.9,
+     "EU27_2020": 92.9
+    },
+    {
+     "period": "2012-Q3",
+     "SE": 92.4,
+     "EU27_2020": 93.0
+    },
+    {
+     "period": "2012-Q4",
+     "SE": 92.6,
+     "EU27_2020": 93.2
+    },
+    {
+     "period": "2013-Q1",
+     "SE": 92.8,
+     "EU27_2020": 93.0
+    },
+    {
+     "period": "2013-Q2",
+     "SE": 94.1,
+     "EU27_2020": 93.1
+    },
+    {
+     "period": "2013-Q3",
+     "SE": 93.3,
+     "EU27_2020": 93.1
+    },
+    {
+     "period": "2013-Q4",
+     "SE": 93.6,
+     "EU27_2020": 93.2
+    },
+    {
+     "period": "2014-Q1",
+     "SE": 94.1,
+     "EU27_2020": 93.5
+    },
+    {
+     "period": "2014-Q2",
+     "SE": 94.0,
+     "EU27_2020": 93.6
+    },
+    {
+     "period": "2014-Q3",
+     "SE": 93.1,
+     "EU27_2020": 93.4
+    },
+    {
+     "period": "2014-Q4",
+     "SE": 93.5,
+     "EU27_2020": 93.4
+    },
+    {
+     "period": "2015-Q1",
+     "SE": 95.6,
+     "EU27_2020": 93.7
+    },
+    {
+     "period": "2015-Q2",
+     "SE": 95.3,
+     "EU27_2020": 94.0
+    },
+    {
+     "period": "2015-Q3",
+     "SE": 94.6,
+     "EU27_2020": 93.9
+    },
+    {
+     "period": "2015-Q4",
+     "SE": 95.5,
+     "EU27_2020": 94.1
+    },
+    {
+     "period": "2016-Q1",
+     "SE": 96.0,
+     "EU27_2020": 94.1
+    },
+    {
+     "period": "2016-Q2",
+     "SE": 95.9,
+     "EU27_2020": 94.3
+    },
+    {
+     "period": "2016-Q3",
+     "SE": 93.9,
+     "EU27_2020": 94.1
+    },
+    {
+     "period": "2016-Q4",
+     "SE": 97.0,
+     "EU27_2020": 94.3
+    },
+    {
+     "period": "2017-Q1",
+     "SE": 96.7,
+     "EU27_2020": 94.5
+    },
+    {
+     "period": "2017-Q2",
+     "SE": 97.2,
+     "EU27_2020": 94.8
+    },
+    {
+     "period": "2017-Q3",
+     "SE": 96.6,
+     "EU27_2020": 95.4
+    },
+    {
+     "period": "2017-Q4",
+     "SE": 96.9,
+     "EU27_2020": 95.6
+    },
+    {
+     "period": "2018-Q1",
+     "SE": 96.9,
+     "EU27_2020": 96.2
+    },
+    {
+     "period": "2018-Q2",
+     "SE": 97.2,
+     "EU27_2020": 96.4
+    },
+    {
+     "period": "2018-Q3",
+     "SE": 96.9,
+     "EU27_2020": 96.5
+    },
+    {
+     "period": "2018-Q4",
+     "SE": 97.5,
+     "EU27_2020": 96.7
+    },
+    {
+     "period": "2019-Q1",
+     "SE": 98.3,
+     "EU27_2020": 97.3
+    },
+    {
+     "period": "2019-Q2",
+     "SE": 99.2,
+     "EU27_2020": 97.6
+    },
+    {
+     "period": "2019-Q3",
+     "SE": 99.5,
+     "EU27_2020": 97.6
+    },
+    {
+     "period": "2019-Q4",
+     "SE": 99.2,
+     "EU27_2020": 97.9
+    },
+    {
+     "period": "2020-Q1",
+     "SE": 99.8,
+     "EU27_2020": 99.2
+    },
+    {
+     "period": "2020-Q2",
+     "SE": 98.7,
+     "EU27_2020": 99.0
+    },
+    {
+     "period": "2020-Q3",
+     "SE": 98.4,
+     "EU27_2020": 99.0
+    },
+    {
+     "period": "2020-Q4",
+     "SE": 98.1,
+     "EU27_2020": 99.4
+    },
+    {
+     "period": "2021-Q1",
+     "SE": 99.1,
+     "EU27_2020": 99.7
+    },
+    {
+     "period": "2021-Q2",
+     "SE": 98.9,
+     "EU27_2020": 99.9
+    },
+    {
+     "period": "2021-Q3",
+     "SE": 100.1,
+     "EU27_2020": 100.0
+    },
+    {
+     "period": "2021-Q4",
+     "SE": 101.9,
+     "EU27_2020": 100.5
+    },
+    {
+     "period": "2022-Q1",
+     "SE": 104.1,
+     "EU27_2020": 101.3
+    },
+    {
+     "period": "2022-Q2",
+     "SE": 105.6,
+     "EU27_2020": 102.0
+    },
+    {
+     "period": "2022-Q3",
+     "SE": 107.0,
+     "EU27_2020": 102.5
+    },
+    {
+     "period": "2022-Q4",
+     "SE": 108.5,
+     "EU27_2020": 102.9
+    },
+    {
+     "period": "2023-Q1",
+     "SE": 110.3,
+     "EU27_2020": 105.4
+    },
+    {
+     "period": "2023-Q2",
+     "SE": 109.9,
+     "EU27_2020": 106.1
+    },
+    {
+     "period": "2023-Q3",
+     "SE": 110.9,
+     "EU27_2020": 106.3
+    },
+    {
+     "period": "2023-Q4",
+     "SE": 111.4,
+     "EU27_2020": 106.8
+    },
+    {
+     "period": "2024-Q1",
+     "SE": 112.8,
+     "EU27_2020": 108.0
+    },
+    {
+     "period": "2024-Q2",
+     "SE": 113.2,
+     "EU27_2020": 110.2
+    },
+    {
+     "period": "2024-Q3",
+     "SE": 113.9,
+     "EU27_2020": 110.3
+    },
+    {
+     "period": "2024-Q4",
+     "SE": 115.1,
+     "EU27_2020": 110.6
+    },
+    {
+     "period": "2025-Q1",
+     "SE": 116.2,
+     "EU27_2020": 111.8
+    },
+    {
+     "period": "2025-Q2",
+     "SE": 115.4,
+     "EU27_2020": 112.2
+    },
+    {
+     "period": "2025-Q3",
+     "SE": 115.1,
+     "EU27_2020": 113.0
+    },
+    {
+     "period": "2025-Q4",
+     "SE": 115.8,
+     "EU27_2020": 113.4
+    },
+    {
+     "period": "2026-Q1",
+     "SE": 116.6,
+     "EU27_2020": 113.4
+    },
+    {
+     "period": "2026-Q2",
+     "SE": 117.5,
+     "EU27_2020": 114.4
+    },
+    {
+     "period": "2026-Q3",
+     "SE": 118.8,
+     "EU27_2020": null
+    }
+   ],
+   "test_type": "screening (open data)",
+   "data_status": "live",
+   "data_note": "Screening on open data. Modifications are EU-wide because Swedish buyers publish very few. Renewal prices compare successive Swedish awards deflated by the IT services producer price index; samples are small. The decisive test needs call-off prices from central purchasing bodies (requested).",
    "sources": [
+    {
+     "key": "ted_modifications",
+     "name": "Tenders Electronic Daily, contract modification notices for IT services and software (CPV 72, 48), EU",
+     "license": "EU open data (Commission Decision 2011/833/EU)",
+     "access": "open",
+     "retrieved": "2026-12-08T12:40:07+00:00",
+     "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
+    },
+    {
+     "key": "eurostat_sppi",
+     "name": "Eurostat, services producer price index (sts_sepp_q), NACE J62 computer programming and consultancy",
+     "license": "Eurostat reuse policy (CC BY 4.0)",
+     "access": "open",
+     "retrieved": "2026-12-08T12:40:10+00:00",
+     "attribution": "Source: Eurostat (sts_sepp_q), retrieved {date}."
+    },
+    {
+     "key": "ted",
+     "name": "Tenders Electronic Daily (TED) search API v3",
+     "license": "EU open data (Commission Decision 2011/833/EU)",
+     "access": "open, no key",
+     "retrieved": "2026-12-08T11:57:33+00:00",
+     "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
+    },
     {
      "key": "framework_calloffs",
      "name": "Call-offs from national framework agreements (Kammarkollegiet, Adda)",
@@ -1075,14 +3211,6 @@
      "access": "on request (records request to Kammarkollegiet, data agreement with Adda)",
      "retrieved": null,
      "attribution": null
-    },
-    {
-     "key": "ted",
-     "name": "Tenders Electronic Daily (TED) search API v3",
-     "license": "EU open data (Commission Decision 2011/833/EU)",
-     "access": "open, no key",
-     "retrieved": "2026-12-08T10:15:05+00:00",
-     "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     }
    ],
    "id": "P5",
@@ -1091,7 +3219,20 @@
    "judgment": "not yet registered",
    "threshold_draft": 0.1,
    "window": "2026-01-01/2029-12-31",
-   "latest": null
+   "latest": {
+    "period": "2026H2",
+    "value": 32.6
+   },
+   "claim": "Once switching becomes hard, bargaining power moves to the provider and shows up in worse renewal terms. Buyers who keep competence or alternatives are less affected.",
+   "test": "When the same supplier wins again, do buyers with little in-house IT competence pay more in real terms than buyers with more? Predicted: at least 10 percent more.",
+   "chart_label": "EU IT contract modifications for extra supplies from the original contractor, percent of modifications, by half-year.",
+   "verdict": {
+    "label": "Not yet testable",
+    "observed": 0.112,
+    "threshold": 0.1,
+    "reason": "When the same supplier wins again, buyers with less in-house IT hiring pay 11% more in real terms than buyers with more, in the predicted direction, but there are only 8 and 5 renewal pairs (at least 20 in each group needed).",
+    "provisional": true
+   }
   },
   "P6": {
    "series": [
@@ -1180,7 +3321,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T10:14:00+00:00",
+     "retrieved": "2026-12-08T08:50:31+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -1193,6 +3334,16 @@
    "latest": {
     "period": "2026Q3",
     "value": 19.88
+   },
+   "claim": "Service firms keep more of the value when they control resources that providers cannot easily copy or bypass, such as data rights, regulated authority and trusted relationships.",
+   "test": "Do firms anchored in proprietary data and regulated ratings hold their margins better than cognitive-work service firms? Same firm groups as P1, seen from the protected side. Predicted: at least 2 percentage points in their favor against 2023–24.",
+   "chart_label": "Median gross margin, anchored firms minus cognitive-work firms, percentage points by quarter.",
+   "verdict": {
+    "label": "Supported",
+    "observed": 6.0,
+    "threshold": 2.0,
+    "reason": "Gap +10.7 pp in 2023–24, +16.7 pp in the last four quarters: a change of +6.0 pp against a required +2.0 pp.",
+    "provisional": true
    }
   },
   "P7": {
@@ -1314,7 +3465,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T10:14:00+00:00",
+     "retrieved": "2026-12-08T08:50:31+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     },
     {
@@ -1337,6 +3488,16 @@
     "value": -28.89,
     "n_a": 8,
     "n_b": 7
+   },
+   "claim": "As AI models become commodities, value settles at the scarcest layer of the infrastructure: compute, energy and physical capacity.",
+   "test": "Do gross margins of chip and data-center firms rise relative to application-software firms? Predicted: the gap moves at least 10 percentage points in their favor against 2023–24.",
+   "chart_label": "Median gross margin, compute-layer firms minus application-software firms, percentage points by quarter.",
+   "verdict": {
+    "label": "Not supported",
+    "observed": 6.6,
+    "threshold": 10.0,
+    "reason": "Gap −36.9 pp in 2023–24, −30.4 pp in the last four quarters: a change of +6.6 pp against a required +10.0 pp, in the predicted direction but too small.",
+    "provisional": true
    }
   }
  },
@@ -1389,7 +3550,7 @@
     "name": "Eurostat, use of artificial intelligence in enterprises (isoc_eb_ai)",
     "license": "Eurostat reuse policy (CC BY 4.0)",
     "access": "open",
-    "retrieved": "2026-12-08T10:16:19+00:00",
+    "retrieved": "2026-12-08T08:24:10+00:00",
     "attribution": "Source: Eurostat (isoc_eb_ai), retrieved {date}."
    }
   }

@@ -268,6 +268,98 @@ def eurostat_series():
 
 
 # ------------------------------------------------------------ assemble
+
+# ------------------------------------------------------------ provisional verdicts
+CHART_LABELS = {
+    "P1": "Median gross margin, cognitive-work firms minus anchored firms, percentage points by quarter.",
+    "P2": "Weekly token volume on OpenRouter, trillions of tokens.",
+    "P3": "Cumulative share of launches that fell in the fastest-growing third, percent.",
+    "P4": "Direct awards on lock-in grounds, percent of Swedish IT and software awards, by half-year.",
+    "P5": "EU IT contract modifications for extra supplies from the original contractor, percent of modifications, by half-year.",
+    "P6": "Median gross margin, anchored firms minus cognitive-work firms, percentage points by quarter.",
+    "P7": "Median gross margin, compute-layer firms minus application-software firms, percentage points by quarter."}
+
+SUPPORTED, NOT_SUPPORTED, NOT_TESTABLE = "Supported", "Not supported", "Not yet testable"
+
+
+def _mean(xs):
+    return sum(xs) / len(xs) if xs else None
+
+
+def _gap_change(series, baseline=("2023Q1", "2024Q4"), last=4):
+    base = [r["value"] for r in series if baseline[0] <= r["period"] <= baseline[1]]
+    recent = [r["value"] for r in series[-last:]]
+    if len(base) < 4 or len(recent) < last:
+        return None, None, None
+    b, r = _mean(base), _mean(recent)
+    return round(b, 1), round(r, 1), round(r - b, 1)
+
+
+def verdict(pid, v, P):
+    """Screening verdict against the draft minimum effect. Provisional until the protocol is registered."""
+    me = P[pid].get("minimum_effect")
+    if pid in ("P1", "P6", "P7"):
+        b, r, d = _gap_change(v["series"])
+        if d is None:
+            return {"label": NOT_TESTABLE, "reason": "Too few quarters to compare with the 2023–24 baseline."}
+        ok = d <= me if me < 0 else d >= me
+        sign = lambda x: f"{x:+.1f}".replace("-", "−")
+        return {"label": SUPPORTED if ok else NOT_SUPPORTED, "observed": d, "threshold": me,
+                "reason": (f"Gap {sign(b)} pp in 2023–24, {sign(r)} pp in the last four quarters: a change of {sign(d)} pp "
+                           f"against a required {sign(me)} pp"
+                           + ("." if ok else (", in the predicted direction but too small." if d * me > 0
+                                              else ", against the predicted direction."))) }
+    if pid == "P2":
+        vol = v["series"]
+        base = [x["value"] for x in vol if x["period"] < "2025-W27"]
+        fold = _mean([x["value"] for x in vol[-4:]]) / _mean(base) if base and len(vol) >= 4 else None
+        prices = v.get("series2") or []
+        if len(prices) < 2 or prices[0]["period"][:7] == prices[-1]["period"][:7]:
+            return {"label": NOT_TESTABLE, "observed": round(fold, 1) if fold else None,
+                    "reason": (f"Token volume is {fold:.0f} times its early-2025 level, but the archive of model prices "
+                               "began in December 2026, so the fall in prices cannot be checked yet.") if fold else
+                              "Volumes or prices are missing."}
+        p0, p1 = prices[0]["value"], prices[-1]["value"]
+        spend = fold * p1 / p0
+        ok = spend >= me and p1 < p0
+        return {"label": SUPPORTED if ok else NOT_SUPPORTED, "observed": round(spend, 2), "threshold": me,
+                "reason": f"Spending index {spend:.2f} times baseline; prices {'fell' if p1 < p0 else 'did not fall'}."}
+    if pid == "P3":
+        a = (v.get("targeting") or {}).get("claude_ai", {}).get("all")
+        if not a or a["n"] < P[pid].get("minimum_events", 12):
+            return {"label": NOT_TESTABLE, "reason": "Fewer launches than the minimum of 12."}
+        ok = a["share"] >= me
+        return {"label": SUPPORTED if ok else NOT_SUPPORTED, "observed": a["share"], "threshold": me,
+                "reason": (f"{a['targeted']} of {a['n']} launches ({100 * a['share']:.0f}%) fell in the fastest-growing third, "
+                           f"against {100 * me:.0f}% required and {100 * a['chance']:.0f}% expected by chance.")}
+    if pid == "P4":
+        dv = v.get("divergence") or {}
+        if "low_competence" not in dv:
+            return {"label": NOT_TESTABLE, "reason": "Divergence test not yet available."}
+        d = dv["low_competence"]["lockin_pct"] - dv["high_competence"]["lockin_pct"]
+        ok = d >= 100 * me
+        return {"label": SUPPORTED if ok else NOT_SUPPORTED, "observed": round(d, 1), "threshold": 100 * me,
+                "reason": (f"Lock-in direct awards: {dv['low_competence']['lockin_pct']}% for buyers with less in-house IT "
+                           f"hiring, {dv['high_competence']['lockin_pct']}% for buyers with more, a difference of "
+                           f"{d:.1f} points against {100 * me:.0f} required.")}
+    if pid == "P5":
+        rp = v.get("renewal_prices") or {}
+        lo, hi = rp.get("incumbent_low_competence"), rp.get("incumbent_high_competence")
+        min_n = v.get("renewal_min_n", 20)
+        if not lo or not hi or not lo["median_real_ratio"] or not hi["median_real_ratio"]:
+            return {"label": NOT_TESTABLE, "reason": "No renewal pairs yet."}
+        d = lo["median_real_ratio"] / hi["median_real_ratio"] - 1
+        if min(lo["n"], hi["n"]) < min_n:
+            return {"label": NOT_TESTABLE, "observed": round(d, 3), "threshold": me,
+                    "reason": (f"When the same supplier wins again, buyers with less in-house IT hiring pay {100 * d:.0f}% more in "
+                               f"real terms than buyers with more, in the predicted direction, but there are only {lo['n']} and "
+                               f"{hi['n']} renewal pairs (at least {min_n} in each group needed).")}
+        ok = d >= me
+        return {"label": SUPPORTED if ok else NOT_SUPPORTED, "observed": round(d, 3), "threshold": me,
+                "reason": f"Real renewal price difference {100 * d:+.0f}% against {100 * me:.0f}% required."}
+    return {"label": NOT_TESTABLE, "reason": ""}
+
+
 def build():
     margins, detail, edgar_ret = firm_margins()
     P = PREREG["propositions"]
@@ -289,8 +381,32 @@ def build():
                    "sources": [_source_note("openrouter_models", prices[-1]["period"] if prices else None),
                                _source_note("openrouter_rankings", vmeta and vmeta.get("as_of"))]}
 
-    props["P3"] = {"series": [], "data_status": "awaiting provider event log and OpenRouter key",
-                   "sources": [_source_note("openrouter_rankings")]}
+    # P3: open-data screening proxies (the decisive test needs provider telemetry, which is closed)
+    from . import p3 as P3
+    asnap, nsnap = _latest("aei"), _latest("npm_downloads")
+    events = P3.load_events(ROOT / "config" / "provider_events.csv")
+    shares = P3.soc_shares(asnap["data"]) if asnap else []
+    tgt = {src: P3.targeting(events, shares, src) for src in ("claude_ai", "1p_api")} if shares else {}
+    npm_groups = P["P3"].get("npm_groups") or {}
+    squeeze = P3.provider_share(nsnap["data"], npm_groups) if nsnap else {}
+    props["P3"] = {
+        "series": P3.running_share(tgt.get("claude_ai", [])),
+        "unit": "% of launches",
+        "targeting": {src: {"all": P3.summarise(r), "first_entry": P3.summarise(r, True),
+                            "launches": [x for x in r if x.get("testable")]} for src, r in tgt.items()},
+        "events_total": len(events),
+        "events_categorised": sum(1 for e in events if e.get("soc_major")),
+        "usage_groups": P3.group_series(shares, "claude_ai"),
+        "usage_groups_api": P3.group_series(shares, "1p_api"),
+        "group_names": P3.SOC_MAJOR,
+        "squeeze": squeeze,
+        "test_type": "screening (open data)",
+        "data_status": "live" if tgt else "awaiting data",
+        "data_note": ("Screening on open data. Usage growth comes from Anthropic's Economic Index, so it shows Claude usage "
+                      "only, and is compared only within one publication method. The decisive test needs the providers' "
+                      "own telemetry, which is closed."),
+        "sources": [_source_note("provider_events", None), _source_note("aei", asnap and asnap["retrieved"]),
+                    _source_note("npm_downloads", nsnap and nsnap["retrieved"])]}
 
     ted, ted_ret = ted_counts()
     jt, jt_ret = jobtech_series()
@@ -318,8 +434,39 @@ def build():
         "data_note": "Screening on open data. The decisive test needs call-off data from central purchasing bodies (requested).",
         "sources": [_source_note("ted", ted_ret), _source_note("jobtech_public_it", jsnap and jsnap["retrieved"]),
                     _source_note("framework_calloffs")]}
-    props["P5"] = {"series": [], "data_status": "awaiting call-off data from central purchasing bodies (requested)",
-                   "sources": [_source_note("framework_calloffs"), _source_note("ted", ted_ret)]}
+    # P5: open-data screening proxies (decisive test needs call-off prices from central purchasing bodies)
+    from . import p5 as P5
+    msnap = _latest("ted_modifications")
+    mods = P5.modifications(msnap["data"]) if msnap else []
+    ssnap = _latest("eurostat_sppi")
+    idx_se = P5.sppi(ssnap, "SE") if ssnap else {}
+    idx_eu = P5.sppi(ssnap, "EU27_2020") if ssnap else {}
+    renew, sens = {}, []
+    if tsnap and idx_se:
+        renew = P5.renewal_prices(tsnap["data"], idx_se, comp or None)
+        for a, b in [(90, 180), (120, 270), (180, 365)]:
+            r = P5.renewal_prices(tsnap["data"], idx_se, None, a, b)
+            sens.append({"same_round_days": a, "min_gap_days": b, **r})
+    props["P5"] = {
+        "series": [{"period": r["period"], "value": r["add_wss_share_pct"]} for r in mods if r["add_wss_share_pct"] is not None],
+        "unit": "% of modifications",
+        "proxies": mods,
+        "proxy_labels": {
+            "modifications": "Contract modification notices, IT and software, EU",
+            "add_wss_share_pct": "Modifications for additional works, services or supplies from the original contractor, %",
+            "sweden_modifications": "Of which Swedish buyers"},
+        "renewal_prices": renew,
+        "renewal_sensitivity": sens,
+        "renewal_min_n": 20,
+        "sppi": [{"period": q, "SE": idx_se.get(q), "EU27_2020": idx_eu.get(q)} for q in sorted(set(idx_se) | set(idx_eu))],
+        "test_type": "screening (open data)",
+        "data_status": "live" if mods else "awaiting data",
+        "data_note": ("Screening on open data. Modifications are EU-wide because Swedish buyers publish very few. "
+                      "Renewal prices compare successive Swedish awards deflated by the IT services producer price index; "
+                      "samples are small. The decisive test needs call-off prices from central purchasing bodies (requested)."),
+        "sources": [_source_note("ted_modifications", msnap and msnap["retrieved"]),
+                    _source_note("eurostat_sppi", ssnap and ssnap["retrieved"]),
+                    _source_note("ted", ted_ret), _source_note("framework_calloffs")]}
 
     p6 = [{"period": r["period"], "value": -r["value"]} for r in p1]
     props["P6"] = {"series": p6, "unit": "pp", "data_status": "live" if p6 else "awaiting data",
@@ -334,6 +481,9 @@ def build():
         v.update({"id": k, "name": P[k]["name"], "indicator": P[k]["indicator"], "judgment": judgment,
                   "threshold_draft": P[k].get("minimum_effect"), "window": P[k].get("window")})
         v["latest"] = v["series"][-1] if v["series"] else None
+        v["claim"], v["test"] = P[k].get("claim"), P[k].get("test")
+        v["chart_label"] = CHART_LABELS.get(k)
+        v["verdict"] = {**verdict(k, v, P), "provisional": not reg}
 
     status = {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
               "registered": reg, "registration_doi": PREREG.get("registration_doi"),

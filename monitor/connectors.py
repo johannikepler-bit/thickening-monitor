@@ -296,3 +296,142 @@ def jobtech_public_it(start_year: int = 2023):
         out.append({"month": a.isoformat()[:7], "ads_by_org": counts, "total_ads": j["total"]["value"]})
         y, m = (y + 1, 1) if m == 12 else (y, m + 1)
     return _write("jobtech_public_it", out)
+
+
+TED_MOD_FIELDS = ["publication-number", "publication-date", "buyer-country", "notice-type", "classification-cpv",
+                  "BT-200-Contract", "modification-previous-notice-identifier", "total-value", "result-value-notice"]
+
+
+def ted_modifications(since: str = "20240101"):
+    """EU-wide contract modification notices for IT services and software (eForms, from 2024)."""
+    url = "https://api.ted.europa.eu/v3/notices/search"
+    body = {"query": f"notice-type=can-modif AND classification-cpv IN (72000000 48000000) AND publication-date>={since}",
+            "fields": TED_MOD_FIELDS, "limit": 250, "paginationMode": "ITERATION", "scope": "ALL"}
+    notices, token = [], None
+    for _ in range(400):
+        if token:
+            body["iterationNextToken"] = token
+        r = requests.post(url, json=body, timeout=120, headers={"User-Agent": UA})
+        r.raise_for_status()
+        j = r.json()
+        for n in j.get("notices", []):
+            n.pop("links", None)
+            notices.append(n)
+        token = j.get("iterationNextToken")
+        if not token or not j.get("notices") or len(notices) >= j.get("totalNoticeCount", 10**9):
+            break
+    return _write("ted_modifications", notices, meta={"query": body["query"], "n": len(notices)})
+
+
+def eurostat_sppi():
+    """Services producer price index for computer programming and consultancy (NACE J62), quarterly."""
+    j = _get("https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_sepp_q",
+             params={"format": "JSON", "lang": "EN", "nace_r2": "J62", "geo": ["SE", "EU27_2020"],
+                     "unit": "I21", "indic_bt": "PRC_PRR", "s_adj": "NSA"}).json()
+    return _write("eurostat_sppi", j, meta={"dataset": "sts_sepp_q", "nace_r2": "J62"})
+
+
+# ---------------------------------------------------------------- Anthropic Economic Index (P3)
+AEI_BASE = "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+AEI_ONET = "release_2025_09_15/data/intermediate/onet_task_statements.csv"
+# Early releases publish task shares without dates in the file; periods from the release reports (approximate).
+AEI_EARLY = {"release_2025_03_27/task_pct_v1.csv": ("2024-12-01", "2025-02-01"),
+             "release_2025_03_27/task_pct_v2.csv": ("2025-02-24", "2025-03-08")}
+
+
+def _aei_rows(path):
+    """Stream one AEI file and yield (date_start, date_end, task_text_or_id, kind, pct) for global task shares."""
+    r = requests.get(f"{AEI_BASE}/resolve/main/{path}", headers={"User-Agent": UA}, stream=True, timeout=300)
+    r.raise_for_status()
+    lines = (l.decode("utf-8") for l in r.iter_lines() if l)
+    for row in csv.DictReader(lines):
+        if "facet" in row:   # 2025-09 to 2026-03 schema
+            if row["geo_id"] == "GLOBAL" and row["facet"] == "onet_task" and row["variable"] == "onet_task_pct":
+                yield row["date_start"], row["date_end"], row["cluster_name"].lower(), "text", float(row["value"])
+        elif "category_name" in row:   # 2026-06 schema
+            if row["geo_id"] == "GLOBAL" and row["category_name"] == "onet" and row["hierarchy_level"] == "0" \
+                    and row["metric_id"] == "pct":
+                yield row["date_start"], row["date_end"], row["node_external_id"], "id", float(row["value"])
+
+
+def aei_index():
+    """Task shares of Claude usage (claude.ai and first-party API) per published period, plus a task-to-SOC map.
+
+    Releases already parsed in the previous snapshot are reused, so each large file is read once."""
+    prev = {}
+    snaps = sorted((RAW / "aei").glob("*.json.gz")) if (RAW / "aei").exists() else []
+    if snaps:
+        with gzip.open(snaps[-1], "rt", encoding="utf-8") as f:
+            old = json.load(f)["data"]
+        prev = {p["file"]: p for p in old["periods"]}
+        task_major, id_text = old["task_major"], old["id_text"]
+    else:
+        task_major, id_text = {}, {}
+    if not task_major:
+        txt = _get(f"{AEI_BASE}/resolve/main/{AEI_ONET}").text
+        occ = {}
+        for row in csv.DictReader(io.StringIO(txt)):
+            t = row["Task"].strip().lower()
+            id_text[row["Task ID"]] = t
+            occ.setdefault(t, []).append(row["O*NET-SOC Code"][:2])
+        for t, groups in occ.items():   # split a task shared by several occupations evenly across them
+            w = {}
+            for g in groups:
+                w[g] = w.get(g, 0) + 1 / len(groups)
+            task_major[t] = {g: round(v, 4) for g, v in w.items()}
+    tree = _get(f"https://huggingface.co/api/datasets/Anthropic/EconomicIndex/tree/main?recursive=true").json()
+    files = [f["path"] for f in tree if f["type"] == "file" and f["path"].endswith(".csv")
+             and ("aei_raw_" in f["path"] or "/aei_1p_api_" in f["path"] or "/aei_claude_ai_" in f["path"])]
+    periods = []
+    for path, (s, e) in AEI_EARLY.items():
+        if path in prev:
+            periods.append(prev[path]); continue
+        txt = _get(f"{AEI_BASE}/resolve/main/{path}").text
+        shares = {r["task_name"].lower(): float(r["pct"]) for r in csv.DictReader(io.StringIO(txt))}
+        periods.append({"file": path, "source": "claude_ai", "date_start": s, "date_end": e,
+                        "approximate_dates": True, "task_pct": shares})
+    for path in sorted(files):
+        if path in prev:
+            periods.append(prev[path]); continue
+        source = "1p_api" if "1p_api" in path else "claude_ai"
+        by = {}
+        for s, e, key, kind, v in _aei_rows(path):
+            t = key if kind == "text" else id_text.get(key)
+            if t:
+                d = by.setdefault((s, e), {})
+                d[t] = d.get(t, 0) + v
+        for (s, e), shares in sorted(by.items()):
+            periods.append({"file": path, "source": source, "date_start": s, "date_end": e,
+                            "approximate_dates": False, "task_pct": {k: round(v, 5) for k, v in shares.items()}})
+    # a file may hold several months: keep one entry per (file, month)
+    seen, out = set(), []
+    for p in periods:
+        k = (p["file"], p["date_start"])
+        if k not in seen:
+            seen.add(k); out.append(p)
+    return _write("aei", {"periods": out, "task_major": task_major, "id_text": id_text},
+                  meta={"files": len(out)})
+
+
+# ---------------------------------------------------------------- npm downloads (P3)
+def npm_downloads(packages, start: str = "2024-01-01"):
+    """Monthly downloads per npm package (registry API, at most 18 months per request)."""
+    end = dt.date.today() - dt.timedelta(days=1)
+    out = {}
+    for p in packages:
+        monthly = {}
+        s = dt.date.fromisoformat(start)
+        while s <= end:
+            e = min(s + dt.timedelta(days=500), end)
+            r = requests.get(f"https://api.npmjs.org/downloads/range/{s}:{e}/{p.replace('/', '%2F')}",
+                             headers={"User-Agent": UA}, timeout=60)
+            if r.status_code == 404:
+                break
+            r.raise_for_status()
+            for d in r.json().get("downloads", []):
+                m = d["day"][:7]
+                monthly[m] = monthly.get(m, 0) + d["downloads"]
+            s = e + dt.timedelta(days=1)
+            time.sleep(0.5)
+        out[p] = monthly
+    return _write("npm_downloads", out, meta={"packages": len(out), "complete_through": end.isoformat()})
