@@ -120,7 +120,11 @@ CONCEPTS = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "
 CIKS = {"NVDA": 1045810, "AMD": 2488, "CRM": 1108524, "ADBE": 796343, "INTU": 896878, "NOW": 1373715,
         "AVGO": 1730168, "MU": 723125, "ACN": 1467373, "CTSH": 1058290, "EPAM": 1352010, "IT": 749251,
         "MCO": 1059556, "SPGI": 64040, "VEEV": 1393052, "VRSK": 1442145, "FICO": 814547, "CHGG": 1364954,
-        "UPWK": 1627475, "DUOL": 1562088, "CNXC": 1803599, "TASK": 1829864}
+        "UPWK": 1627475, "DUOL": 1562088, "CNXC": 1803599, "TASK": 1829864,
+        "EXLS": 1297989, "G": 1398659, "TTEC": 1013880, "FORR": 1023313, "COUR": 1651562, "LZ": 1286139,
+        "SSTK": 1549346, "EFX": 33185, "TRU": 1552033, "MSCI": 1408198, "BR": 1383312, "MORN": 1289419,
+        "MRVL": 1835632, "ANET": 1596532, "VRT": 1674101, "SMCI": 1375365, "EQIX": 1101239, "DLR": 1297996,
+        "WDAY": 1327811, "ADSK": 769397, "HUBS": 1404655, "TEAM": 1650372, "DOCU": 1261333}
 
 
 def _cik(ticker: str) -> str:
@@ -139,7 +143,14 @@ def _cik(ticker: str) -> str:
 
 
 def sec_edgar(tickers):
-    """Quarterly revenue, cost of revenue and gross profit for the firm groups."""
+    """Quarterly revenue, cost of revenue and gross profit for the firm groups.
+
+    The SEC refuses requests without a contact address in the User-Agent, so the
+    connector stops if SEC_USER_AGENT is not set. A run in which more than a fifth
+    of the firms fail is not saved, so a failed run never replaces good data."""
+    if "@" not in os.environ.get("SEC_USER_AGENT", ""):
+        raise RuntimeError("sec_edgar: set the SEC_USER_AGENT secret to a name and contact address, "
+                           "for example 'Thickening Monitor research@example.org'")
     out = {}
     for t in tickers:
         try:
@@ -162,7 +173,11 @@ def sec_edgar(tickers):
                     annual.setdefault(u["end"], {"start": u["start"]})[c] = u["val"]
         out[t] = {"cik": cik, "name": facts.get("entityName"), "quarters": rows, "annual": annual}
         time.sleep(0.2)  # SEC asks for at most 10 requests per second
-    return _write("sec_edgar", out, meta={"tickers": tickers})
+    failed = [t for t, v in out.items() if "error" in v]
+    if len(failed) > 0.2 * len(tickers):
+        raise RuntimeError(f"sec_edgar: {len(failed)} of {len(tickers)} firms failed, snapshot not saved. "
+                           f"First error: {out[failed[0]]['error']}")
+    return _write("sec_edgar", out, meta={"tickers": tickers, "failed": failed})
 
 
 # ---------------------------------------------------------------- TED
