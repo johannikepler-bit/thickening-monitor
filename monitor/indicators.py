@@ -295,6 +295,17 @@ def _gap_change(series, baseline=("2023Q1", "2024Q4"), last=4):
     return round(b, 1), round(r, 1), round(r - b, 1)
 
 
+def formal_judgment(pid, reading, P, today=None):
+    """Formal judgment under the registered rule: made only when the evaluation window has closed."""
+    end = (P[pid].get("window") or "/").split("/")[1]
+    today = today or dt.date.today().isoformat()
+    if not end or today <= end:
+        return {"label": "Too early to judge", "window_closes": end}
+    lab = reading.get("label")
+    return {"label": {"Supported": "Supported", "Not supported": "Contradicted"}.get(lab, "Too early to judge"),
+            "window_closes": end}
+
+
 def verdict(pid, v, P):
     """Screening verdict against the draft minimum effect. Provisional until the protocol is registered."""
     me = P[pid].get("minimum_effect")
@@ -478,12 +489,13 @@ def build():
 
     eu, eu_ret = eurostat_series()
     for k, v in props.items():
-        v.update({"id": k, "name": P[k]["name"], "indicator": P[k]["indicator"], "judgment": judgment,
+        v.update({"id": k, "name": P[k]["name"], "indicator": P[k]["indicator"],
                   "threshold_draft": P[k].get("minimum_effect"), "window": P[k].get("window")})
         v["latest"] = v["series"][-1] if v["series"] else None
         v["claim"], v["test"] = P[k].get("claim"), P[k].get("test")
         v["chart_label"] = CHART_LABELS.get(k)
         v["verdict"] = {**verdict(k, v, P), "provisional": not reg}
+        v["judgment"] = formal_judgment(k, v["verdict"], P) if reg else {"label": "Not yet registered"}
 
     status = {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
               "registered": reg, "registration_doi": PREREG.get("registration_doi"),

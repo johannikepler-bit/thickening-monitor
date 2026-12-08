@@ -98,6 +98,11 @@ body { margin: 0; }
   document.getElementById("gen").textContent = S.generated.slice(0, 10);
   document.getElementById("reg").textContent = S.registered ? (S.registration_doi || "registered") : "pending (draft)";
   document.getElementById("rule").textContent = S.judgment_rule;
+  if (S.registered) {
+    const doi = S.registration_doi || "";
+    document.querySelector(".simbanner strong").textContent = "Registered protocol";
+    document.getElementById("banner").innerHTML = `Thresholds and evaluation windows are registered${doi ? ` (<a href="https://doi.org/${doi}">doi:${doi}</a>)` : ""}. Readings apply them to the data collected so far. Formal judgments are made when each evaluation window closes, between 2027 and 2029.`;
+  }
   const kind = p => p.data_status === "live" ? "live" : p.data_status.startsWith("partial") ? "partial" : "awaiting";
   const vlab = p => (p.verdict && p.verdict.label) || "Not yet testable";
   document.getElementById("n-sup").textContent = P.filter(p => vlab(p) === "Supported").length;
@@ -130,7 +135,7 @@ body { margin: 0; }
       <div class="head"><span class="pid">${p.id}</span><span class="pill ${k}">${k === "live" ? (p.test_type ? "Live, screening" : "Live data") : k === "partial" ? "Partly live" : "Awaiting data"}</span></div>
       <h3>${p.name}</h3>
       <div><div class="lbl3">Proposition</div><p class="claim">${p.claim || ""}</p></div>
-      <div class="verdict ${vc}"><span class="v">${vlab(p)}</span><span class="why">${v.reason || ""}</span>${v.provisional ? `<span class="prov">Provisional · draft threshold${p.test_type ? " · screening on open data" : ""}</span>` : ""}</div>
+      <div class="verdict ${vc}"><span class="v">${vlab(p)}</span><span class="why">${v.reason || ""}</span>${v.provisional ? `<span class="prov">Provisional · draft threshold${p.test_type ? " · screening on open data" : ""}</span>` : `<span class="prov">Reading on registered threshold${p.test_type ? " · screening on open data" : ""} · formal judgment: ${(p.judgment && p.judgment.label) || "too early to judge"}${p.judgment && p.judgment.window_closes ? " (window closes " + p.judgment.window_closes + ")" : ""}</span>`}</div>
       <div><div class="lbl3">What we test</div><p class="test">${p.test || p.indicator}</p></div>
       <div class="reading"><span class="val">${last ? fmt(last.value) + " " + (p.series.length ? (p.unit || "").replace("trillion tokens per week", "T tokens/wk") : "") : "—"}</span><span class="thr">${last ? last.period : ""}</span></div>
       ${chart(p.series, p.series2, 300, 110)}

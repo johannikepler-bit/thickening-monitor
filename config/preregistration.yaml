@@ -1,10 +1,18 @@
-# DRAFT pre-registration of indicators, thresholds and evaluation windows.
-# Nothing in this file is registered yet. The authors fix the final values
-# before tracking begins; every later change goes in docs/changelog.md.
-# Until registration, the monitor shows indicators but issues no judgments.
+# Pre-registration of indicators, thresholds and evaluation windows.
+# The authors adopted the values below for registration on December 8, 2026, unchanged from the drafts
+# set when the monitor was built. Set registered: true and add the DOI once OSF has issued it.
+# Every later change goes in docs/changelog.md with its date and rationale.
 
 registered: false
 registration_doi: null
+registration_decisions:
+  thresholds: Draft minimum effects and evaluation windows adopted unchanged.
+  panel: Firm panels frozen by the panel rule (balanced 2022Q1 to 2026Q2). Quarters after 2026Q2 are observed for the frozen firms.
+  firm_groups: Candidate pools adopted unchanged; the panel rule decides membership.
+  p4_split: Median split on IT job ads per award, among public buyers with at least three awards.
+  p6: P6 uses the P1 comparison read from the protected side. This is stated wherever P6 is reported.
+  p3_launch_log: Launch log frozen at 33 entries as of December 8, 2026. Later launches are added with their source; entries are not removed.
+  prior_knowledge: Screening readings for all propositions were computed and published on December 8, 2026, before registration. They are archived with the registration.
 judgment_rule: >
   Supported when the predicted difference appears in the predicted direction,
   exceeds the minimum effect, and holds within the evaluation window after the
@@ -41,7 +49,7 @@ propositions:
       anchored: [MCO, SPGI, FICO, VRSK, EFX, TRU, MSCI, VEEV, BR, MORN]
     baseline: "2023-01-01/2024-12-31"
     window: "2025-01-01/2027-12-31"
-    minimum_effect: -3.0   # DRAFT: gap widens by at least 3 pp relative to baseline
+    minimum_effect: -3.0   # gap widens by at least 3 pp relative to baseline
     direction: decrease
   P2:
     name: Economic thickening
@@ -51,7 +59,7 @@ propositions:
     sources: [openrouter_rankings, openrouter_models, eurostat_ai]
     baseline: "2025-01-01/2025-06-30"
     window: "2025-01-01/2027-12-31"
-    minimum_effect: 1.2    # DRAFT: spend index (volume x price) above 1.2 times baseline while price index falls
+    minimum_effect: 1.2    # spend index (volume x price) above 1.2 times baseline while price index falls
     direction: increase
   P3:
     name: Epistemic thickening
@@ -61,7 +69,7 @@ propositions:
     sources: [provider_events, aei, npm_downloads]
     window: "2025-01-01/2028-12-31"
     minimum_events: 12
-    minimum_effect: 0.60   # DRAFT: share of categorised launches in the top third of growth
+    minimum_effect: 0.60   # share of categorised launches in the top third of growth
     direction: increase
     test_type: screening (open data)
     targeting_rule: >-
@@ -89,7 +97,7 @@ propositions:
     baseline: "2023-01-01/2024-12-31"
     window: "2025-01-01/2029-12-31"
     first_assessment: "2027-12-31"
-    minimum_effect: 0.15   # DRAFT: 15 percentage points
+    minimum_effect: 0.15   # 15 percentage points
     direction: increase
     shock: {name: EU Data Act switching charges abolished, date: "2027-01-12"}
   P5:
@@ -99,7 +107,7 @@ propositions:
     indicator: Renewal price relative to list price trend, low-alternative group minus comparison group
     sources: [framework_calloffs, ted, uhm_notices]
     window: "2026-01-01/2029-12-31"
-    minimum_effect: 0.10   # DRAFT: 10 percent
+    minimum_effect: 0.10   # 10 percent
     direction: increase
   P6:
     name: Boundary condition
@@ -108,7 +116,7 @@ propositions:
     indicator: Gross margin trend, anchored firms minus cognitive-work firms (percentage points)
     sources: [sec_edgar]
     window: "2025-01-01/2027-12-31"
-    minimum_effect: 2.0    # DRAFT
+    minimum_effect: 2.0    # percentage points
     direction: increase
   P7:
     name: Bottleneck
@@ -121,5 +129,5 @@ propositions:
       application_software: [CRM, ADBE, NOW, INTU, WDAY, ADSK, HUBS, TEAM, DOCU]
     baseline: "2023-01-01/2024-12-31"
     window: "2025-01-01/2027-12-31"
-    minimum_effect: 10.0   # DRAFT
+    minimum_effect: 10.0   # percentage points
     direction: increase

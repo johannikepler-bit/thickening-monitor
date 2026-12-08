@@ -363,7 +363,9 @@ def aei_index():
     if snaps:
         with gzip.open(snaps[-1], "rt", encoding="utf-8") as f:
             old = json.load(f)["data"]
-        prev = {p["file"]: p for p in old["periods"]}
+        prev = {}
+        for p in old["periods"]:   # a file can hold several months, so keep every period per file
+            prev.setdefault(p["file"], []).append(p)
         task_major, id_text = old["task_major"], old["id_text"]
     else:
         task_major, id_text = {}, {}
@@ -385,14 +387,14 @@ def aei_index():
     periods = []
     for path, (s, e) in AEI_EARLY.items():
         if path in prev:
-            periods.append(prev[path]); continue
+            periods.extend(prev[path]); continue
         txt = _get(f"{AEI_BASE}/resolve/main/{path}").text
         shares = {r["task_name"].lower(): float(r["pct"]) for r in csv.DictReader(io.StringIO(txt))}
         periods.append({"file": path, "source": "claude_ai", "date_start": s, "date_end": e,
                         "approximate_dates": True, "task_pct": shares})
     for path in sorted(files):
         if path in prev:
-            periods.append(prev[path]); continue
+            periods.extend(prev[path]); continue
         source = "1p_api" if "1p_api" in path else "claude_ai"
         by = {}
         for s, e, key, kind, v in _aei_rows(path):
