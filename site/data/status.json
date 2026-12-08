@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:10:11+00:00",
+ "generated": "2026-12-08T10:16:19+00:00",
  "registered": false,
  "registration_doi": null,
  "judgment_rule": "Supported when the predicted difference appears in the predicted direction, exceeds the minimum effect, and holds within the evaluation window after the listed controls. Contradicted when the window has closed with enough observations to detect the minimum effect and the difference is absent or reversed. Otherwise too early to judge.\n",
@@ -129,7 +129,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T10:07:05+00:00",
+     "retrieved": "2026-12-08T10:14:00+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -1044,7 +1044,7 @@
      "name": "Tenders Electronic Daily (TED) search API v3",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T10:08:08+00:00",
+     "retrieved": "2026-12-08T10:15:05+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -1052,7 +1052,7 @@
      "name": "JobTech Dev historical job ads (Arbetsförmedlingen)",
      "license": "open data (Arbetsförmedlingen)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T10:09:28+00:00",
+     "retrieved": "2026-12-08T10:16:18+00:00",
      "attribution": "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
     }
    ],
@@ -1081,7 +1081,7 @@
      "name": "Tenders Electronic Daily (TED) search API v3",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T10:08:08+00:00",
+     "retrieved": "2026-12-08T10:15:05+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     }
    ],
@@ -1180,7 +1180,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T10:07:05+00:00",
+     "retrieved": "2026-12-08T10:14:00+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -1314,7 +1314,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T10:07:05+00:00",
+     "retrieved": "2026-12-08T10:14:00+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     },
     {
@@ -1389,7 +1389,7 @@
     "name": "Eurostat, use of artificial intelligence in enterprises (isoc_eb_ai)",
     "license": "Eurostat reuse policy (CC BY 4.0)",
     "access": "open",
-    "retrieved": "2026-12-08T10:10:11+00:00",
+    "retrieved": "2026-12-08T10:16:19+00:00",
     "attribution": "Source: Eurostat (isoc_eb_ai), retrieved {date}."
    }
   }
