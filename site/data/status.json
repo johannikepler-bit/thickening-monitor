@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:00:17+00:00",
+ "generated": "2026-12-08T13:18:35+00:00",
  "registered": false,
  "registration_doi": null,
  "judgment_rule": "Supported when the predicted difference appears in the predicted direction, exceeds the minimum effect, and holds within the evaluation window after the listed controls. Contradicted when the window has closed with enough observations to detect the minimum effect and the difference is absent or reversed. Otherwise too early to judge.\n",
@@ -129,7 +129,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T08:50:31+00:00",
+     "retrieved": "2026-12-08T13:03:01+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -567,8 +567,8 @@
    "series2": [
     {
      "period": "2026-12-08",
-     "value": 2.1,
-     "n_models": 445
+     "value": 2.09,
+     "n_models": 446
     }
    ],
    "series2_label": "median completion price, USD per million tokens",
@@ -635,7 +635,7 @@
     },
     {
      "period": "2026Q3",
-     "value": 45.8
+     "value": 50.0
     }
    ],
    "unit": "% of launches",
@@ -643,17 +643,17 @@
     "claude_ai": {
      "all": {
       "n": 24,
-      "targeted": 11,
-      "share": 0.458,
-      "chance": 0.341,
-      "p_one_sided": 0.158
+      "targeted": 12,
+      "share": 0.5,
+      "chance": 0.337,
+      "p_one_sided": 0.073
      },
      "first_entry": {
       "n": 15,
-      "targeted": 6,
-      "share": 0.4,
-      "chance": 0.342,
-      "p_one_sided": 0.408
+      "targeted": 7,
+      "share": 0.467,
+      "chance": 0.337,
+      "p_one_sided": 0.213
      },
      "launches": [
       {
@@ -978,12 +978,12 @@
        "category": "science",
        "soc_major": "19",
        "testable": true,
-       "from": "2026-04-01",
-       "to": "2026-05-01",
-       "growth_log": -0.038,
-       "rank": 16,
-       "of": 20,
-       "share_pct": 3.891,
+       "from": "2025-11-13",
+       "to": "2026-02-05",
+       "growth_log": 0.079,
+       "rank": 14,
+       "of": 22,
+       "share_pct": 6.315,
        "targeted": false
       },
       {
@@ -993,13 +993,13 @@
        "category": "finance",
        "soc_major": "13",
        "testable": true,
-       "from": "2026-04-01",
-       "to": "2026-05-01",
-       "growth_log": -0.013,
-       "rank": 13,
-       "of": 20,
-       "share_pct": 5.815,
-       "targeted": false
+       "from": "2025-11-13",
+       "to": "2026-02-05",
+       "growth_log": 0.341,
+       "rank": 3,
+       "of": 22,
+       "share_pct": 4.775,
+       "targeted": true
       },
       {
        "date": "2026-09-17",
@@ -1008,12 +1008,12 @@
        "category": "legal",
        "soc_major": "23",
        "testable": true,
-       "from": "2026-04-01",
-       "to": "2026-05-01",
-       "growth_log": 0.007,
-       "rank": 12,
-       "of": 20,
-       "share_pct": 0.948,
+       "from": "2025-11-13",
+       "to": "2026-02-05",
+       "growth_log": 0.01,
+       "rank": 17,
+       "of": 22,
+       "share_pct": 0.597,
        "targeted": false
       }
      ]
@@ -1021,17 +1021,17 @@
     "1p_api": {
      "all": {
       "n": 10,
-      "targeted": 3,
-      "share": 0.3,
-      "chance": 0.328,
-      "p_one_sided": 0.688
+      "targeted": 2,
+      "share": 0.2,
+      "chance": 0.333,
+      "p_one_sided": 0.896
      },
      "first_entry": {
       "n": 10,
-      "targeted": 3,
-      "share": 0.3,
-      "chance": 0.328,
-      "p_one_sided": 0.688
+      "targeted": 2,
+      "share": 0.2,
+      "chance": 0.333,
+      "p_one_sided": 0.896
      },
      "launches": [
       {
@@ -1146,12 +1146,12 @@
        "category": "science",
        "soc_major": "19",
        "testable": true,
-       "from": "2026-04-01",
-       "to": "2026-05-01",
-       "growth_log": 0.056,
-       "rank": 8,
-       "of": 19,
-       "share_pct": 5.039,
+       "from": "2025-11-13",
+       "to": "2026-02-05",
+       "growth_log": -0.046,
+       "rank": 11,
+       "of": 21,
+       "share_pct": 4.41,
        "targeted": false
       },
       {
@@ -1161,13 +1161,13 @@
        "category": "finance",
        "soc_major": "13",
        "testable": true,
-       "from": "2026-04-01",
-       "to": "2026-05-01",
-       "growth_log": 0.1,
-       "rank": 6,
-       "of": 19,
-       "share_pct": 3.547,
-       "targeted": true
+       "from": "2025-11-13",
+       "to": "2026-02-05",
+       "growth_log": -0.001,
+       "rank": 8,
+       "of": 21,
+       "share_pct": 3.527,
+       "targeted": false
       },
       {
        "date": "2026-09-17",
@@ -1176,12 +1176,12 @@
        "category": "legal",
        "soc_major": "23",
        "testable": true,
-       "from": "2026-04-01",
-       "to": "2026-05-01",
-       "growth_log": 0.344,
-       "rank": 2,
-       "of": 19,
-       "share_pct": 0.426,
+       "from": "2025-11-13",
+       "to": "2026-02-05",
+       "growth_log": 0.099,
+       "rank": 5,
+       "of": 21,
+       "share_pct": 0.18,
        "targeted": true
       }
      ]
@@ -1256,19 +1256,6 @@
      "43": 9.437
     },
     {
-     "period": "2026-04",
-     "approximate": false,
-     "method": "monthly",
-     "13": 5.891,
-     "15": 27.875,
-     "19": 4.04,
-     "23": 0.941,
-     "25": 7.695,
-     "27": 12.213,
-     "29": 2.113,
-     "43": 9.468
-    },
-    {
      "period": "2026-05",
      "approximate": false,
      "method": "monthly",
@@ -1321,19 +1308,6 @@
      "27": 5.237,
      "29": 0.995,
      "43": 17.565
-    },
-    {
-     "period": "2026-04",
-     "approximate": false,
-     "method": "monthly",
-     "13": 3.208,
-     "15": 30.236,
-     "19": 4.765,
-     "23": 0.302,
-     "25": 5.067,
-     "27": 12.309,
-     "29": 0.286,
-     "43": 17.122
     },
     {
      "period": "2026-05",
@@ -1816,7 +1790,7 @@
      "name": "Anthropic Economic Index (task shares of Claude usage, claude.ai and first-party API)",
      "license": "MIT",
      "access": "open",
-     "retrieved": "2026-12-08T12:53:16+00:00",
+     "retrieved": "2026-12-08T13:18:21+00:00",
      "attribution": "Source: Anthropic Economic Index (huggingface.co/datasets/Anthropic/EconomicIndex), retrieved {date}."
     },
     {
@@ -1836,16 +1810,16 @@
    "window": "2025-01-01/2028-12-31",
    "latest": {
     "period": "2026Q3",
-    "value": 45.8
+    "value": 50.0
    },
    "claim": "Providers that can see what users do on their platforms learn where demand is growing, and use that knowledge to launch their own applications there.",
    "test": "Do providers' own launches land in the occupational areas where AI use grew fastest just before the launch? Predicted: at least 60 percent of launches fall in the top third by growth.",
    "chart_label": "Cumulative share of launches that fell in the fastest-growing third, percent.",
    "verdict": {
     "label": "Not supported",
-    "observed": 0.458,
+    "observed": 0.5,
     "threshold": 0.6,
-    "reason": "11 of 24 launches (46%) fell in the fastest-growing third, against 60% required and 34% expected by chance.",
+    "reason": "12 of 24 launches (50%) fell in the fastest-growing third, against 60% required and 34% expected by chance.",
     "provisional": true
    }
   },
@@ -2347,7 +2321,7 @@
       },
       {
        "period": "2026-06",
-       "value": 2729
+       "value": 2731
       },
       {
        "period": "2026-07",
@@ -2355,23 +2329,23 @@
       },
       {
        "period": "2026-08",
-       "value": 2292
+       "value": 2295
       },
       {
        "period": "2026-09",
-       "value": 2902
+       "value": 2903
       },
       {
        "period": "2026-10",
-       "value": 2439
+       "value": 2450
       },
       {
        "period": "2026-11",
-       "value": 1724
+       "value": 1843
       },
       {
        "period": "2026-12",
-       "value": 34
+       "value": 46
       }
      ],
      "ai_ads": [
@@ -2541,7 +2515,7 @@
       },
       {
        "period": "2026-06",
-       "value": 765
+       "value": 766
       },
       {
        "period": "2026-07",
@@ -2553,19 +2527,19 @@
       },
       {
        "period": "2026-09",
-       "value": 909
+       "value": 910
       },
       {
        "period": "2026-10",
-       "value": 809
+       "value": 813
       },
       {
        "period": "2026-11",
-       "value": 478
+       "value": 516
       },
       {
        "period": "2026-12",
-       "value": 5
+       "value": 8
       }
      ]
     }
@@ -2578,7 +2552,7 @@
      "name": "Tenders Electronic Daily (TED) search API v3",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T11:57:33+00:00",
+     "retrieved": "2026-12-08T13:04:04+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -2586,7 +2560,7 @@
      "name": "JobTech Dev historical job ads, Data/IT ads from public employers by organization number",
      "license": "open data (Arbetsförmedlingen)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T12:07:17+00:00",
+     "retrieved": "2026-12-08T13:18:19+00:00",
      "attribution": "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
     },
     {
@@ -3185,7 +3159,7 @@
      "name": "Tenders Electronic Daily, contract modification notices for IT services and software (CPV 72, 48), EU",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open",
-     "retrieved": "2026-12-08T12:40:07+00:00",
+     "retrieved": "2026-12-08T13:04:53+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -3193,7 +3167,7 @@
      "name": "Eurostat, services producer price index (sts_sepp_q), NACE J62 computer programming and consultancy",
      "license": "Eurostat reuse policy (CC BY 4.0)",
      "access": "open",
-     "retrieved": "2026-12-08T12:40:10+00:00",
+     "retrieved": "2026-12-08T13:18:20+00:00",
      "attribution": "Source: Eurostat (sts_sepp_q), retrieved {date}."
     },
     {
@@ -3201,7 +3175,7 @@
      "name": "Tenders Electronic Daily (TED) search API v3",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T11:57:33+00:00",
+     "retrieved": "2026-12-08T13:04:04+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -3321,7 +3295,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T08:50:31+00:00",
+     "retrieved": "2026-12-08T13:03:01+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -3465,7 +3439,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T08:50:31+00:00",
+     "retrieved": "2026-12-08T13:03:01+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     },
     {
@@ -3550,7 +3524,7 @@
     "name": "Eurostat, use of artificial intelligence in enterprises (isoc_eb_ai)",
     "license": "Eurostat reuse policy (CC BY 4.0)",
     "access": "open",
-    "retrieved": "2026-12-08T08:24:10+00:00",
+    "retrieved": "2026-12-08T13:18:20+00:00",
     "attribution": "Source: Eurostat (isoc_eb_ai), retrieved {date}."
    }
   }
