@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:33:01+00:00",
+ "generated": "2026-12-08T14:03:32+00:00",
  "registered": false,
  "registration_doi": null,
  "judgment_rule": "Supported when the predicted difference appears in the predicted direction, exceeds the minimum effect, and holds within the evaluation window after the listed controls. Contradicted when the window has closed with enough observations to detect the minimum effect and the difference is absent or reversed. Otherwise too early to judge.\n",
@@ -129,7 +129,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T13:03:01+00:00",
+     "retrieved": "2026-12-08T13:49:59+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -569,8 +569,8 @@
    "series2": [
     {
      "period": "2026-12-08",
-     "value": 2.09,
-     "n_models": 446
+     "value": 2.1,
+     "n_models": 445
     }
    ],
    "series2_label": "median completion price, USD per million tokens",
@@ -1820,7 +1820,7 @@
      "name": "Anthropic Economic Index (task shares of Claude usage, claude.ai and first-party API)",
      "license": "MIT",
      "access": "open",
-     "retrieved": "2026-12-08T12:53:16+00:00",
+     "retrieved": "2026-12-08T14:03:18+00:00",
      "attribution": "Source: Anthropic Economic Index (huggingface.co/datasets/Anthropic/EconomicIndex), retrieved {date}."
     },
     {
@@ -2592,7 +2592,7 @@
      "name": "JobTech Dev historical job ads, Data/IT ads from public employers by organization number",
      "license": "open data (Arbetsförmedlingen)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T13:18:19+00:00",
+     "retrieved": "2026-12-08T14:03:16+00:00",
      "attribution": "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
     },
     {
@@ -3193,7 +3193,7 @@
      "name": "Tenders Electronic Daily, contract modification notices for IT services and software (CPV 72, 48), EU",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open",
-     "retrieved": "2026-12-08T13:04:53+00:00",
+     "retrieved": "2026-12-08T13:51:22+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -3201,7 +3201,7 @@
      "name": "Eurostat, services producer price index (sts_sepp_q), NACE J62 computer programming and consultancy",
      "license": "Eurostat reuse policy (CC BY 4.0)",
      "access": "open",
-     "retrieved": "2026-12-08T13:18:20+00:00",
+     "retrieved": "2026-12-08T14:03:18+00:00",
      "attribution": "Source: Eurostat (sts_sepp_q), retrieved {date}."
     },
     {
@@ -3331,7 +3331,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T13:03:01+00:00",
+     "retrieved": "2026-12-08T13:49:59+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -3477,7 +3477,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T13:03:01+00:00",
+     "retrieved": "2026-12-08T13:49:59+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     },
     {
@@ -3564,7 +3564,7 @@
     "name": "Eurostat, use of artificial intelligence in enterprises (isoc_eb_ai)",
     "license": "Eurostat reuse policy (CC BY 4.0)",
     "access": "open",
-    "retrieved": "2026-12-08T13:18:20+00:00",
+    "retrieved": "2026-12-08T14:03:17+00:00",
     "attribution": "Source: Eurostat (isoc_eb_ai), retrieved {date}."
    }
   }
