@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:47:53+00:00",
+ "generated": "2026-12-10T05:55:49+00:00",
  "registered": false,
  "registration_doi": null,
  "judgment_rule": "Supported when the predicted difference appears in the predicted direction, exceeds the minimum effect, and holds within the evaluation window after the listed controls. Contradicted when the window has closed with enough observations to detect the minimum effect and the difference is absent or reversed. Otherwise too early to judge.\n",
@@ -576,6 +576,11 @@
      "period": "2026-12-09",
      "value": 2.175,
      "n_models": 450
+    },
+    {
+     "period": "2026-12-10",
+     "value": 2.1,
+     "n_models": 449
     }
    ],
    "series2_label": "median completion price, USD per million tokens",
@@ -586,7 +591,7 @@
      "name": "OpenRouter model list with prices",
      "license": "OpenRouter terms of service (public endpoint); we archive our own daily snapshots",
      "access": "open, no key",
-     "retrieved": "2026-12-09",
+     "retrieved": "2026-12-10",
      "attribution": "Source: OpenRouter model list (openrouter.ai/api/v1/models), retrieved {date}."
     },
     {
