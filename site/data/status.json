@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T05:33:57+00:00",
+ "generated": "2026-12-11T05:54:21+00:00",
  "registered": true,
  "registration_doi": null,
  "registration_url": "https://osf.io/6r5be",
@@ -132,7 +132,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T13:03:01+00:00",
+     "retrieved": "2026-12-11T05:38:49+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -573,8 +573,23 @@
    "series2": [
     {
      "period": "2026-12-08",
-     "value": 2.09,
-     "n_models": 446
+     "value": 2.1,
+     "n_models": 445
+    },
+    {
+     "period": "2026-12-09",
+     "value": 2.175,
+     "n_models": 450
+    },
+    {
+     "period": "2026-12-10",
+     "value": 2.1,
+     "n_models": 449
+    },
+    {
+     "period": "2026-12-11",
+     "value": 2.0,
+     "n_models": 449
     }
    ],
    "series2_label": "median completion price, USD per million tokens",
@@ -585,7 +600,7 @@
      "name": "OpenRouter model list with prices",
      "license": "OpenRouter terms of service (public endpoint); we archive our own daily snapshots",
      "access": "open, no key",
-     "retrieved": "2026-12-08",
+     "retrieved": "2026-12-11",
      "attribution": "Source: OpenRouter model list (openrouter.ai/api/v1/models), retrieved {date}."
     },
     {
@@ -1825,7 +1840,7 @@
      "name": "Anthropic Economic Index (task shares of Claude usage, claude.ai and first-party API)",
      "license": "MIT",
      "access": "open",
-     "retrieved": "2026-12-08T12:53:16+00:00",
+     "retrieved": "2026-12-11T05:54:07+00:00",
      "attribution": "Source: Anthropic Economic Index (huggingface.co/datasets/Anthropic/EconomicIndex), retrieved {date}."
     },
     {
@@ -1885,7 +1900,7 @@
     },
     {
      "period": "2026H2",
-     "value": 4.14
+     "value": 4.05
     }
    ],
    "unit": "% of awards",
@@ -1942,13 +1957,13 @@
     },
     {
      "period": "2026H2",
-     "awards": 507,
+     "awards": 519,
      "lockin_direct_awards": 21,
-     "lockin_share_pct": 4.14,
-     "single_bid_share_pct": 23.5,
-     "median_bids": 2,
-     "incumbent_rewin_pct": 19.3,
-     "n_repeat_pairs": 243
+     "lockin_share_pct": 4.05,
+     "single_bid_share_pct": 23.2,
+     "median_bids": 2.0,
+     "incumbent_rewin_pct": 19.4,
+     "n_repeat_pairs": 252
     }
    ],
    "proxy_labels": {
@@ -2158,7 +2173,7 @@
      "n": 99,
      "lockin_pct": 4.0,
      "single_bid_pct": 30.6,
-     "incumbent_rewin_pct": 17.9
+     "incumbent_rewin_pct": 18.6
     },
     "low_competence": {
      "n": 102,
@@ -2187,8 +2202,8 @@
      },
      {
       "period": "2026",
-      "notices": 2789,
-      "framework": 774
+      "notices": 2826,
+      "framework": 781
      }
     ],
     "jobtech": {
@@ -2590,7 +2605,7 @@
      "name": "Tenders Electronic Daily (TED) search API v3",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T13:04:04+00:00",
+     "retrieved": "2026-12-11T05:39:54+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -2598,7 +2613,7 @@
      "name": "JobTech Dev historical job ads, Data/IT ads from public employers by organization number",
      "license": "open data (Arbetsförmedlingen)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T13:18:19+00:00",
+     "retrieved": "2026-12-11T05:54:04+00:00",
      "attribution": "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
     },
     {
@@ -2617,7 +2632,7 @@
    "window": "2025-01-01/2029-12-31",
    "latest": {
     "period": "2026H2",
-    "value": 4.14
+    "value": 4.05
    },
    "claim": "Dependence on a provider becomes durable when integrations, contracts and the loss of in-house competence make it costly to switch. Organizations that keep their own competence stay mobile.",
    "test": "Do Swedish public buyers with little in-house IT hiring lock in their IT suppliers more often than buyers with more? Predicted: at least 15 percentage points more direct awards on lock-in grounds.",
@@ -2658,7 +2673,7 @@
     },
     {
      "period": "2026H2",
-     "value": 32.6
+     "value": 32.5
     }
    ],
    "unit": "% of modifications",
@@ -2705,9 +2720,9 @@
     },
     {
      "period": "2026H2",
-     "modifications": 1475,
-     "add_wss": 481,
-     "add_wss_share_pct": 32.6,
+     "modifications": 1511,
+     "add_wss": 491,
+     "add_wss_share_pct": 32.5,
      "sweden_modifications": 3,
      "sweden_add_wss": 0
     }
@@ -2723,8 +2738,8 @@
      "median_real_ratio": 1.06
     },
     "new_supplier": {
-     "n": 128,
-     "median_real_ratio": 0.916
+     "n": 129,
+     "median_real_ratio": 0.924
     },
     "incumbent_high_competence": {
      "n": 5,
@@ -2744,8 +2759,8 @@
       "median_real_ratio": 1.079
      },
      "new_supplier": {
-      "n": 207,
-      "median_real_ratio": 0.909
+      "n": 209,
+      "median_real_ratio": 0.924
      }
     },
     {
@@ -2756,8 +2771,8 @@
       "median_real_ratio": 1.06
      },
      "new_supplier": {
-      "n": 128,
-      "median_real_ratio": 0.916
+      "n": 129,
+      "median_real_ratio": 0.924
      }
     },
     {
@@ -2768,8 +2783,8 @@
       "median_real_ratio": 1.113
      },
      "new_supplier": {
-      "n": 87,
-      "median_real_ratio": 0.784
+      "n": 88,
+      "median_real_ratio": 0.806
      }
     }
    ],
@@ -3200,7 +3215,7 @@
      "name": "Tenders Electronic Daily, contract modification notices for IT services and software (CPV 72, 48), EU",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open",
-     "retrieved": "2026-12-08T13:04:53+00:00",
+     "retrieved": "2026-12-11T05:40:38+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -3208,7 +3223,7 @@
      "name": "Eurostat, services producer price index (sts_sepp_q), NACE J62 computer programming and consultancy",
      "license": "Eurostat reuse policy (CC BY 4.0)",
      "access": "open",
-     "retrieved": "2026-12-08T13:18:20+00:00",
+     "retrieved": "2026-12-11T05:54:07+00:00",
      "attribution": "Source: Eurostat (sts_sepp_q), retrieved {date}."
     },
     {
@@ -3216,7 +3231,7 @@
      "name": "Tenders Electronic Daily (TED) search API v3",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T13:04:04+00:00",
+     "retrieved": "2026-12-11T05:39:54+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -3235,7 +3250,7 @@
    "window": "2026-01-01/2029-12-31",
    "latest": {
     "period": "2026H2",
-    "value": 32.6
+    "value": 32.5
    },
    "claim": "Once switching becomes hard, bargaining power moves to the provider and shows up in worse renewal terms. Buyers who keep competence or alternatives are less affected.",
    "test": "When the same supplier wins again, do buyers with little in-house IT competence pay more in real terms than buyers with more? Predicted: at least 10 percent more.",
@@ -3339,7 +3354,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T13:03:01+00:00",
+     "retrieved": "2026-12-11T05:38:49+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -3476,6 +3491,12 @@
      "value": -28.89,
      "n_a": 8,
      "n_b": 7
+    },
+    {
+     "period": "2026Q3",
+     "value": -29.25,
+     "n_a": 8,
+     "n_b": 7
     }
    ],
    "unit": "pp",
@@ -3486,7 +3507,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T13:03:01+00:00",
+     "retrieved": "2026-12-11T05:38:49+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     },
     {
@@ -3504,8 +3525,8 @@
    "threshold_draft": 10.0,
    "window": "2025-01-01/2027-12-31",
    "latest": {
-    "period": "2026Q2",
-    "value": -28.89,
+    "period": "2026Q3",
+    "value": -29.25,
     "n_a": 8,
     "n_b": 7
    },
@@ -3514,9 +3535,9 @@
    "chart_label": "Median gross margin, compute-layer firms minus application-software firms, percentage points by quarter.",
    "verdict": {
     "label": "Not supported",
-    "observed": 6.6,
+    "observed": 7.0,
     "threshold": 10.0,
-    "reason": "Gap −36.9 pp in 2023–24, −30.4 pp in the last four quarters: a change of +6.6 pp against a required +10.0 pp, in the predicted direction but too small.",
+    "reason": "Gap −36.9 pp in 2023–24, −30.0 pp in the last four quarters: a change of +7.0 pp against a required +10.0 pp, in the predicted direction but too small.",
     "provisional": false
    },
    "judgment": {
@@ -3574,7 +3595,7 @@
     "name": "Eurostat, use of artificial intelligence in enterprises (isoc_eb_ai)",
     "license": "Eurostat reuse policy (CC BY 4.0)",
     "access": "open",
-    "retrieved": "2026-12-08T13:18:20+00:00",
+    "retrieved": "2026-12-11T05:54:06+00:00",
     "attribution": "Source: Eurostat (isoc_eb_ai), retrieved {date}."
    }
   }
@@ -5240,6 +5261,7 @@
    "2025Q3": 73.41,
    "2026Q1": 74.93,
    "2026Q2": 74.98,
+   "2026Q3": 74.82,
    "2022Q4": 63.34,
    "2023Q4": 75.97,
    "2024Q4": 73.03,
