@@ -1,9 +1,13 @@
 # Pre-registration of indicators, thresholds and evaluation windows.
 # The authors adopted the values below for registration on December 8, 2026, unchanged from the drafts
-# set when the monitor was built. Set registered: true and add the DOI once OSF has issued it.
+# set when the monitor was built. Registered on OSF on December 8, 2026 (embargoed until May 3, 2028).
+# Add the DOI when the embargo ends and OSF issues it.
 # Every later change goes in docs/changelog.md with its date and rationale.
 
-registered: false
+registered: true
+registration_date: "2026-12-08"
+registration_url: https://osf.io/6r5be
+registration_embargo_until: "2028-05-03"
 registration_doi: null
 registration_decisions:
   thresholds: Draft minimum effects and evaluation windows adopted unchanged.

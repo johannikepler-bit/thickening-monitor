@@ -44,7 +44,7 @@ body { margin: 0; }
       <dl class="meta">
         <dt>Pre-registration</dt><dd id="reg">pending</dd>
         <dt>Last update</dt><dd id="gen">loading</dd>
-        <dt>Version</dt><dd>0.2 (live data, draft protocol)</dd>
+        <dt>Version</dt><dd>0.3 (live data, registered protocol)</dd>
       </dl>
     </div>
     <div class="simbanner" role="note"><strong>Draft protocol</strong><span id="banner">Verdicts are provisional. They apply the draft thresholds to the data collected so far, and several rest on screening proxies from open data. They become formal judgments once the protocol is registered, and the evaluation windows run to 2027–2029.</span></div>
@@ -96,12 +96,14 @@ body { margin: 0; }
   const S = await res.json();
   const P = Object.values(S.propositions);
   document.getElementById("gen").textContent = S.generated.slice(0, 10);
-  document.getElementById("reg").textContent = S.registered ? (S.registration_doi || "registered") : "pending (draft)";
+  document.getElementById("reg").textContent = S.registered ? (S.registration_doi || ("OSF " + (S.registration_date || ""))) : "pending (draft)";
   document.getElementById("rule").textContent = S.judgment_rule;
   if (S.registered) {
-    const doi = S.registration_doi || "";
+    const doi = S.registration_doi || "", url = S.registration_url || "";
+    const ref = doi ? `<a href="https://doi.org/${doi}">doi:${doi}</a>` : url ? `<a href="${url}">${url.replace("https://", "")}</a>` : "";
+    const emb = !doi && S.registration_embargo_until ? `, under embargo until ${S.registration_embargo_until}` : "";
     document.querySelector(".simbanner strong").textContent = "Registered protocol";
-    document.getElementById("banner").innerHTML = `Thresholds and evaluation windows are registered${doi ? ` (<a href="https://doi.org/${doi}">doi:${doi}</a>)` : ""}. Readings apply them to the data collected so far. Formal judgments are made when each evaluation window closes, between 2027 and 2029.`;
+    document.getElementById("banner").innerHTML = `Thresholds and evaluation windows were registered on OSF on ${S.registration_date || ""}${ref ? ` (${ref}${emb})` : ""}. Readings apply them to the data collected so far. Formal judgments are made when each evaluation window closes, between 2027 and 2029.`;
   }
   const kind = p => p.data_status === "live" ? "live" : p.data_status.startsWith("partial") ? "partial" : "awaiting";
   const vlab = p => (p.verdict && p.verdict.label) || "Not yet testable";

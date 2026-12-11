@@ -499,6 +499,8 @@ def build():
 
     status = {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
               "registered": reg, "registration_doi": PREREG.get("registration_doi"),
+              "registration_url": PREREG.get("registration_url"), "registration_date": PREREG.get("registration_date"),
+              "registration_embargo_until": PREREG.get("registration_embargo_until"),
               "judgment_rule": PREREG["judgment_rule"], "propositions": props,
               "context": {"eurostat_ai_use": {"series": eu, "source": _source_note("eurostat_ai", eu_ret)}},
               "firm_margins": margins,

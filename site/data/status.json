@@ -1,7 +1,10 @@
 {
- "generated": "2026-12-10T05:55:49+00:00",
- "registered": false,
+ "generated": "2026-12-11T05:33:57+00:00",
+ "registered": true,
  "registration_doi": null,
+ "registration_url": "https://osf.io/6r5be",
+ "registration_date": "2026-12-08",
+ "registration_embargo_until": "2028-05-03",
  "judgment_rule": "Supported when the predicted difference appears in the predicted direction, exceeds the minimum effect, and holds within the evaluation window after the listed controls. Contradicted when the window has closed with enough observations to detect the minimum effect and the difference is absent or reversed. Otherwise too early to judge.\n",
  "propositions": {
   "P1": {
@@ -129,7 +132,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T13:49:59+00:00",
+     "retrieved": "2026-12-08T13:03:01+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -152,10 +155,11 @@
     "observed": -6.0,
     "threshold": -3.0,
     "reason": "Gap −10.7 pp in 2023–24, −16.7 pp in the last four quarters: a change of −6.0 pp against a required −3.0 pp.",
-    "provisional": true
+    "provisional": false
    },
    "judgment": {
-    "label": "Not yet registered"
+    "label": "Too early to judge",
+    "window_closes": "2027-12-31"
    }
   },
   "P2": {
@@ -569,18 +573,8 @@
    "series2": [
     {
      "period": "2026-12-08",
-     "value": 2.1,
-     "n_models": 445
-    },
-    {
-     "period": "2026-12-09",
-     "value": 2.175,
-     "n_models": 450
-    },
-    {
-     "period": "2026-12-10",
-     "value": 2.1,
-     "n_models": 449
+     "value": 2.09,
+     "n_models": 446
     }
    ],
    "series2_label": "median completion price, USD per million tokens",
@@ -591,7 +585,7 @@
      "name": "OpenRouter model list with prices",
      "license": "OpenRouter terms of service (public endpoint); we archive our own daily snapshots",
      "access": "open, no key",
-     "retrieved": "2026-12-10",
+     "retrieved": "2026-12-08",
      "attribution": "Source: OpenRouter model list (openrouter.ai/api/v1/models), retrieved {date}."
     },
     {
@@ -619,10 +613,11 @@
     "label": "Not yet testable",
     "observed": 169.1,
     "reason": "Token volume is 169 times its early-2025 level, but the archive of model prices began in December 2026, so the fall in prices cannot be checked yet.",
-    "provisional": true
+    "provisional": false
    },
    "judgment": {
-    "label": "Not yet registered"
+    "label": "Too early to judge",
+    "window_closes": "2027-12-31"
    }
   },
   "P3": {
@@ -1830,7 +1825,7 @@
      "name": "Anthropic Economic Index (task shares of Claude usage, claude.ai and first-party API)",
      "license": "MIT",
      "access": "open",
-     "retrieved": "2026-12-08T14:03:18+00:00",
+     "retrieved": "2026-12-08T12:53:16+00:00",
      "attribution": "Source: Anthropic Economic Index (huggingface.co/datasets/Anthropic/EconomicIndex), retrieved {date}."
     },
     {
@@ -1859,10 +1854,11 @@
     "observed": 0.458,
     "threshold": 0.6,
     "reason": "11 of 24 launches (46%) fell in the fastest-growing third, against 60% required and 34% expected by chance.",
-    "provisional": true
+    "provisional": false
    },
    "judgment": {
-    "label": "Not yet registered"
+    "label": "Too early to judge",
+    "window_closes": "2028-12-31"
    }
   },
   "P4": {
@@ -2602,7 +2598,7 @@
      "name": "JobTech Dev historical job ads, Data/IT ads from public employers by organization number",
      "license": "open data (Arbetsförmedlingen)",
      "access": "open, no key",
-     "retrieved": "2026-12-08T14:03:16+00:00",
+     "retrieved": "2026-12-08T13:18:19+00:00",
      "attribution": "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
     },
     {
@@ -2631,10 +2627,11 @@
     "observed": 0.6,
     "threshold": 15.0,
     "reason": "Lock-in direct awards: 4.6% for buyers with less in-house IT hiring, 4.0% for buyers with more, a difference of 0.6 points against 15 required.",
-    "provisional": true
+    "provisional": false
    },
    "judgment": {
-    "label": "Not yet registered"
+    "label": "Too early to judge",
+    "window_closes": "2029-12-31"
    }
   },
   "P5": {
@@ -3203,7 +3200,7 @@
      "name": "Tenders Electronic Daily, contract modification notices for IT services and software (CPV 72, 48), EU",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open",
-     "retrieved": "2026-12-08T13:51:22+00:00",
+     "retrieved": "2026-12-08T13:04:53+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -3211,7 +3208,7 @@
      "name": "Eurostat, services producer price index (sts_sepp_q), NACE J62 computer programming and consultancy",
      "license": "Eurostat reuse policy (CC BY 4.0)",
      "access": "open",
-     "retrieved": "2026-12-08T14:03:18+00:00",
+     "retrieved": "2026-12-08T13:18:20+00:00",
      "attribution": "Source: Eurostat (sts_sepp_q), retrieved {date}."
     },
     {
@@ -3248,10 +3245,11 @@
     "observed": 0.112,
     "threshold": 0.1,
     "reason": "When the same supplier wins again, buyers with less in-house IT hiring pay 11% more in real terms than buyers with more, in the predicted direction, but there are only 8 and 5 renewal pairs (at least 20 in each group needed).",
-    "provisional": true
+    "provisional": false
    },
    "judgment": {
-    "label": "Not yet registered"
+    "label": "Too early to judge",
+    "window_closes": "2029-12-31"
    }
   },
   "P6": {
@@ -3341,7 +3339,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T13:49:59+00:00",
+     "retrieved": "2026-12-08T13:03:01+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -3362,10 +3360,11 @@
     "observed": 6.0,
     "threshold": 2.0,
     "reason": "Gap +10.7 pp in 2023–24, +16.7 pp in the last four quarters: a change of +6.0 pp against a required +2.0 pp.",
-    "provisional": true
+    "provisional": false
    },
    "judgment": {
-    "label": "Not yet registered"
+    "label": "Too early to judge",
+    "window_closes": "2027-12-31"
    }
   },
   "P7": {
@@ -3487,7 +3486,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-08T13:49:59+00:00",
+     "retrieved": "2026-12-08T13:03:01+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     },
     {
@@ -3518,10 +3517,11 @@
     "observed": 6.6,
     "threshold": 10.0,
     "reason": "Gap −36.9 pp in 2023–24, −30.4 pp in the last four quarters: a change of +6.6 pp against a required +10.0 pp, in the predicted direction but too small.",
-    "provisional": true
+    "provisional": false
    },
    "judgment": {
-    "label": "Not yet registered"
+    "label": "Too early to judge",
+    "window_closes": "2027-12-31"
    }
   }
  },
@@ -3574,7 +3574,7 @@
     "name": "Eurostat, use of artificial intelligence in enterprises (isoc_eb_ai)",
     "license": "Eurostat reuse policy (CC BY 4.0)",
     "access": "open",
-    "retrieved": "2026-12-08T14:03:17+00:00",
+    "retrieved": "2026-12-08T13:18:20+00:00",
     "attribution": "Source: Eurostat (isoc_eb_ai), retrieved {date}."
    }
   }
