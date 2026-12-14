@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T06:00:44+00:00",
+ "generated": "2026-12-14T07:38:57+00:00",
  "registered": true,
  "registration_doi": null,
  "registration_url": "https://osf.io/6r5be",
@@ -132,7 +132,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-11T05:38:49+00:00",
+     "retrieved": "2026-12-14T07:37:08+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -1915,7 +1915,7 @@
     },
     {
      "period": "2026H2",
-     "value": 4.05
+     "value": 4.17
     }
    ],
    "unit": "% of awards",
@@ -1972,13 +1972,13 @@
     },
     {
      "period": "2026H2",
-     "awards": 519,
-     "lockin_direct_awards": 21,
-     "lockin_share_pct": 4.05,
+     "awards": 527,
+     "lockin_direct_awards": 22,
+     "lockin_share_pct": 4.17,
      "single_bid_share_pct": 23.2,
      "median_bids": 2.0,
-     "incumbent_rewin_pct": 19.4,
-     "n_repeat_pairs": 252
+     "incumbent_rewin_pct": 19.8,
+     "n_repeat_pairs": 257
     }
    ],
    "proxy_labels": {
@@ -2188,7 +2188,7 @@
      "n": 99,
      "lockin_pct": 4.0,
      "single_bid_pct": 30.6,
-     "incumbent_rewin_pct": 18.6
+     "incumbent_rewin_pct": 18.7
     },
     "low_competence": {
      "n": 102,
@@ -2217,8 +2217,8 @@
      },
      {
       "period": "2026",
-      "notices": 2826,
-      "framework": 781
+      "notices": 2844,
+      "framework": 786
      }
     ],
     "jobtech": {
@@ -2620,7 +2620,7 @@
      "name": "Tenders Electronic Daily (TED) search API v3",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open, no key",
-     "retrieved": "2026-12-11T05:39:54+00:00",
+     "retrieved": "2026-12-14T07:38:12+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -2647,7 +2647,7 @@
    "window": "2025-01-01/2029-12-31",
    "latest": {
     "period": "2026H2",
-    "value": 4.05
+    "value": 4.17
    },
    "claim": "Dependence on a provider becomes durable when integrations, contracts and the loss of in-house competence make it costly to switch. Organizations that keep their own competence stay mobile.",
    "test": "Do Swedish public buyers with little in-house IT hiring lock in their IT suppliers more often than buyers with more? Predicted: at least 15 percentage points more direct awards on lock-in grounds.",
@@ -2735,8 +2735,8 @@
     },
     {
      "period": "2026H2",
-     "modifications": 1511,
-     "add_wss": 491,
+     "modifications": 1527,
+     "add_wss": 496,
      "add_wss_share_pct": 32.5,
      "sweden_modifications": 3,
      "sweden_add_wss": 0
@@ -2774,8 +2774,8 @@
       "median_real_ratio": 1.079
      },
      "new_supplier": {
-      "n": 209,
-      "median_real_ratio": 0.924
+      "n": 210,
+      "median_real_ratio": 0.946
      }
     },
     {
@@ -3230,7 +3230,7 @@
      "name": "Tenders Electronic Daily, contract modification notices for IT services and software (CPV 72, 48), EU",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open",
-     "retrieved": "2026-12-11T05:40:38+00:00",
+     "retrieved": "2026-12-14T07:38:56+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -3246,7 +3246,7 @@
      "name": "Tenders Electronic Daily (TED) search API v3",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open, no key",
-     "retrieved": "2026-12-11T05:39:54+00:00",
+     "retrieved": "2026-12-14T07:38:12+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -3369,7 +3369,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-11T05:38:49+00:00",
+     "retrieved": "2026-12-14T07:37:08+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -3522,7 +3522,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-11T05:38:49+00:00",
+     "retrieved": "2026-12-14T07:37:08+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     },
     {
