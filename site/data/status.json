@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:08:06+00:00",
+ "generated": "2026-12-21T06:34:08+00:00",
  "registered": true,
  "registration_doi": null,
  "registration_url": "https://osf.io/6r5be",
@@ -132,7 +132,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-14T07:37:08+00:00",
+     "retrieved": "2026-12-21T06:32:12+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -1950,7 +1950,7 @@
     },
     {
      "period": "2026H2",
-     "value": 4.17
+     "value": 4.43
     }
    ],
    "unit": "% of awards",
@@ -2007,13 +2007,13 @@
     },
     {
      "period": "2026H2",
-     "awards": 527,
-     "lockin_direct_awards": 22,
-     "lockin_share_pct": 4.17,
-     "single_bid_share_pct": 23.2,
-     "median_bids": 2.0,
-     "incumbent_rewin_pct": 19.8,
-     "n_repeat_pairs": 257
+     "awards": 564,
+     "lockin_direct_awards": 25,
+     "lockin_share_pct": 4.43,
+     "single_bid_share_pct": 23.4,
+     "median_bids": 2,
+     "incumbent_rewin_pct": 19.6,
+     "n_repeat_pairs": 270
     }
    ],
    "proxy_labels": {
@@ -2220,16 +2220,16 @@
     "n_buyers": 201,
     "split": "median IT job ads per award, 2023 to 2024",
     "high_competence": {
-     "n": 99,
-     "lockin_pct": 4.0,
-     "single_bid_pct": 30.6,
-     "incumbent_rewin_pct": 18.7
+     "n": 100,
+     "lockin_pct": 3.9,
+     "single_bid_pct": 29.9,
+     "incumbent_rewin_pct": 20.2
     },
     "low_competence": {
-     "n": 102,
-     "lockin_pct": 4.6,
-     "single_bid_pct": 28.9,
-     "incumbent_rewin_pct": 18.4
+     "n": 101,
+     "lockin_pct": 4.7,
+     "single_bid_pct": 29.6,
+     "incumbent_rewin_pct": 17.1
     }
    },
    "test_type": "screening (open data)",
@@ -2252,8 +2252,8 @@
      },
      {
       "period": "2026",
-      "notices": 2844,
-      "framework": 786
+      "notices": 2916,
+      "framework": 806
      }
     ],
     "jobtech": {
@@ -2655,7 +2655,7 @@
      "name": "Tenders Electronic Daily (TED) search API v3",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open, no key",
-     "retrieved": "2026-12-14T07:38:12+00:00",
+     "retrieved": "2026-12-21T06:33:15+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -2682,16 +2682,16 @@
    "window": "2025-01-01/2029-12-31",
    "latest": {
     "period": "2026H2",
-    "value": 4.17
+    "value": 4.43
    },
    "claim": "Dependence on a provider becomes durable when integrations, contracts and the loss of in-house competence make it costly to switch. Organizations that keep their own competence stay mobile.",
    "test": "Do Swedish public buyers with little in-house IT hiring lock in their IT suppliers more often than buyers with more? Predicted: at least 15 percentage points more direct awards on lock-in grounds.",
    "chart_label": "Direct awards on lock-in grounds, percent of Swedish IT and software awards, by half-year.",
    "verdict": {
     "label": "Not supported",
-    "observed": 0.6,
+    "observed": 0.8,
     "threshold": 15.0,
-    "reason": "Lock-in direct awards: 4.6% for buyers with less in-house IT hiring, 4.0% for buyers with more, a difference of 0.6 points against 15 required.",
+    "reason": "Lock-in direct awards: 4.7% for buyers with less in-house IT hiring, 3.9% for buyers with more, a difference of 0.8 points against 15 required.",
     "provisional": false
    },
    "judgment": {
@@ -2723,7 +2723,7 @@
     },
     {
      "period": "2026H2",
-     "value": 32.5
+     "value": 32.0
     }
    ],
    "unit": "% of modifications",
@@ -2770,9 +2770,9 @@
     },
     {
      "period": "2026H2",
-     "modifications": 1527,
-     "add_wss": 496,
-     "add_wss_share_pct": 32.5,
+     "modifications": 1605,
+     "add_wss": 513,
+     "add_wss_share_pct": 32.0,
      "sweden_modifications": 3,
      "sweden_add_wss": 0
     }
@@ -2809,8 +2809,8 @@
       "median_real_ratio": 1.079
      },
      "new_supplier": {
-      "n": 210,
-      "median_real_ratio": 0.946
+      "n": 211,
+      "median_real_ratio": 0.924
      }
     },
     {
@@ -3265,7 +3265,7 @@
      "name": "Tenders Electronic Daily, contract modification notices for IT services and software (CPV 72, 48), EU",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open",
-     "retrieved": "2026-12-14T07:38:56+00:00",
+     "retrieved": "2026-12-21T06:34:07+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -3281,7 +3281,7 @@
      "name": "Tenders Electronic Daily (TED) search API v3",
      "license": "EU open data (Commission Decision 2011/833/EU)",
      "access": "open, no key",
-     "retrieved": "2026-12-14T07:38:12+00:00",
+     "retrieved": "2026-12-21T06:33:15+00:00",
      "attribution": "Source: Publications Office of the EU, TED, retrieved {date}."
     },
     {
@@ -3300,7 +3300,7 @@
    "window": "2026-01-01/2029-12-31",
    "latest": {
     "period": "2026H2",
-    "value": 32.5
+    "value": 32.0
    },
    "claim": "Once switching becomes hard, bargaining power moves to the provider and shows up in worse renewal terms. Buyers who keep competence or alternatives are less affected.",
    "test": "When the same supplier wins again, do buyers with little in-house IT competence pay more in real terms than buyers with more? Predicted: at least 10 percent more.",
@@ -3404,7 +3404,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-14T07:37:08+00:00",
+     "retrieved": "2026-12-21T06:32:12+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -3557,7 +3557,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-14T07:37:08+00:00",
+     "retrieved": "2026-12-21T06:32:12+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     },
     {
@@ -3723,7 +3723,8 @@
    "2025Q4": 33.07,
    "2026Q1": 30.26,
    "2026Q2": 32.77,
-   "2026Q3": 32.04
+   "2026Q3": 32.04,
+   "2026Q4": 33.13
   },
   "ADBE": {
    "2008Q2": 90.66,
@@ -4032,7 +4033,8 @@
    "2022Q3": 66.36,
    "2023Q3": 68.93,
    "2024Q3": 64.05,
-   "2025Q3": 67.99
+   "2025Q3": 67.99,
+   "2026Q3": 67.67
   },
   "BR": {
    "2009Q3": 22.75,
@@ -5177,6 +5179,7 @@
    "2025Q4": 56.04,
    "2026Q1": 74.41,
    "2026Q2": 84.56,
+   "2026Q4": 86.72,
    "2021Q3": 47.28,
    "2022Q3": 39.47,
    "2023Q3": -10.85,
