@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T05:00:51+00:00",
+ "generated": "2026-12-25T05:03:53+00:00",
  "registered": true,
  "registration_doi": null,
  "registration_url": "https://osf.io/6r5be",
@@ -655,6 +655,11 @@
      "period": "2026-12-24",
      "value": 2.09,
      "n_models": 460
+    },
+    {
+     "period": "2026-12-25",
+     "value": 2.25,
+     "n_models": 459
     }
    ],
    "series2_label": "median completion price, USD per million tokens",
@@ -665,7 +670,7 @@
      "name": "OpenRouter model list with prices",
      "license": "OpenRouter terms of service (public endpoint); we archive our own daily snapshots",
      "access": "open, no key",
-     "retrieved": "2026-12-24",
+     "retrieved": "2026-12-25",
      "attribution": "Source: OpenRouter model list (openrouter.ai/api/v1/models), retrieved {date}."
     },
     {
