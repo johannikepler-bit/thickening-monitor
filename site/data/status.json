@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T05:18:38+00:00",
+ "generated": "2026-12-28T06:29:41+00:00",
  "registered": true,
  "registration_doi": null,
  "registration_url": "https://osf.io/6r5be",
@@ -132,7 +132,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-21T06:32:12+00:00",
+     "retrieved": "2026-12-28T06:29:32+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -3439,7 +3439,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-21T06:32:12+00:00",
+     "retrieved": "2026-12-28T06:29:32+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -3592,7 +3592,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-21T06:32:12+00:00",
+     "retrieved": "2026-12-28T06:29:32+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     },
     {
