@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:04:38+00:00",
+ "generated": "2026-12-31T09:16:56+00:00",
  "registered": true,
  "registration_doi": null,
  "registration_url": "https://osf.io/6r5be",
@@ -132,7 +132,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-28T06:29:32+00:00",
+     "retrieved": "2026-12-31T09:01:57+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -1940,7 +1940,7 @@
      "name": "Anthropic Economic Index (task shares of Claude usage, claude.ai and first-party API)",
      "license": "MIT",
      "access": "open",
-     "retrieved": "2026-12-11T05:54:07+00:00",
+     "retrieved": "2026-12-31T09:16:41+00:00",
      "attribution": "Source: Anthropic Economic Index (huggingface.co/datasets/Anthropic/EconomicIndex), retrieved {date}."
     },
     {
@@ -2255,15 +2255,15 @@
     },
     {
      "period": "2026-10",
-     "value": 474
+     "value": 476
     },
     {
      "period": "2026-11",
-     "value": 347
+     "value": 485
     },
     {
      "period": "2026-12",
-     "value": 0
+     "value": 33
     }
    ],
    "divergence": {
@@ -2454,7 +2454,7 @@
       },
       {
        "period": "2026-01",
-       "value": 2876
+       "value": 2877
       },
       {
        "period": "2026-02",
@@ -2474,31 +2474,31 @@
       },
       {
        "period": "2026-06",
-       "value": 2731
+       "value": 2765
       },
       {
        "period": "2026-07",
-       "value": 1674
+       "value": 1689
       },
       {
        "period": "2026-08",
-       "value": 2295
+       "value": 2306
       },
       {
        "period": "2026-09",
-       "value": 2903
+       "value": 2946
       },
       {
        "period": "2026-10",
-       "value": 2450
+       "value": 2529
       },
       {
        "period": "2026-11",
-       "value": 1843
+       "value": 2558
       },
       {
        "period": "2026-12",
-       "value": 46
+       "value": 759
       }
      ],
      "ai_ads": [
@@ -2668,7 +2668,7 @@
       },
       {
        "period": "2026-06",
-       "value": 766
+       "value": 774
       },
       {
        "period": "2026-07",
@@ -2676,23 +2676,23 @@
       },
       {
        "period": "2026-08",
-       "value": 695
+       "value": 698
       },
       {
        "period": "2026-09",
-       "value": 910
+       "value": 918
       },
       {
        "period": "2026-10",
-       "value": 813
+       "value": 832
       },
       {
        "period": "2026-11",
-       "value": 516
+       "value": 783
       },
       {
        "period": "2026-12",
-       "value": 8
+       "value": 232
       }
      ]
     }
@@ -2713,7 +2713,7 @@
      "name": "JobTech Dev historical job ads, Data/IT ads from public employers by organization number",
      "license": "open data (Arbetsförmedlingen)",
      "access": "open, no key",
-     "retrieved": "2026-12-11T05:54:04+00:00",
+     "retrieved": "2026-12-31T09:16:39+00:00",
      "attribution": "Source: Arbetsförmedlingen, JobTech Dev historical ads, retrieved {date}."
     },
     {
@@ -3323,7 +3323,7 @@
      "name": "Eurostat, services producer price index (sts_sepp_q), NACE J62 computer programming and consultancy",
      "license": "Eurostat reuse policy (CC BY 4.0)",
      "access": "open",
-     "retrieved": "2026-12-11T05:54:07+00:00",
+     "retrieved": "2026-12-31T09:16:41+00:00",
      "attribution": "Source: Eurostat (sts_sepp_q), retrieved {date}."
     },
     {
@@ -3454,7 +3454,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-28T06:29:32+00:00",
+     "retrieved": "2026-12-31T09:01:57+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     }
    ],
@@ -3607,7 +3607,7 @@
      "name": "SEC EDGAR XBRL company facts",
      "license": "US public domain",
      "access": "open, requires a descriptive User-Agent with a contact address",
-     "retrieved": "2026-12-28T06:29:32+00:00",
+     "retrieved": "2026-12-31T09:01:57+00:00",
      "attribution": "Source: U.S. Securities and Exchange Commission, EDGAR XBRL company facts, retrieved {date}."
     },
     {
@@ -3695,7 +3695,7 @@
     "name": "Eurostat, use of artificial intelligence in enterprises (isoc_eb_ai)",
     "license": "Eurostat reuse policy (CC BY 4.0)",
     "access": "open",
-    "retrieved": "2026-12-11T05:54:06+00:00",
+    "retrieved": "2026-12-31T09:16:40+00:00",
     "attribution": "Source: Eurostat (isoc_eb_ai), retrieved {date}."
    }
   }
