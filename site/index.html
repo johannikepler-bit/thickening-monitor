@@ -100,7 +100,7 @@ body { margin: 0; }
   document.getElementById("rule").textContent = S.judgment_rule;
   if (S.registered) {
     const doi = S.registration_doi || "", url = S.registration_url || "";
-    const ref = doi ? `<a href="https://doi.org/${doi}">doi:${doi}</a>` : url ? `<a href="${url}">${url.replace("https://", "")}</a>` : "";
+    const ref = "";
     const emb = !doi && S.registration_embargo_until ? `, under embargo until ${S.registration_embargo_until}` : "";
     document.querySelector(".simbanner strong").textContent = "Registered protocol";
     document.getElementById("banner").innerHTML = `Thresholds and evaluation windows were registered on OSF on ${S.registration_date || ""}${ref ? ` (${ref}${emb})` : ""}. Readings apply them to the data collected so far. Formal judgments are made when each evaluation window closes, between 2027 and 2029.`;
