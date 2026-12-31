@@ -96,7 +96,7 @@ body { margin: 0; }
   const S = await res.json();
   const P = Object.values(S.propositions);
   document.getElementById("gen").textContent = S.generated.slice(0, 10);
-  document.getElementById("reg").textContent = S.registered ? (S.registration_doi || ("OSF " + (S.registration_date || ""))) : "pending (draft)";
+  document.getElementById("reg").textContent = S.registered ? ("OMITTED FOR REVIEW" || ("OSF " + (S.registration_date || ""))) : "pending (draft)";
   document.getElementById("rule").textContent = S.judgment_rule;
   if (S.registered) {
     const doi = S.registration_doi || "", url = S.registration_url || "";
