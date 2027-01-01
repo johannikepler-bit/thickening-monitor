@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T09:16:56+00:00",
+ "generated": "2027-01-01T05:08:28+00:00",
  "registered": true,
  "registration_doi": null,
  "registration_url": "https://osf.io/6r5be",
@@ -690,6 +690,11 @@
      "period": "2026-12-31",
      "value": 2.0,
      "n_models": 461
+    },
+    {
+     "period": "2027-01-01",
+     "value": 2.08,
+     "n_models": 459
     }
    ],
    "series2_label": "median completion price, USD per million tokens",
@@ -700,7 +705,7 @@
      "name": "OpenRouter model list with prices",
      "license": "OpenRouter terms of service (public endpoint); we archive our own daily snapshots",
      "access": "open, no key",
-     "retrieved": "2026-12-31",
+     "retrieved": "2027-01-01",
      "attribution": "Source: OpenRouter model list (openrouter.ai/api/v1/models), retrieved {date}."
     },
     {
@@ -725,9 +730,10 @@
    "test": "Does AI use grow faster than prices fall? Predicted: spending (token volume times price) above 1.2 times its early-2025 level while prices fall.",
    "chart_label": "Weekly token volume on OpenRouter, trillions of tokens.",
    "verdict": {
-    "label": "Not yet testable",
-    "observed": 169.1,
-    "reason": "Token volume is 169 times its early-2025 level, but the archive of model prices began in December 2026, so the fall in prices cannot be checked yet.",
+    "label": "Supported",
+    "observed": 167.51,
+    "threshold": 1.2,
+    "reason": "Spending index 167.51 times baseline; prices fell.",
     "provisional": false
    },
    "judgment": {
@@ -1708,6 +1714,12 @@
       "value": 88.6,
       "provider": 185318035,
       "independent": 23861432
+     },
+     {
+      "period": "2026-12",
+      "value": 87.9,
+      "provider": 43954418,
+      "independent": 6023920
      }
     ],
     "agent_frameworks": [
@@ -1920,6 +1932,12 @@
       "value": 26.2,
       "provider": 93855279,
       "independent": 264576004
+     },
+     {
+      "period": "2026-12",
+      "value": 26.4,
+      "provider": 24660179,
+      "independent": 68881748
      }
     ]
    },
