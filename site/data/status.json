@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T05:08:28+00:00",
+ "generated": "2027-01-02T04:55:03+00:00",
  "registered": true,
  "registration_doi": null,
  "registration_url": "https://osf.io/6r5be",
@@ -695,6 +695,11 @@
      "period": "2027-01-01",
      "value": 2.08,
      "n_models": 459
+    },
+    {
+     "period": "2027-01-02",
+     "value": 2.325,
+     "n_models": 460
     }
    ],
    "series2_label": "median completion price, USD per million tokens",
@@ -705,7 +710,7 @@
      "name": "OpenRouter model list with prices",
      "license": "OpenRouter terms of service (public endpoint); we archive our own daily snapshots",
      "access": "open, no key",
-     "retrieved": "2027-01-01",
+     "retrieved": "2027-01-02",
      "attribution": "Source: OpenRouter model list (openrouter.ai/api/v1/models), retrieved {date}."
     },
     {
@@ -730,10 +735,10 @@
    "test": "Does AI use grow faster than prices fall? Predicted: spending (token volume times price) above 1.2 times its early-2025 level while prices fall.",
    "chart_label": "Weekly token volume on OpenRouter, trillions of tokens.",
    "verdict": {
-    "label": "Supported",
-    "observed": 167.51,
+    "label": "Not supported",
+    "observed": 187.24,
     "threshold": 1.2,
-    "reason": "Spending index 167.51 times baseline; prices fell.",
+    "reason": "Spending index 187.24 times baseline; prices did not fall.",
     "provisional": false
    },
    "judgment": {
